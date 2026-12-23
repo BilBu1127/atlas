@@ -16,7 +16,7 @@
 2. 기계 수집을 다시 돌린다. 둘은 서로 독립이라 동시에 실행한다.
    `python3 tools/market.py --only prices & python3 tools/market.py --only filings & wait`
 3. **끝난 기업 리서치를 먼저 올린다.** 빠뜨리면 안 되는 단계다. ATLAS의 절반은 여기서 온다. 방법은 [BOTTOM_UP.md](BOTTOM_UP.md).
-   - Drive `Y26_EQUITY_RESEARCH`에서 제목에 `TELEGRAM`이 들어간 파일을 최신순으로 찾고 `python3 tools/intake.py --have`와 비교한다. 장부 `00_LEDGER/rows/`의 새 행도 본다.
+   - Drive `Y26_EQUITY_RESEARCH`에서 제목에 `TELEGRAM`이 들어간 파일을 최신순으로 찾고 `python3 tools/intake.py --have`와 비교한다. 장부 `00_LEDGER/rows/`의 새 행과 같은 날짜의 `*_ATLAS.txt`(산업 사실 3줄)도 함께 읽는다.
    - 새것이 있으면 `data/research/`에 옮겨 적고 `python3 tools/intake.py`를 돌린다. 여러 건이면 나눠서 동시에 한다.
    - `checks`의 날짜가 지난 기업은 실제 숫자가 어느 쪽으로 나왔는지 확인해, 크게 움직였으면 4단계의 `signals`에 넣는다.
    - 새것이 없으면 없다고 보고에 쓴다. Drive를 열지 못했으면 그것도 쓴다.
