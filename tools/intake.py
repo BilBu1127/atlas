@@ -4,6 +4,7 @@
   python3 tools/intake.py           # 검사 후 반영. 여러 번 돌려도 결과가 같다
   python3 tools/intake.py --check   # 검사만 (파일을 지정하면 그 파일만)
   python3 tools/intake.py --have    # 이미 가져온 종목과 날짜
+  python3 tools/intake.py --next    # 다음에 리서치할 만한 기업 (주가는 쓰지 않는다)
 """
 import argparse, collections, datetime as dt, json, pathlib, re, sys
 
@@ -114,15 +115,54 @@ def apply(pack, recs):
     return log
 
 
+def suggest(pack, today, n=8):
+    """산업에 변화가 있는데 최근 리서치가 빈 곳에서, 숫자가 움직인 회사를 산업당 하나씩 고른다."""
+    def load(p):
+        p = ROOT / "data" / p
+        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    ed = load(f"weekly/{pack['meta']['week']}.json")
+    fund = load("filings.json").get("fundamentals", {})
+    moved = {m["id"]: m for m in ed.get("moves", []) if m["field"] == "tier"}
+    sig = {s["ticker"]: s for s in ed.get("radar", []) + ed.get("risks", [])}
+    nodes = {c["ticker"]: c for c in pack["company_nodes"]}
+    def age(c):
+        d = c.get("deep_dive_ref")
+        return (today - dt.date.fromisoformat(d["as_of"])).days if d else None
+    out = []
+    for i in pack["industries"]:
+        cos = [nodes[c["ticker"]] for c in i["companies"] if not nodes[c["ticker"]].get("inactive")]
+        fresh = sum(age(c) is not None and age(c) <= 90 for c in cos)
+        why = [w for w, ok in ((f"온도 {moved[i['id']]['from']}→{moved[i['id']]['to']}" if i["id"] in moved else "", i["id"] in moved),
+                               ("공급부족", i["balance"] == "SHORTAGE"), ({"UP": "이번 주 개선", "DOWN": "이번 주 악화"}.get(i["now"]["pulse"]), i["now"]["pulse"] != "FLAT")) if ok]
+        base = 3 * (i["id"] in moved) + (i["balance"] == "SHORTAGE") + (i["now"]["pulse"] != "FLAT") + (3 if not fresh else 1 if fresh == 1 else 0)
+        best = None
+        for c in cos:
+            if age(c) is not None and age(c) <= 180 or c["industries"][0] != i["id"]:
+                continue
+            f, s = fund.get(c["ticker"], {}), sig.get(c["ticker"])
+            r = [x for x, ok in ((s and "핵심 기업: " + s["headline"], s), (f"수주잔고 {f.get('rpo', {}).get('yoy')}%", (f.get("rpo", {}).get("yoy") or 0) >= 30),
+                                 (f"매출 {f.get('rev', {}).get('yoy')}%", (f.get("rev", {}).get("yoy") or 0) >= 30)) if ok]
+            if r and (best is None or (3 if s else 0) + len(r) > best[0]):
+                best = ((3 if s else 0) + len(r), c, r)
+        if best and why:
+            last = age(best[1])
+            out.append((base + best[0], best[1]["ticker"], best[1]["name"], i["id"], i["name"], ", ".join(why), f"90일 내 리서치 {fresh}건", "; ".join(best[2]), "처음" if last is None else f"마지막 {last}일 전"))
+    return sorted(out, key=lambda x: (-x[0], x[1]))[:n]
+
+
 def main():
     a = argparse.ArgumentParser()
-    a.add_argument("files", nargs="*"); a.add_argument("--check", action="store_true"); a.add_argument("--have", action="store_true")
+    a.add_argument("files", nargs="*"); a.add_argument("--check", action="store_true"); a.add_argument("--have", action="store_true"); a.add_argument("--next", action="store_true")
     a = a.parse_args()
     pack = json.loads(PACK.read_text(encoding="utf-8"))
     if a.have:
         have = {n["ticker"]: n["deep_dive_ref"]["as_of"] for n in pack["company_nodes"] if "deep_dive_ref" in n}
         have |= {r["study"]: r["as_of"] for _, r in read(sorted(DIR.glob("*.json"))) if r.get("study")}
         print("\n".join(f"{d} {t}" for t, d in sorted(have.items(), key=lambda x: x[1], reverse=True)))
+        return
+    if a.next:
+        for r in suggest(pack, dt.date.today()):
+            print(" | ".join(map(str, r)))
         return
     recs = read([pathlib.Path(f) for f in a.files] or sorted(DIR.glob("*.json")))
     err = [m for n, r in recs for m in lint(r, n, {i["id"] for i in pack["industries"]})]
