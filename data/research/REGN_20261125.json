@@ -1,0 +1,102 @@
+{
+ "ticker": "REGN",
+ "name": "Regeneron",
+ "study": null,
+ "as_of": "2026-11-25",
+ "edition": "FINAL",
+ "industries": [
+  "HLT-02"
+ ],
+ "business": "항체 의약품을 만든다. 듀피젠트 이익을 사노피와 나누고, 미국에서 안과약 아일리아를, 세계에서 항암제 리브타요를 직접 판다.",
+ "thesis": "듀피젠트의 이익 증가가 아일리아 하락을 이미 덮었다. 이제는 후속 면역약과 독립 신제품이 보험 적용 환자를 얼마나 모으느냐가 핵심이다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "규제·허가",
+   "why": "듀피젠트의 미국 물질 특허는 2031-03-28까지다. 가격 방어력은 질환마다 다르다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "면역약 수요가 환자와 처방으로 확인된다. 미국 의약품 순지출은 2025년 10.6% 늘었다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "3분기 듀피젠트 세계 매출은 $6.54B(+35%)다. 약한 고리는 공개되지 않는 적응증별 환자 수, 유지율, 순가격이다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "3분기 영업이익률 40.0%에는 개발비 상환이 끝난 효과가 섞여 있다."
+  },
+  "pricing": {
+   "state": "일부",
+   "why": "듀피젠트는 공제 관리와 정산 개선이 도움이 됐다. 아일리아 HD는 일부 외래 주문에 도매가격 대비 20.81%를 깎아 준다."
+  }
+ },
+ "crossroads": "듀피젠트가 벌어 주는 시간 안에 후속 면역약과 독립 신제품이 보험 적용 환자를 모을 수 있는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "아일리아 HD 프리필드 주사기",
+   "metric": "미국 FDA 허가와 실제 채택",
+   "up": "허가와 공급업체 가동 확인",
+   "down": "추가 지연",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "미국 안과 바닥",
+   "metric": "미국 아일리아 HD·2mg 합산 매출과 바이엘 이익 배분",
+   "up": "미국 합산 개선과 해외 이익 안정이 함께 확인",
+   "down": "둘 중 하나라도 하락 지속",
+   "date": "2027-01-31"
+  },
+  {
+   "name": "면역 이익의 질",
+   "metric": "사노피 상업 이익 배분과 순가격",
+   "up": null,
+   "down": "환자가 늘어도 순가격이나 이익 몫이 두 분기 연속 따라오지 않음",
+   "date": "2027-03-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "HLT-02",
+   "kind": "정책",
+   "text": "유나이티드헬스케어 상업보험이 2027년 1월부터 일부 아일리아 바이오시밀러(Enzeevu, Yesafili, Ahzantive)를 보장에서 빼거나 다른 약을 먼저 쓰게 한다.",
+   "date": "2026-11-19",
+   "source": "UnitedHealthcare",
+   "url": "https://www.uhc.com/agents-brokers/employer-sponsored-plans/news-strategies/specialty-medical-injectable-updates-oct-2026",
+   "grade": "회사"
+  },
+  {
+   "industry": "HLT-02",
+   "kind": "경쟁",
+   "text": "Sandoz가 아일리아와 바꿔 쓸 수 있는 2mg 프리필드 주사기 Enzeevu를 미국에 출시했다.",
+   "date": "2026-11-16",
+   "source": "Sandoz",
+   "url": "https://www.eqs-news.com/company/sandoz-group-ag/share/0597d44a-2c21-11f0-8394-826ba94ea730",
+   "grade": "공시"
+  },
+  {
+   "industry": "HLT-02",
+   "kind": "경쟁",
+   "text": "사노피가 호흡기 신약사 Insmed를 지분가치 $41B에 인수하기로 했다. 종결은 2027년 상반기로 예상된다.",
+   "date": "2026-11-24",
+   "source": "Sanofi",
+   "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002",
+   "grade": "회사"
+  },
+  {
+   "industry": "HLT-02",
+   "kind": "기술",
+   "text": "AI 신약 설계사 Isomorphic Labs가 $5B 투자를 유치했다. 자본이 들어온 것이며 매출이나 임상 검증은 아니다.",
+   "date": "2026-11-17",
+   "source": "Isomorphic Labs",
+   "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+   "grade": "회사"
+  }
+ ]
+}

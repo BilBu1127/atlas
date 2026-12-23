@@ -1,0 +1,102 @@
+{
+ "ticker": "SILC",
+ "name": "Silicom",
+ "study": null,
+ "as_of": "2026-12-06",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-06"
+ ],
+ "business": "보안·네트워크 회사에 맞춤형 네트워크 카드, 스위치, 지점용 통신 장비를 설계해 납품한다.",
+ "thesis": "매출 회복은 확실하고 기존 고객이 여러 제품을 맡긴다. 다만 이익과 현금은 아직 따라오지 않았고 AI·양자내성암호 매출도 입증되지 않았다.",
+ "six": {
+  "moat": {
+   "state": "회사 주장뿐",
+   "type": "전환비용",
+   "why": "같은 고객이 범용 카드에서 맞춤 카드로 주문을 넓혔다고 회사가 발표했지만 고객 이름과 금액은 비공개다. 연간 보고서는 고객에게 구매 의무가 없고 경쟁 제품을 고를 수 있다고 밝힌다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "Palo Alto Networks의 지점·원격 보안 구독 매출이 연간 환산 기준 30% 늘었다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "2026년 7~9월 매출은 2672만 달러로 71.1% 늘었다. 가장 약한 고리는 AI로, 첫 양산 주문 한 건만 있고 금액·고객·공급 비중이 비공개다. 소프트웨어와 구매 명세는 고객이 통제한다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "고객별 공급 비중과 장비 단가가 공개되지 않았다."
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "2026년 7~9월 총이익률은 30.0%, 영업이익률은 −3.17%다. 동종사와의 순위 비교는 없다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "총이익률이 1년 전 31.4%에서 30.0%로 내려왔고 장비 단가는 공개되지 않았다."
+  }
+ },
+ "crossroads": "한 번 채택된 맞춤 장비가 다음 세대에도 다시 채택되고 현금으로 남는가, 아니면 고객이 다른 제조사나 통합 칩으로 옮겨 가는가",
+ "changed": null,
+ "checks": [
+  {
+   "name": "AI 추론 카드의 두 번째 주문",
+   "metric": "첫 양산 주문의 인도와 후속 발주",
+   "up": "인도·매출 인식에 더해 반복 발주 또는 두 번째 고객 양산",
+   "down": "개발 발표만 늘고 일정·물량은 계속 비공개",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "4분기 매출과 손익",
+   "metric": "2026년 4분기 매출과 회계기준 영업손실",
+   "up": "2700만~2800만 달러 충족과 영업손실 축소",
+   "down": "안내 미달 또는 발주가 2027년으로 밀림",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "재고의 현금화",
+   "metric": "2026년 말 재고와 증권 포함 현금",
+   "up": "하반기 잉여현금 흑자, 재고가 매출보다 느리게 증가",
+   "down": "재고 8000만 달러 이상 또는 현금 3400만 달러 미만",
+   "date": "2026-12-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "ITC-07",
+   "kind": "정책",
+   "text": "미국 국가안보국이 국가안보 시스템에 양자내성암호로 즉시 전환하라고 권고했다. 일반 기업에 전용 장비 구매를 요구하는 문서는 아니다.",
+   "date": "2026-12-02",
+   "source": "미국 국가안보국(NSA)",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "기술",
+   "text": "널리 쓰이는 공개 암호 소프트웨어 OpenSSL 3.5가 양자내성암호를 지원한다. 처리량이 크지 않으면 전용 가속 카드 없이도 전환할 수 있다.",
+   "date": "2025-04-08",
+   "source": "OpenSSL",
+   "url": "https://openssl-library.org/post/2025-04-08-openssl-35-final-release/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "공급",
+   "text": "맞춤형 네트워크 장비 업체 Silicom은 확정 주문을 보통 1~2주 안에 납품해야 하지만 일부 부품은 16~20주 이상 먼저 사야 한다. 재고 증가가 곧 확정 수요를 뜻하지 않는다.",
+   "date": "2026-04-28",
+   "source": "Silicom",
+   "url": "https://www.sec.gov/Archives/edgar/data/916793/000117891326002258/zk2635063.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "경쟁",
+   "text": "CrowdStrike가 Zscaler를 약 439억 달러에 인수한다고 발표했다(종결 전). 보안이 소수 플랫폼으로 묶이면 장비 납품사의 품목 수와 협상력이 줄 수 있다.",
+   "date": "2026-11-23",
+   "source": "CrowdStrike",
+   "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero/",
+   "grade": "회사"
+  }
+ ]
+}

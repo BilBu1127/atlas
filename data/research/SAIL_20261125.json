@@ -1,0 +1,102 @@
+{
+ "ticker": "SAIL",
+ "name": "SailPoint",
+ "study": null,
+ "as_of": "2026-11-25",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-07"
+ ],
+ "business": "대기업에서 누가 어떤 시스템에 접근할 수 있는지 정하고 승인·감사하는 신원 관리 소프트웨어를 구독으로 판다.",
+ "thesis": "사람의 권한을 관리하던 자리를 AI 에이전트까지 넓힐 수 있다. 다만 고객이 AI 몫으로 새 돈을 내는지는 아직 확인되지 않았다.",
+ "six": {
+  "moat": {
+   "state": "숫자로 확인",
+   "type": "전환 비용",
+   "why": "순유지율 113%, 신원 거버넌스 시장 점유율 39.4%(회사가 인용한 IDC)다. 승인 규칙과 감사 기록을 옮기는 비용이 크다. AI 에이전트 보안에는 같은 해자가 입증되지 않았다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "가트너는 AI를 보호하는 지출이 2027년 약 48억 달러로 68.7% 늘 것으로 본다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "전사 ARR이 25% 늘어 12억3,100만 달러다. 가장 약한 고리는 AI 몫의 별도 청구다. 실행 중인 에이전트를 막는 지점은 CrowdStrike·Palo Alto·Microsoft도 쥐고 있다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "고객의 다음 보안 예산을 누가 가져갈지 아직 갈리지 않았다."
+  },
+  "margin": {
+   "state": "하위",
+   "why": "최근 분기 조정 영업이익률 20.3%, 잉여현금 이익률 12.1%로 Okta(28%, 28%)와 CrowdStrike(25.6%, 30.0%)보다 낮다. 회사마다 조정 항목은 다르다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "새 약관에 에이전트 계정 수에 따른 추가 요금이 생겼지만 실제 단가와 할인율은 공개되지 않았다."
+  }
+ },
+ "crossroads": "AI로 분류한 ARR이 새 돈인가, 기존 계약을 새 묶음으로 바꿔 부른 것인가?",
+ "changed": "8월 판의 결론인 'SaaS 전환은 입증, 별도 AI 지출은 미확인'은 그대로다. 에이전트 계정 수에 따라 과금하는 11월 약관이 새로 확인됐고 코어 성장이 다시 빨라진다는 증거는 없다.",
+ "checks": [
+  {
+   "name": "코어 체력",
+   "metric": "순유지율과 12개월 내 인식 잔고 증가율(2분기 113%, +27%)",
+   "up": "순유지율 114% 이상 연속",
+   "down": "순유지율 111% 이하, 또는 잔고 성장 20% 이하가 두 분기",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "보상 뒤 남는 현금",
+   "metric": "FY27 하반기 잉여현금과 주식보상/매출",
+   "up": "하반기 약 1억3,000만 달러 달성과 보상 비중 하락",
+   "down": "채권 회수 시점 덕에만 달성",
+   "date": "2027-01-31"
+  },
+  {
+   "name": "에이전트 과금의 첫 증거",
+   "metric": "신약관 고객의 용량 추가 청구와 유료 갱신",
+   "up": "재분류를 뺀 별도 청구와 갱신 확인",
+   "down": "AI 분류 ARR만 늘고 전체 ARR·신규 고객은 정체",
+   "date": "2027-04-30"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "ITC-07",
+   "kind": "수요",
+   "text": "AI 자체를 보호하는 데 쓰는 돈이 2027년 약 48억 달러로 1년 새 68.7% 늘 전망이다. 실제 집행액이 아닌 추정이다.",
+   "date": "2026-08-26",
+   "source": "가트너",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-forecasts-the-market-for-securing-ai-will-reach-almost-5-billion-in-2027",
+   "grade": "2차"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "수요",
+   "text": "AI 에이전트 보안이 실제 매출로 잡히기 시작했다. CrowdStrike의 Guardian은 10월 말 분기 마감 뒤 ARR 1억 달러를 넘었다.",
+   "date": "2026-11-23",
+   "source": "CrowdStrike",
+   "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "가격",
+   "text": "마이크로소프트는 AI 에이전트 관리 제품을 사용자 1인당 월 15달러에 팔고 에이전트 수에 따른 추가 요금은 받지 않는다. 에이전트 수로 과금하려는 보안 업체에 가격 압박이 된다.",
+   "date": "2026-05-01",
+   "source": "마이크로소프트",
+   "url": "https://www.microsoft.com/licensing/faqs/122",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "경쟁",
+   "text": "보안 제품이 큰 플랫폼으로 합쳐지고 있다. CrowdStrike가 Zscaler를 전액 주식으로 인수하기로 합의했다. 기업가치 약 439억 달러 규모이며 아직 끝나지 않은 조건부 거래다.",
+   "date": "2026-11-23",
+   "source": "CrowdStrike",
+   "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero",
+   "grade": "회사"
+  }
+ ]
+}

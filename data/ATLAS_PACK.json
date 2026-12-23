@@ -7,8 +7,8 @@
    "industries": 56,
    "themes": 11,
    "edges": 132,
-   "company_nodes": 410,
-   "deep_dived": 128,
+   "company_nodes": 438,
+   "deep_dived": 159,
    "frozen": 0,
    "cold": 6,
    "neutral": 16,
@@ -16,7 +16,8 @@
    "heat": 8
   },
   "archive": "2026-10-31 이전 원본(39.8MB 연구 원장 포함)은 git 커밋 da57419의 data/ATLAS_PACK.json, 2026-09-23 원본은 9280de6에 있다.",
-  "week": "2026-W52"
+  "week": "2026-W52",
+  "research_as_of": "2026-12-23"
  },
  "themes": [
   {
@@ -2232,6 +2233,14 @@
     {
      "ticker": "VELO",
      "name": "Velo3D"
+    },
+    {
+     "ticker": "FLY",
+     "name": "Firefly Aerospace"
+    },
+    {
+     "ticker": "MDA.TO",
+     "name": "MDA Space"
     }
    ],
    "tier": "HEAT",
@@ -2261,6 +2270,74 @@
     {
      "week": "2026-W52",
      "pulse": "FLAT"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "경쟁",
+     "text": "AST SpaceMobile이 발사 일정을 직접 통제하려고 자체 로켓을 개발하며 Firefly에서 엔진 제조 사용권과 첫 세 발사체용 엔진을 산다. 큰 위성 고객이 발사를 내부로 가져가고 있다.",
+     "date": "2026-11-06",
+     "source": "Firefly Aerospace",
+     "url": "https://investors.fireflyspace.com/news-releases/news-release-details/firefly-aerospace-signs-rocket-engine-deal-valued-more-13",
+     "grade": "회사",
+     "by": "FLY",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "경쟁",
+     "text": "휴대폰 직접 연결용 위성망 Equatys의 첫 160기에서 Viasat이 주계약을, Rocket Lab이 위성 본체를 맡았다.",
+     "date": "2026-12-14",
+     "source": "Viasat",
+     "url": "https://investors.viasat.com/news-releases/news-release-details/viasat-selects-rocket-lab-provide-satellite-buses-equatys",
+     "grade": "회사",
+     "by": "MDA.TO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "수요",
+     "text": "미군이 지상 레이더 현대화를 세 회사에 나눠 발주했다. Raytheon $309.5M, SciTec $93.7M, WildStar $20.2M이다.",
+     "date": "2026-07-17",
+     "source": "미국 국방부",
+     "url": "https://www.war.gov/News/Contracts/Contract/Article/4549225/contracts-for-july-17-2026/",
+     "grade": "공시",
+     "by": "FLY",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "수요",
+     "text": "유럽 통신위성망 IRIS²의 첫 66기에 들어갈 안테나 작업이 C$100M이 넘는 착수 계약으로 시작됐다. 발주처는 Thales Alenia Space다.",
+     "date": "2026-10-30",
+     "source": "MDA Space",
+     "url": "https://mda.space/article/iris2-constellation-mda-space-to-provide-thales-alenia-space-with-digital-antenna-subsystems-for-66-early-delivery-satellites",
+     "grade": "회사",
+     "by": "MDA.TO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "수요",
+     "text": "NASA가 달 배송 네 건을 세 회사에 나눠 맡겼다. Astrobotic 두 건 $297.9M, Intuitive Machines $148.3M, Firefly $144.2M이다.",
+     "date": "2026-06-30",
+     "source": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/",
+     "grade": "공시",
+     "by": "FLY",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "수요",
+     "text": "Telesat이 저궤도 위성 27기를 추가하고 기존 위성의 통신 범위를 바꾸면서 제작 계약을 C$474M 늘렸다.",
+     "date": "2026-08-04",
+     "source": "MDA Space",
+     "url": "https://www.sec.gov/Archives/edgar/data/1857047/000110465926090093/tm2621766d3_ex99-1.htm",
+     "grade": "공시",
+     "by": "MDA.TO",
+     "study": null,
+     "as_of": "2026-12-21"
     }
    ]
   },
@@ -2443,6 +2520,10 @@
     {
      "ticker": "BE",
      "name": "Bloom Energy"
+    },
+    {
+     "ticker": "RAL",
+     "name": "Ralliant"
     }
    ],
    "tier": "HEAT",
@@ -2472,6 +2553,140 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "변압기 감시 장치 등을 파는 Ralliant의 3분기 유틸리티 매출이 15.7% 늘어 $89.0M이 됐다. 신규 변압기와 기존 설비 감시에 모두 쓰여 AI 전용 수요는 아니다.",
+     "date": "2026-11-04",
+     "source": "Ralliant",
+     "url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000072/ral-20261002.htm",
+     "grade": "공시",
+     "by": "RAL",
+     "study": null,
+     "as_of": "2026-12-05"
+    },
+    {
+     "kind": "수요",
+     "text": "연료전지도 대형 고객으로 넓어졌다. NTT DATA가 여러 데이터센터에 Bloom Energy 연료전지 900MW를 쓰기로 했고 첫 출하는 2027년이다.",
+     "date": "2026-11-05",
+     "source": "NTT DATA",
+     "url": "https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy",
+     "grade": "회사",
+     "by": null,
+     "study": "데이터센터 현장 전원: 가스엔진, 연료전지, 가정용 배터리",
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "공급",
+     "text": "Caterpillar의 2026년 2분기 발전 장비 소매판매가 전년보다 72% 늘었고, 회사는 대형 엔진 생산능력을 2024년의 약 3배로 키우고 있다. 2027~2029년 현장 전원 공급 부족이 풀릴 수 있는 경로다.",
+     "date": "2026-08-31",
+     "source": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/caterpillar-sales-surpass-20b-growing-data-center-demand-q2-2026/827569/",
+     "grade": "2차",
+     "by": "BE",
+     "study": null,
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "수요",
+     "text": "포항 AI 데이터센터 한 곳이 비상발전기 20대, 정격 합계 61.5MW를 463.57억원에 주문했다. 납품은 2027년 5월부터다. 비상발전은 정전 대비용이며 전력망 접속을 대신하지 않는다.",
+     "date": "2026-10-21",
+     "source": "혜인",
+     "url": "https://www.haein.com/kr/company/promotion/news.php?bgu=view&idx=290",
+     "grade": "회사",
+     "by": null,
+     "study": "한국 AI 데이터센터",
+     "as_of": "2026-11-07"
+    },
+    {
+     "kind": "병목",
+     "text": "가스터빈은 만들 자리를 미리 예약해야 산다. GE Vernova의 수주와 예약은 2026년 2분기 말 116GW인데 연간 생산능력은 2026년 3분기 20GW, 2028년 24GW, 2030년 30GW로 늘릴 계획이다.",
+     "date": "2026-07-22",
+     "source": "GE Vernova",
+     "url": "https://www.gevernova.com/news/articles/ge-vernova-releases-second-quarter-2026-financial-results",
+     "grade": "회사",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    },
+    {
+     "kind": "기술",
+     "text": "Ralliant 경영진은 전력회사의 실제 수요가 여전히 전통 변압기 중심이라고 밝혔다. 반도체로 전압을 바꾸는 차세대 변압기(SST)는 아직 주된 수요가 아니다.",
+     "date": "2026-11-04",
+     "source": "Ralliant",
+     "url": "https://stockanalysis.com/stocks/ral/transcripts/719851-q3-2026/",
+     "grade": "회사",
+     "by": "RAL",
+     "study": null,
+     "as_of": "2026-12-05"
+    },
+    {
+     "kind": "병목",
+     "text": "연료전지는 납품이 현금 회수보다 빠르다. Bloom Energy의 유동 계약자산은 2025년 말 1억 7,890만 달러에서 2026년 9월 말 7억 9,280만 달러로 불었다.",
+     "date": "2026-10-31",
+     "source": "Bloom Energy 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+     "grade": "공시",
+     "by": null,
+     "study": "데이터센터 현장 전원: 가스엔진, 연료전지, 가정용 배터리",
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "공급",
+     "text": "데이터센터 현장 발전 장비는 종류마다 기다리는 시간이 다르다. 왕복동 가스엔진은 발주에서 가동까지 12~24개월, 항공기 엔진 기반 가스터빈은 약 40개월, 대형 복합화력은 최대 6년이 걸린다.",
+     "date": "2025-12-30",
+     "source": "SemiAnalysis",
+     "url": "https://newsletter.semianalysis.com/p/how-ai-labs-are-solving-the-power",
+     "grade": "2차",
+     "by": "BE",
+     "study": null,
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "가격",
+     "text": "국내 비상발전 업체는 원화로 고정한 계약을 맺고 엔진은 달러로 산다. 엔진값과 환율이 오르면 매출이 늘어도 이익률이 눌리고 이익 일부는 해외 엔진 제조사로 간다.",
+     "date": "2026-08-19",
+     "source": "한국투자증권",
+     "url": "https://m.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=158469&jkGubun=6",
+     "grade": "2차",
+     "by": null,
+     "study": "한국 AI 데이터센터",
+     "as_of": "2026-11-07"
+    },
+    {
+     "kind": "가격",
+     "text": "빠른 전원이 부족해도 대형 구매자의 협상력은 세다. Bloom Energy는 Oracle에 약 3억 2,400만 달러어치의 주식 대가를 주고 이를 앞으로의 제품 매출에서 뺀다.",
+     "date": "2026-10-31",
+     "source": "Bloom Energy 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/be-20260930.htm",
+     "grade": "공시",
+     "by": null,
+     "study": "데이터센터 현장 전원: 가스엔진, 연료전지, 가정용 배터리",
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "수요",
+     "text": "전력망을 기다리지 못하는 데이터센터가 가스엔진을 실제로 사고 있다. INNIO의 데이터센터 장비 매출은 2026년 3분기 4억 6,300만 달러로 1년 전 약 3,800만 달러에서 급증했다.",
+     "date": "2026-10-27",
+     "source": "INNIO 3분기 발표 자료",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/innioq32026earningsprese.htm",
+     "grade": "공시",
+     "by": null,
+     "study": "데이터센터 현장 전원: 가스엔진, 연료전지, 가정용 배터리",
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "공급",
+     "text": "엔진 회사의 증설 자금은 고객 선수금이 댄다. INNIO의 2026년 1~9월 영업현금흐름에는 먼저 받은 계약금 증가분 7억 9,700만 달러가 들어 있어, 수주가 꺾이면 현금이 먼저 줄 수 있다.",
+     "date": "2026-10-27",
+     "source": "INNIO 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067448/inio-20260930.htm",
+     "grade": "공시",
+     "by": null,
+     "study": "데이터센터 현장 전원: 가스엔진, 연료전지, 가정용 배터리",
+     "as_of": "2026-11-19"
     }
    ]
   },
@@ -2649,6 +2864,52 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "병목",
+     "text": "센서 공급사 VPG의 첫 휴머노이드 고객은 양산 시점이 4분기 쪽으로 밀렸고 두 번째 고객은 손을 다시 설계하고 있다. 지금 병목은 손과 관절의 설계 확정이다.",
+     "date": "2026-12-10",
+     "source": "Vishay Precision Group",
+     "url": "https://stockanalysis.com/stocks/vpg/transcripts/808398-sidoti-company-year-end-investor-conference/",
+     "grade": "회사",
+     "by": "VPG",
+     "study": null,
+     "as_of": "2026-12-20"
+    },
+    {
+     "kind": "경쟁",
+     "text": "2026년 3분기 휴머노이드 출하의 약 97%를 중국 제조사가 차지했다. 조사기관은 출하가 2026년 5.4만 대, 2027년 8.6만 대로 늘 것으로 본다.",
+     "date": "2026-11-09",
+     "source": "Smart Analytics Global",
+     "url": "https://smartanalyticsglobal.com/global-humanoid-robot-shipments-q3-2026-agibot-ubtech-unitree/",
+     "grade": "2차",
+     "by": "NVEC",
+     "study": null,
+     "as_of": "2026-12-17"
+    },
+    {
+     "kind": "수요",
+     "text": "2025년 세계 산업용 로봇 신규 설치는 60.3만 대로 11% 늘어 처음 60만 대를 넘었다.",
+     "date": "2026-09-24",
+     "source": "국제로봇연맹(IFR)",
+     "url": "https://ifr.org/ifr-press-releases/news/presidents-report-by-jane-heffner-3-2026",
+     "grade": "2차",
+     "by": "BB",
+     "study": null,
+     "as_of": "2026-12-03"
+    },
+    {
+     "kind": "수요",
+     "text": "VPG 최고경영자는 휴머노이드가 대량 생산되면 한 대에 자사 센서 부품이 $150~250어치 들어갈 것으로 예상했다. 확정된 거래 가격은 아니다.",
+     "date": "2026-05-12",
+     "source": "Vishay Precision Group",
+     "url": "https://stockanalysis.com/stocks/vpg/transcripts/555213-q1-2026/",
+     "grade": "회사",
+     "by": "VPG",
+     "study": null,
+     "as_of": "2026-12-20"
     }
    ]
   },
@@ -3599,6 +3860,85 @@
      "week": "2026-W52",
      "pulse": "UP"
     }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "텍사스 전력망의 데이터센터 영향 조사에 응답한 접속 신청이 약 177GW다. 신청 용량이며 확정 주문이나 가동 용량이 아니다.",
+     "date": "2026-11-05",
+     "source": "ERCOT",
+     "url": "https://www.ercot.com/files/docs/2026/11/05/Community-Impact-RFI-PUC-Update.pdf",
+     "grade": "공시",
+     "by": "INIO",
+     "study": null,
+     "as_of": "2026-12-01"
+    },
+    {
+     "kind": "가격",
+     "text": "미국 주택용 평균 전기요금이 2024년 kWh당 16.48센트에서 2025년 17.23센트로 올랐다.",
+     "date": "2026-10-21",
+     "source": "미국 에너지정보청(EIA)",
+     "url": "https://www.eia.gov/electricity/Annual/table.php?t=epa_02_04.html",
+     "grade": "공시",
+     "by": "RUN",
+     "study": null,
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "수요",
+     "text": "미국 데이터센터의 전력 사용은 2024년 177~192TWh에서 2030년 380~790TWh로 늘 것으로 추정된다. 전부 현장 발전 주문이 되는 것은 아니다.",
+     "date": "2026-02-28",
+     "source": "EPRI",
+     "url": "https://powering-intelligence.epri.com/executive-summary.html",
+     "grade": "2차",
+     "by": null,
+     "study": "데이터센터 현장 전원: 가스엔진, 연료전지, 가정용 배터리",
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "가격",
+     "text": "미국 동부 전력시장 PJM의 2027/28년 용량 경매가 상한가인 MW·일당 333.44달러에 낙찰됐고, 신뢰도 기준보다 6,623MW가 모자랐다.",
+     "date": "2025-12-31",
+     "source": "Jones Day",
+     "url": "https://www.jonesday.com/en/insights/2025/12/ferc-issues-anticipated-order-on-data-center-colocation-in-pjm-region",
+     "grade": "2차",
+     "by": "BE",
+     "study": null,
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "병목",
+     "text": "데이터센터 접속 대기열에는 중복되거나 투기성인 계획이 섞여 있어 그대로 더하면 수요가 부풀려진다. 최근 12개월 사이 여러 나라가 데이터센터 전력 정책을 잇달아 내놓았다.",
+     "date": "2026-10-14",
+     "source": "국제에너지기구(IEA)",
+     "url": "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+     "grade": "2차",
+     "by": "APLD",
+     "study": null,
+     "as_of": "2026-11-08"
+    },
+    {
+     "kind": "수요",
+     "text": "미국 데이터센터의 2030년 전력 사용량은 기준 649TWh로 미국 전체의 11.8%로 추정된다. 추정 범위는 521~843TWh로 넓다.",
+     "date": "2026-06-30",
+     "source": "미국 로런스버클리 국립연구소",
+     "url": "https://bies.lbl.gov/publications/united-states-data-center-energy-2025",
+     "grade": "2차",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    },
+    {
+     "kind": "정책",
+     "text": "미국 규제 당국이 6개 전력시장 운영기관에 대형 전력 수요의 접속 규칙을 다시 검토하게 했다. 데이터센터의 개시 시점을 전력 접속이 정하는 단계에 들어섰다.",
+     "date": "2026-06-18",
+     "source": "미국 연방에너지규제위원회(FERC)",
+     "url": "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration",
+     "grade": "2차",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    }
    ]
   },
   {
@@ -3963,6 +4303,10 @@
      "name": "Fervo Energy",
      "chain_position": "차세대 지열 발전 개발·운영",
      "note": "MODE B 2026-09-18 DD: 차세대 지열 발전 사업. Cape Phase I 가동과 후속 송전·인도점 해결이 계약의 실물 전환 관문이며 option/framework를 확정 PPA와 분리한다. | 지열 하위영역: UTL-03 기존 태양광·풍력 지표/티어를 이 기업의 증거 또는 개별 등급으로 전용하지 않음."
+    },
+    {
+     "ticker": "RUN",
+     "name": "Sunrun"
     }
    ],
    "tier": "NEUTRAL",
@@ -3992,6 +4336,30 @@
     {
      "week": "2026-W52",
      "pulse": "FLAT"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "기술",
+     "text": "캘리포니아에서 Sunrun과 Tesla의 가정용 배터리를 묶어 최대 745MW를 전력망에 공급했다. 몇 시간짜리 피크 대응이며 데이터센터의 상시 전원을 대신하지는 못한다.",
+     "date": "2026-10-14",
+     "source": "Sunrun",
+     "url": "https://investors.sunrun.com/news-events/press-releases/detail/384/sunrun-leads-record-grid-dispatch-delivering-enough-energy",
+     "grade": "회사",
+     "by": "RUN",
+     "study": null,
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "수요",
+     "text": "2026년 2분기 미국 주택용 태양광 설치가 995MWdc로 전년보다 12% 줄었다. 전기요금이 올라도 금리, 공사 허가, 계약의 불확실성이 구매를 막는다.",
+     "date": "2026-09-30",
+     "source": "SEIA·Wood Mackenzie",
+     "url": "https://seia.org/research-resources/us-solar-market-insight/",
+     "grade": "2차",
+     "by": "RUN",
+     "study": null,
+     "as_of": "2026-11-19"
     }
    ]
   },
@@ -4252,6 +4620,14 @@
      "name": "Rambus",
      "chain_position": "메모리 인터페이스 칩·IP 설계",
      "note": "MODE B 2026-09-15 DD: 메모리 인터페이스 칩과 IP 사업. MRDIMM content 확대와 SOCAMM2 구조 변화는 별개이며 새 아키텍처가 모두 더 많은 Rambus content를 뜻하지 않는다."
+    },
+    {
+     "ticker": "CBRS",
+     "name": "Cerebras Systems"
+    },
+    {
+     "ticker": "LSCC",
+     "name": "Lattice Semiconductor"
     }
    ],
    "tier": "WARM",
@@ -4281,6 +4657,85 @@
     {
      "week": "2026-W52",
      "pulse": "FLAT"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "Cloudflare가 약 79억 달러 규모의 CPU 관련 전용 인프라 계약을 맺었다. 계약 기간은 인도·검수 뒤 물량별로 84개월이다. CPU 인프라에도 별도 예산이 실제로 잡힌다는 증거다.",
+     "date": "2026-12-10",
+     "source": "Cloudflare",
+     "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+     "grade": "공시",
+     "by": "ARM",
+     "study": null,
+     "as_of": "2026-12-16"
+    },
+    {
+     "kind": "경쟁",
+     "text": "OpenAI의 GPT-6 Astra 고속 서비스가 엔비디아 Blackwell에서 상용으로 제공됐다. 고속 추론도 전용 칩 없이 범용 GPU로 팔 수 있음을 보여준다.",
+     "date": "2026-10-01",
+     "source": "NVIDIA",
+     "url": "https://blogs.nvidia.com/blog/gpus-openai-gpt-6-astra-ultrafast/",
+     "grade": "회사",
+     "by": "CBRS",
+     "study": null,
+     "as_of": "2026-12-16"
+    },
+    {
+     "kind": "수요",
+     "text": "서버의 전원·보안을 제어하는 칩 수요는 AI 서버뿐 아니라 일반 서버와 유선 네트워크에서도 함께 늘고 있다.",
+     "date": "2026-11-03",
+     "source": "Lattice Semiconductor",
+     "url": "https://www.sec.gov/Archives/edgar/data/855658/000119312526445613/d34154d10q.htm",
+     "grade": "공시",
+     "by": "LSCC",
+     "study": null,
+     "as_of": "2026-12-05"
+    },
+    {
+     "kind": "경쟁",
+     "text": "큰 고객이 AI 칩을 직접 설계한다. Meta의 MTIA 300은 216GB HBM3E에 네트워크 기능까지 넣었다. 설계를 돕는 회사에는 기회지만 고객이 기술을 내재화하면 이익률이 눌릴 수 있다.",
+     "date": "2026-08-24",
+     "source": "Meta",
+     "url": "https://engineering.fb.com/2026/08/24/networking-traffic/mtia-300-meta-training-chip-built-in-nics/",
+     "grade": "회사",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    },
+    {
+     "kind": "수요",
+     "text": "전 세계 서버 CPU 출하는 2026년 31%, 2027년 40% 넘게 늘어날 전망이다.",
+     "date": "2026-10-22",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/presscenter/news/20261022-13279.html",
+     "grade": "2차",
+     "by": "ARM",
+     "study": null,
+     "as_of": "2026-12-16"
+    },
+    {
+     "kind": "경쟁",
+     "text": "엔비디아가 저지연 추론 전용 칩 Groq 3 LPX의 양산을 발표했다. 전문 칩 회사들이 노리던 초고속 추론 시장에 엔비디아가 직접 들어왔다.",
+     "date": "2026-08-24",
+     "source": "NVIDIA",
+     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Groq-3-LPX-Now-in-Full-Production-With-World-Class-Speed-for-Agentic-AI/default.aspx",
+     "grade": "회사",
+     "by": "CBRS",
+     "study": null,
+     "as_of": "2026-12-16"
+    },
+    {
+     "kind": "경쟁",
+     "text": "2026년 서버 CPU 출하에서 Arm 계열은 20%를 넘고 AMD는 약 27%를 차지할 전망이다.",
+     "date": "2026-10-22",
+     "source": "TrendForce",
+     "url": "https://www.trendforce.com/presscenter/news/20261022-13279.html",
+     "grade": "2차",
+     "by": "ARM",
+     "study": null,
+     "as_of": "2026-12-16"
     }
    ]
   },
@@ -4455,6 +4910,41 @@
      "week": "2026-W52",
      "pulse": "UP"
     }
+   ],
+   "bottom_up": [
+    {
+     "kind": "공급",
+     "text": "onsemi가 체코의 SiC 전력반도체 일관생산 증설 사업을 끝내기로 정부와 합의했다. 기존 생산은 이어간다. AI 전력 수요가 늘어도 모든 전력칩 증설이 함께 늘지는 않는다.",
+     "date": "2026-11-06",
+     "source": "onsemi",
+     "url": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-and-czech-ministry-of-industry-and-trade-agree-to-conclude-sic-expansion-project-reaffirm-partnership",
+     "grade": "회사",
+     "by": "INTT",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "기술",
+     "text": "칩을 묶는 패키지가 계속 커진다. TSMC는 대형 연산 칩과 HBM 약 20개를 한 패키지에 담는 CoWoS(노광 한 번 크기의 14배)를 2028년에 내놓을 계획이다.",
+     "date": "2026-04-22",
+     "source": "TSMC",
+     "url": "https://pr.tsmc.com/english/news/3302",
+     "grade": "회사",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    },
+    {
+     "kind": "수요",
+     "text": "Texas Instruments의 아날로그 매출은 32% 늘었지만 최근 12개월 설비투자는 48억1700만 달러에서 25억7800만 달러로 줄었다. 칩 수요 회복이 곧바로 설비 증설을 뜻하지 않는다.",
+     "date": "2026-10-21",
+     "source": "Texas Instruments",
+     "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns",
+     "grade": "회사",
+     "by": "INTT",
+     "study": null,
+     "as_of": "2026-12-04"
+    }
    ]
   },
   {
@@ -4607,6 +5097,10 @@
     {
      "ticker": "FORM",
      "name": "FormFactor"
+    },
+    {
+     "ticker": "INTT",
+     "name": "inTEST"
     }
    ],
    "tier": "HEAT",
@@ -4646,6 +5140,96 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "Teradyne의 2026년 3분기 반도체 시험 매출은 약 $1.07B로 전년 약 $606M에서 크게 늘었다. 칩 시험 장비에 돈이 몰리고 있다.",
+     "date": "2026-10-27",
+     "source": "Teradyne",
+     "url": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results",
+     "grade": "회사",
+     "by": "VPG",
+     "study": null,
+     "as_of": "2026-12-20"
+    },
+    {
+     "kind": "수요",
+     "text": "2026년 3분기 세계 반도체 장비 청구액은 $48.84B로 전년보다 45% 늘었다.",
+     "date": "2026-12-03",
+     "source": "SEMI",
+     "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports",
+     "grade": "2차",
+     "by": "KEYS",
+     "study": null,
+     "as_of": "2026-12-07"
+    },
+    {
+     "kind": "공급",
+     "text": "칩 검사용 카드 업체 Technoprobe가 2027년 말까지 연 매출 약 20억 유로를 감당할 설비를 갖추겠다고 밝혔다. 2026년 매출 안내는 10억5000만~10억6500만 유로다.",
+     "date": "2026-11-11",
+     "source": "Technoprobe",
+     "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-11/20261111_191703.pdf",
+     "grade": "회사",
+     "by": "FORM",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "병목",
+     "text": "일부 반도체 검사장비의 납기가 18개월까지 길어져 고객이 장비를 받기 훨씬 전에 발주하고 있다. 지금 주변 장비 주문에는 앞당겨진 물량이 섞였을 수 있다.",
+     "date": "2026-11-06",
+     "source": "inTEST 경영진 실적 발표",
+     "url": "https://stockanalysis.com/stocks/intt/transcripts/729161-q3-2026/",
+     "grade": "회사",
+     "by": "INTT",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "공급",
+     "text": "SK하이닉스는 HBM4 웨이퍼 검사장비를 국내 업체에 반복해서 발주한다. 디아이 자회사 디지털프론티어는 2026년 1월 997.5억원, 3월 962.5억원에 이어 8월 361억원어치를 받았다.",
+     "date": "2026-08-06",
+     "source": "디아이 공시",
+     "url": "https://kind.krx.co.kr/external/2026/08/07/000067/20260806000773/91805.htm",
+     "grade": "공시",
+     "by": null,
+     "study": "메모리 후공정 테스트 가치사슬",
+     "as_of": "2026-09-05"
+    },
+    {
+     "kind": "수요",
+     "text": "Micron의 2027 회계연도 설비투자는 상반기에만 약 250억 달러이고 하반기는 더 크다. 다만 늘어난 금액의 절반 이상이 건물이어서 장비 주문은 총액만큼 늘지 않는다.",
+     "date": "2026-09-30",
+     "source": "Micron",
+     "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf",
+     "grade": "회사",
+     "by": "FORM",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "병목",
+     "text": "메모리 검사장비 수요가 HBM과 D램에서 나온다. Teradyne의 메모리 매출은 세 분기 연속 2억 달러를 넘었고, 회사는 HBM과 D램 검사 수요가 강하다고 밝혔다.",
+     "date": "2026-07-31",
+     "source": "Teradyne 2026년 2분기 10-Q",
+     "url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-327715/ter-20260628.htm",
+     "grade": "공시",
+     "by": null,
+     "study": "메모리 후공정 테스트 가치사슬",
+     "as_of": "2026-09-05"
+    },
+    {
+     "kind": "경쟁",
+     "text": "SK하이닉스는 HBM4 웨이퍼 검사장비를 한 곳에만 맡기지 않는다. 유니테스트도 226.8억원 계약을 따냈다. 대금은 장비를 들일 때 90%, 설치를 마친 뒤 10%를 받아 수주와 현금 사이에 시차가 있다.",
+     "date": "2026-07-23",
+     "source": "유니테스트 공시",
+     "url": "https://kind.krx.co.kr/external/2026/07/23/000301/20260723000686/70370.htm",
+     "grade": "공시",
+     "by": null,
+     "study": "메모리 후공정 테스트 가치사슬",
+     "as_of": "2026-09-05"
     }
    ]
   },
@@ -4987,6 +5571,63 @@
      "week": "2026-W52",
      "pulse": "DOWN"
     }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "엔비디아의 공급 구매 약정이 2790억 달러에서 3900억 달러로 늘었고, 가장 큰 이유는 장기 메모리 조달이다.",
+     "date": "2026-11-17",
+     "source": "NVIDIA",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+     "grade": "공시",
+     "by": "FORM",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "기술",
+     "text": "HBM 경쟁은 물량에서 속도와 전력 효율로 옮겨 간다. SK하이닉스는 핀당 16Gbps인 HBM4E 12단 견본을 고객에게 보냈다.",
+     "date": "2026-06-18",
+     "source": "SK하이닉스",
+     "url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
+     "grade": "회사",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    },
+    {
+     "kind": "기술",
+     "text": "Micron이 HBM4 12단 제품의 대량 생산에 들어갔다. 대역폭은 HBM3E의 2.3배이고, 견본을 낸 16단은 12단보다 용량이 33% 크다. 쌓는 칩이 늘고 속도가 빨라질수록 검사가 어려워진다.",
+     "date": "2026-03-16",
+     "source": "Micron",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx",
+     "grade": "회사",
+     "by": null,
+     "study": "메모리 후공정 테스트 가치사슬",
+     "as_of": "2026-09-05"
+    },
+    {
+     "kind": "수요",
+     "text": "SK hynix는 2027~28년 생산능력의 절반이 넘는 물량을 고객 14곳과의 장기 계약으로 묶었다.",
+     "date": "2026-10-28",
+     "source": "SK hynix",
+     "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+     "grade": "회사",
+     "by": "FORM",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "공급",
+     "text": "삼성전자가 1c D램과 4나노 베이스 다이를 쓴 HBM4를 양산 출하했다.",
+     "date": "2026-02-12",
+     "source": "삼성전자",
+     "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%84%B8%EA%B3%84-%EC%B5%9C%EC%B4%88-%EC%97%85%EA%B3%84-%EC%B5%9C%EA%B3%A0-%EC%84%B1%EB%8A%A5%EC%9D%98-hbm4-%EC%96%91%EC%82%B0-%EC%B6%9C%ED%95%98",
+     "grade": "회사",
+     "by": null,
+     "study": "메모리 후공정 테스트 가치사슬",
+     "as_of": "2026-09-05"
+    }
    ]
   },
   {
@@ -5235,6 +5876,34 @@
      "name": "Rambus",
      "chain_position": "서버 메모리 모듈 chipset",
      "note": "MODE B 2026-09-15 DD: 메모리 인터페이스 칩과 IP 사업. MRDIMM content 확대와 SOCAMM2 구조 변화는 별개이며 새 아키텍처가 모두 더 많은 Rambus content를 뜻하지 않는다."
+    },
+    {
+     "ticker": "ATEN",
+     "name": "A10 Networks"
+    },
+    {
+     "ticker": "CSCO",
+     "name": "Cisco Systems"
+    },
+    {
+     "ticker": "KEYS",
+     "name": "Keysight Technologies"
+    },
+    {
+     "ticker": "QMCO",
+     "name": "Quantum Corporation"
+    },
+    {
+     "ticker": "RAL",
+     "name": "Ralliant"
+    },
+    {
+     "ticker": "SILC",
+     "name": "Silicom"
+    },
+    {
+     "ticker": "VPG",
+     "name": "Vishay Precision Group"
     }
    ],
    "tier": "WARM",
@@ -5264,6 +5933,140 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "공급",
+     "text": "후지필름이 약 100억 엔을 들여 데이터 보관용 테이프 생산능력을 약 5배로 늘린다. 공급 부족이 풀리면 장비는 팔기 쉬워지지만 가격은 지키기 어려워질 수 있다.",
+     "date": "2026-10-29",
+     "source": "후지필름",
+     "url": "https://www.fujifilm.com/de/en/news/hq/14137",
+     "grade": "회사",
+     "by": "QMCO",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "경쟁",
+     "text": "2026년 3분기 데이터센터 이더넷 스위치 매출 점유율은 NVIDIA 20.3%, Arista 18.5%, Cisco 17.6%다. 전체 스위치에서는 Cisco가 27.6%로 1위다.",
+     "date": "2026-12-10",
+     "source": "IDC",
+     "url": "https://www.idc.com/resource-center/blog/ethernet-switch-market-surges-51-4-to-22-3b-in-3q26-as-ai-infrastructure-demand-drives-record-datacenter-spending/",
+     "grade": "2차",
+     "by": "CSCO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "가격",
+     "text": "시험 장비용 정밀 저항기 등 VPG 센서 부문의 3분기 물량은 29.0% 늘었지만 평균 판매가격은 매출을 2.4% 깎았다. 수요가 강해도 부품 단가는 오르지 않았다.",
+     "date": "2026-11-04",
+     "source": "Vishay Precision Group",
+     "url": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926034772/vpg20260805_10q.htm",
+     "grade": "공시",
+     "by": "VPG",
+     "study": null,
+     "as_of": "2026-12-20"
+    },
+    {
+     "kind": "수요",
+     "text": "앱 전송 장비의 교체 주문은 2027년 4~9월에 전년보다 줄어들 전망이다. 구형 장비의 소프트웨어 지원이 2027년 1~3월에 끝나면서 교체 수요가 앞에 몰렸다.",
+     "date": "2026-10-27",
+     "source": "F5 실적 콜(제3자 전사)",
+     "url": "https://stockanalysis.com/stocks/ffiv/transcripts/716226-q4-2026/",
+     "grade": "회사",
+     "by": "FFIV",
+     "study": null,
+     "as_of": "2026-12-20"
+    },
+    {
+     "kind": "수요",
+     "text": "메모리 원가 부담으로 스마트폰 출하가 줄고 있다. 높은 칩당 사용료가 일부를 메웠지만 스마트폰용 설계 사용료는 전년 대비 정체다.",
+     "date": "2026-11-11",
+     "source": "SoftBank·Arm 대담",
+     "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-arm_q2fy2026_02_en.pdf",
+     "grade": "회사",
+     "by": "ARM",
+     "study": null,
+     "as_of": "2026-12-16"
+    },
+    {
+     "kind": "기술",
+     "text": "800G와 1.6T 광통신 부품이 양산 검사 단계에 들어갔고, 광소자를 칩 가까이 붙이는 차세대 방식(CPO·NPO)에서도 검사 장비 매출이 나오기 시작했다.",
+     "date": "2026-11-19",
+     "source": "Keysight Technologies",
+     "url": "https://s22.q4cdn.com/444849635/files/doc_earnings/2026/q4/transcript/Q4-FY2026-Prepared-Remarks.pdf",
+     "grade": "회사",
+     "by": "KEYS",
+     "study": null,
+     "as_of": "2026-12-07"
+    },
+    {
+     "kind": "공급",
+     "text": "맞춤형 네트워크 장비 업체 Silicom은 확정 주문을 보통 1~2주 안에 납품해야 하지만 일부 부품은 16~20주 이상 먼저 사야 한다. 재고 증가가 곧 확정 수요를 뜻하지 않는다.",
+     "date": "2026-04-28",
+     "source": "Silicom",
+     "url": "https://www.sec.gov/Archives/edgar/data/916793/000117891326002258/zk2635063.htm",
+     "grade": "공시",
+     "by": "SILC",
+     "study": null,
+     "as_of": "2026-12-06"
+    },
+    {
+     "kind": "경쟁",
+     "text": "엔비디아 GB300과 Vera Rubin 서버 랙의 Lenovo 구성표에는 관리 펌웨어로 AMI, 관리 칩으로 ASPEED, 외부 보안 칩으로 Microchip이 올라 있다.",
+     "date": "2026-12-02",
+     "source": "Lenovo",
+     "url": "https://lenovopress.lenovo.com/lp2527-lenovo-nvidia-vera-rubin-nvl72#system-management",
+     "grade": "회사",
+     "by": "LSCC",
+     "study": null,
+     "as_of": "2026-12-05"
+    },
+    {
+     "kind": "경쟁",
+     "text": "Chroma가 대형 전원업체의 고전압 직류 시험실에 연속 1,080kW, 최대 1,728kW 설비를 구축했다. 데이터센터 전원 시험 장비는 이미 여러 회사가 경쟁한다.",
+     "date": "2026-09-09",
+     "source": "Chroma",
+     "url": "https://www.chromaate.com/en/newsroom/news1204",
+     "grade": "회사",
+     "by": "RAL",
+     "study": null,
+     "as_of": "2026-12-05"
+    },
+    {
+     "kind": "가격",
+     "text": "대형 클라우드 고객은 네트워크 장비 회사에서 주식까지 받아 낸다. 마이크로소프트는 A10 구매 실적에 따라 최대 80만 주를 주당 0.01달러에 살 권리를 받았고, 그 가치는 A10 매출에서 차감된다.",
+     "date": "2026-11-06",
+     "source": "A10 Networks",
+     "url": "https://www.sec.gov/Archives/edgar/data/1580808/000162828026071687/aten-20260930.htm",
+     "grade": "공시",
+     "by": "ATEN",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "경쟁",
+     "text": "가속기끼리 잇는 연결망에서 NVIDIA의 독자 규격 NVLink에 맞서는 개방형 규격 UALink가 나왔다. 최대 1,024개 가속기를 묶고, 짧은 거리에서는 여전히 구리선을 쓴다.",
+     "date": "2025-04-08",
+     "source": "UALink 컨소시엄",
+     "url": "https://ualinkconsortium.org/faq/",
+     "grade": "2차",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    },
+    {
+     "kind": "수요",
+     "text": "표준 테이프 출하 용량이 2026년 1분기에 전년 대비 57% 늘었다. 2025년 연간은 160.3EB로 2024년 176.5EB보다 약 9% 적었다. 압축을 가정한 용량이며 매출이 아니다.",
+     "date": "2026-09-01",
+     "source": "LTO Program",
+     "url": "https://www.lto.org/2026/09/lto-capacity-shipments-grow-57-yoy-in-q1-2026-as-ai-and-archive-demand-accelerates/",
+     "grade": "회사",
+     "by": "QMCO",
+     "study": null,
+     "as_of": "2026-12-22"
     }
    ]
   },
@@ -5472,6 +6275,38 @@
      "name": "JFrog",
      "chain_position": "소프트웨어 공급망·DevOps/DevSecOps·바이너리/AI 자산 관리",
      "note": "MODE B 2026-10-04 DD: 클라우드·대형고객 확장과 보안/거버넌스 제품. AI 기여·계약/사용/매출 및 SBC/희석 구분."
+    },
+    {
+     "ticker": "0158S0.KQ",
+     "name": "엘리스그룹"
+    },
+    {
+     "ticker": "300080.KQ",
+     "name": "플리토"
+    },
+    {
+     "ticker": "4704.T",
+     "name": "Trend Micro"
+    },
+    {
+     "ticker": "ATEN",
+     "name": "A10 Networks"
+    },
+    {
+     "ticker": "BB",
+     "name": "BlackBerry"
+    },
+    {
+     "ticker": "CHKP",
+     "name": "Check Point Software Technologies"
+    },
+    {
+     "ticker": "CSCO",
+     "name": "Cisco Systems"
+    },
+    {
+     "ticker": "QLYS",
+     "name": "Qualys"
     }
    ],
    "tier": "WARM",
@@ -5506,6 +6341,140 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "정책",
+     "text": "일본의 공급망 보안 평가 제도는 3·4등급 신청을 2027년 3월에 받기 시작할 예정이다. 특정 제품을 사라는 제도는 아니다.",
+     "date": "2026-12-16",
+     "source": "일본 정보처리추진기구(IPA)",
+     "url": "https://www.ipa.go.jp/security/scs/details.html",
+     "grade": "공시",
+     "by": "4704.T",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "수요",
+     "text": "세계 방화벽 매출은 2026년 3분기에 19% 늘었고, 소프트웨어로 돌리는 가상 방화벽은 31% 늘었다.",
+     "date": "2026-12-08",
+     "source": "Dell'Oro Group",
+     "url": "https://www.delloro.com/newsroom/network-security-market-3q-2026/",
+     "grade": "2차",
+     "by": "CHKP",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "가격",
+     "text": "양자내성암호는 따로 돈을 받기 어려운 기본 기능이 되고 있다. AWS는 로드밸런서의 고객 쪽 연결에 이 암호 정책을 추가 요금 없이 제공한다.",
+     "date": "2026-11-20",
+     "source": "AWS",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/alb-cnsa-2-0-tls-policies/",
+     "grade": "회사",
+     "by": "FFIV",
+     "study": null,
+     "as_of": "2026-12-20"
+    },
+    {
+     "kind": "정책",
+     "text": "미국 연방기관에 클라우드를 파는 업체는 2026년 12월 7일부터 새 취약점 대응 규칙을 따라야 한다. 기본 유예는 2027년 3월 7일에 끝난다.",
+     "date": "2026-12-07",
+     "source": "FedRAMP",
+     "url": "https://www.fedramp.gov/vdr-migration/",
+     "grade": "공시",
+     "by": "QLYS",
+     "study": null,
+     "as_of": "2026-12-07"
+    },
+    {
+     "kind": "정책",
+     "text": "미국 국가안보국이 국가안보 시스템에 양자내성암호로 즉시 전환하라고 권고했다. 일반 기업에 전용 장비 구매를 요구하는 문서는 아니다.",
+     "date": "2026-12-02",
+     "source": "미국 국가안보국(NSA)",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "grade": "공시",
+     "by": "SILC",
+     "study": null,
+     "as_of": "2026-12-06"
+    },
+    {
+     "kind": "가격",
+     "text": "Cloudflare 망에서 브라우저 연결의 약 73%가 이미 양자내성 방식으로 암호화됐지만 회사는 전환에 추가 요금을 받지 않는다. 기술이 빨리 퍼져도 추가 매출은 0일 수 있다.",
+     "date": "2026-12-03",
+     "source": "Cloudflare",
+     "url": "https://blog.cloudflare.com/project-quantum-leap/",
+     "grade": "회사",
+     "by": null,
+     "study": "AI 사이버보안 산업 지도",
+     "as_of": "2026-12-05"
+    },
+    {
+     "kind": "경쟁",
+     "text": "실시간 통역이 대형 AI 모델의 기본 기능이 되고 있다. 구글의 Gemini 4는 70개가 넘는 언어의 실시간 음성 번역을 지원한다.",
+     "date": "2026-12-02",
+     "source": "Google DeepMind",
+     "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+     "grade": "회사",
+     "by": "300080.KQ",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "수요",
+     "text": "AI 데이터센터가 늘 때마다 보안 장비도 새로 깔린다. 첨단 AI 모델을 만드는 한 회사가 첫 데이터센터에 이어 다섯 곳에 Fortinet 방화벽을 추가로 표준 채택했다.",
+     "date": "2026-10-28",
+     "source": "Fortinet",
+     "url": "https://investor.fortinet.com/static-files/4c66c3b5-3dc7-4bfa-ab92-c021c681dc7b#page=4",
+     "grade": "회사",
+     "by": "ATEN",
+     "study": null,
+     "as_of": "2026-12-04"
+    },
+    {
+     "kind": "수요",
+     "text": "AI가 코드를 쓰면서 개발 자동화 작업이 급증했다. GitHub Actions 작업은 1년 새 140억 건에서 454억 건으로 늘었고, 9월 코드 변경 요청의 40% 이상을 에이전트가 시작했다.",
+     "date": "2026-10-28",
+     "source": "GitHub",
+     "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+     "grade": "회사",
+     "by": "FROG",
+     "study": null,
+     "as_of": "2026-11-28"
+    },
+    {
+     "kind": "경쟁",
+     "text": "보안 제품이 큰 플랫폼으로 합쳐지고 있다. CrowdStrike가 Zscaler를 전액 주식으로 인수하기로 합의했다. 기업가치 약 439억 달러 규모이며 아직 끝나지 않은 조건부 거래다.",
+     "date": "2026-11-23",
+     "source": "CrowdStrike",
+     "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero",
+     "grade": "회사",
+     "by": "SAIL",
+     "study": null,
+     "as_of": "2026-11-25"
+    },
+    {
+     "kind": "경쟁",
+     "text": "시스템 구축과 운영으로 버는 회사도 GPU에 직접 투자한다. LG CNS의 신규 GPU 투자는 약 3,800억원이며 고객과 가동률, 회수 기간은 공개되지 않았다.",
+     "date": "2026-10-30",
+     "source": "LG CNS",
+     "url": "https://www.lgcns.com/kr/newsroom/press/detail.ax-2610-6",
+     "grade": "회사",
+     "by": null,
+     "study": "한국 AI 데이터센터",
+     "as_of": "2026-11-07"
+    },
+    {
+     "kind": "공급",
+     "text": "AI 기능을 붙인 보안 소프트웨어는 매출보다 클라우드·AI 사용료가 먼저 는다. 트렌드마이크로의 분기 클라우드 비용은 1년 새 69.35억 엔에서 103.27억 엔으로 늘었다.",
+     "date": "2026-11-12",
+     "source": "트렌드마이크로 실적 자료",
+     "url": "https://www.trendmicro.com/content/dam/trendmicro/global/ja/about/investor-relations/reports-presentation/2026/2026q3/Y2026Q3_CFO_J_final.pdf",
+     "grade": "회사",
+     "by": "4704.T",
+     "study": null,
+     "as_of": "2026-12-22"
     }
    ]
   },
@@ -5624,6 +6593,14 @@
      "name": "Fair Isaac",
      "chain_position": "신용점수 인프라",
      "note": "connected 귀속(primary=ITC-07) · 딥다이브 완료(B4)"
+    },
+    {
+     "ticker": "FIGR",
+     "name": "Figure Technology Solutions"
+    },
+    {
+     "ticker": "RSKD",
+     "name": "Riskified"
     }
    ],
    "tier": "WARM",
@@ -5658,6 +6635,30 @@
     {
      "week": "2026-W52",
      "pulse": "FLAT"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "경쟁",
+     "text": "ChatGPT 지갑은 위험관리 회사 네 곳(Forter, Riskified, Sardine, Signifyd)과 결제대행사 세 곳(Adyen, Checkout.com, Stripe)을 함께 골랐다. AI 쇼핑 결제에서 한 회사가 길목을 독점하지 못했다.",
+     "date": "2026-11-13",
+     "source": "OpenAI",
+     "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+     "grade": "회사",
+     "by": "RSKD",
+     "study": null,
+     "as_of": "2026-12-15"
+    },
+    {
+     "kind": "기술",
+     "text": "AI 에이전트 결제가 기업 간 송장에서 실거래 시범 단계에 들어갔다. Visa가 BILL, Billtrust와 구매자·공급자 플랫폼을 잇는 첫 실거래 시범을 시작했다.",
+     "date": "2026-10-20",
+     "source": "Visa",
+     "url": "https://investor.visa.com/news/news-details/2026/Visa-BILL-and-Billtrust-Launch-First-Live-Pilot-for-Trusted-AI-Agent-Payments-Between-Buyer-and-Supplier-Platforms/default.aspx",
+     "grade": "회사",
+     "by": "RSKD",
+     "study": null,
+     "as_of": "2026-12-15"
     }
    ]
   },
@@ -5807,6 +6808,41 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "AT&T, Verizon, T-Mobile의 합작사가 위성과 휴대폰을 직접 잇는 서비스의 첫 파트너로 AST SpaceMobile을 골랐다. 최종 계약은 아직 맺지 않았다.",
+     "date": "2026-12-21",
+     "source": "AST SpaceMobile",
+     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+     "grade": "회사",
+     "by": "FLY",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "경쟁",
+     "text": "EchoStar가 SpaceX와 주파수 매매 계약을 발표하며 한 달 전 맺은 위성 제작 계약을 해지했다. 고객 사정만으로 큰 위성 주문이 사라질 수 있다.",
+     "date": "2025-09-08",
+     "source": "MDA Space",
+     "url": "https://mda-en.investorroom.com/2025-09-08-MDA-SPACE-PROVIDES-UPDATE-ON-ECHOSTAR-CONTRACT",
+     "grade": "회사",
+     "by": "MDA.TO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "공급",
+     "text": "통신사가 데이터센터를 떼어내 외부 자본으로 키운다. SK텔레콤은 분할 회사에 KKR과 IMM의 투자를 받기로 했고, 모든 단계가 끝나면 지분은 SK텔레콤 51%, KKR 29%, IMM 20%가 된다.",
+     "date": "2026-08-27",
+     "source": "SK텔레콤",
+     "url": "https://news.sktelecom.com/en/3290",
+     "grade": "회사",
+     "by": null,
+     "study": "한국 AI 데이터센터",
+     "as_of": "2026-11-07"
     }
    ]
   },
@@ -6069,6 +7105,10 @@
      "name": "Uber Technologies",
      "chain_position": "모빌리티·배달 마켓플레이스",
      "note": "2Q26 총예약 $58.0B·FCF $2.79B · 딥다이브 완료(UPDATE-7 B5)"
+    },
+    {
+     "ticker": "CRTO",
+     "name": "Criteo"
     }
    ],
    "tier": "WARM",
@@ -6100,6 +7140,41 @@
     {
      "week": "2026-W52",
      "pulse": "FLAT"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "경쟁",
+     "text": "광고 지면을 직접 가진 유통사가 광고 성장을 가져간다. 월마트 커넥트 매출은 인수 효과(VIZIO·Vibe)를 빼고 36% 늘었다.",
+     "date": "2026-11-19",
+     "source": "월마트",
+     "url": "https://corporate.walmart.com/content/corporate/en_us/news/2026/11/walmart-releases-q3-fy27-earnings.html",
+     "grade": "회사",
+     "by": "CRTO",
+     "study": null,
+     "as_of": "2026-11-30"
+    },
+    {
+     "kind": "경쟁",
+     "text": "아마존 광고 도구로도 ChatGPT 광고를 집행할 수 있게 됐다. 미국 일부 광고주가 시험 중이며, ChatGPT 광고를 사는 길이 여러 중개사로 열리고 있다.",
+     "date": "2026-09-10",
+     "source": "Amazon Ads",
+     "url": "https://advertising.amazon.com/library/news/amazon-ads-chat-gpt-advertising-integration",
+     "grade": "회사",
+     "by": "CRTO",
+     "study": null,
+     "as_of": "2026-11-30"
+    },
+    {
+     "kind": "수요",
+     "text": "미국 광고비 2026년 성장률 전망이 9.5%에서 12.3%로, 유통사 데이터를 쓰는 커머스 광고는 12.1%에서 13.6%로 올라갔다.",
+     "date": "2026-09-10",
+     "source": "IAB",
+     "url": "https://www.iab.com/news/iab-raises-2026-u-s-ad-spend-forecast/",
+     "grade": "2차",
+     "by": "CRTO",
+     "study": null,
+     "as_of": "2026-11-30"
     }
    ]
   },
@@ -6555,6 +7630,14 @@
      "note": "PDUFA 2026-11-22 · 딥다이브 완료(UPDATE-7 B5)",
      "role": "HIGH_BETA",
      "role_reason": "PDUFA 2026-11-22 · 딥다이브 완료(UPDATE-7 B5)"
+    },
+    {
+     "ticker": "BBIO",
+     "name": "BridgeBio Pharma"
+    },
+    {
+     "ticker": "GENB",
+     "name": "Generate Biomedicines"
     }
    ],
    "tier": "HEAT",
@@ -6593,6 +7676,140 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "경쟁",
+     "text": "유럽에서 tafamidis 복제약(Tafamidis Accord)이 성인 유전형 심장 아밀로이드증 대상으로 허가됐다.",
+     "date": "2026-09-18",
+     "source": "유럽의약품청(EMA)",
+     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tafamidis-accord",
+     "grade": "공시",
+     "by": "BBIO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "경쟁",
+     "text": "사노피가 호흡기 신약사 Insmed를 지분가치 $41B에 인수하기로 했다. 종결은 2027년 상반기로 예상된다.",
+     "date": "2026-11-24",
+     "source": "Sanofi",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002",
+     "grade": "회사",
+     "by": "REGN",
+     "study": null,
+     "as_of": "2026-11-25"
+    },
+    {
+     "kind": "경쟁",
+     "text": "천식 항체 WIN378도 3상에서 연 2회 용량 두 가지를 시험한다.",
+     "date": "2026-09-09",
+     "source": "BioSpectrum Asia",
+     "url": "https://www.biospectrumasia.com/article/pdf/28342",
+     "grade": "2차",
+     "by": "GENB",
+     "study": null,
+     "as_of": "2026-11-13"
+    },
+    {
+     "kind": "수요",
+     "text": "알닐람이 2026년 TTR 치료제 매출 전망을 $4.4~4.7B에서 $4.2~4.5B로 낮췄다. 갈아타려고 기다리던 환자 수요가 정상 수준으로 돌아왔다.",
+     "date": "2026-07-30",
+     "source": "Alnylam",
+     "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000060/alny2026q2earningsrelease.htm",
+     "grade": "공시",
+     "by": "BBIO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "정책",
+     "text": "유나이티드헬스케어 상업보험이 2027년 1월부터 일부 아일리아 바이오시밀러(Enzeevu, Yesafili, Ahzantive)를 보장에서 빼거나 다른 약을 먼저 쓰게 한다.",
+     "date": "2026-11-19",
+     "source": "UnitedHealthcare",
+     "url": "https://www.uhc.com/agents-brokers/employer-sponsored-plans/news-strategies/specialty-medical-injectable-updates-oct-2026",
+     "grade": "회사",
+     "by": "REGN",
+     "study": null,
+     "as_of": "2026-11-25"
+    },
+    {
+     "kind": "수요",
+     "text": "미국·유럽 5개국·일본에서 생물학제를 쓸 수 있는 천식 환자 약 190만 명 중 실제 사용자는 15~25%다.",
+     "date": "2026-02-27",
+     "source": "Generate Biomedicines 투자설명서(업계 자료 인용)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526083190/generate_bio_424b4.htm",
+     "grade": "공시",
+     "by": "GENB",
+     "study": null,
+     "as_of": "2026-11-13"
+    },
+    {
+     "kind": "경쟁",
+     "text": "Ionis와 AstraZeneca의 Wainua가 심장 아밀로이드증 3상에서 주요 평가를 충족하지 못했다.",
+     "date": "2026-07-09",
+     "source": "Ionis",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126028092/ef20077664_ex99-1.htm",
+     "grade": "공시",
+     "by": "BBIO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "기술",
+     "text": "AI 신약 설계사 Isomorphic Labs가 $5B 투자를 유치했다. 자본이 들어온 것이며 매출이나 임상 검증은 아니다.",
+     "date": "2026-11-17",
+     "source": "Isomorphic Labs",
+     "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+     "grade": "회사",
+     "by": "REGN",
+     "study": null,
+     "as_of": "2026-11-25"
+    },
+    {
+     "kind": "기술",
+     "text": "투여 간격을 늘린 천식 항체 verekitug가 2상에서 악화율을 12주 간격 56%, 24주 간격 39% 줄였다. 둘 다 유의했고 두 용법 간 비교는 공개되지 않았다.",
+     "date": "2026-02-11",
+     "source": "Upstream Bio",
+     "url": "https://www.sec.gov/Archives/edgar/data/2022626/000119312526045500/d44802d8k.htm",
+     "grade": "공시",
+     "by": "GENB",
+     "study": null,
+     "as_of": "2026-11-13"
+    },
+    {
+     "kind": "경쟁",
+     "text": "Pfizer의 특허 합의로 미국에서 심장 아밀로이드증 약 tafamidis의 복제약은 조건부로 2031-06-01부터 나올 수 있다.",
+     "date": "2026-04-28",
+     "source": "Pfizer",
+     "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaches-three-settlement-agreements-vyndamax",
+     "grade": "회사",
+     "by": "BBIO",
+     "study": null,
+     "as_of": "2026-12-21"
+    },
+    {
+     "kind": "경쟁",
+     "text": "Sandoz가 아일리아와 바꿔 쓸 수 있는 2mg 프리필드 주사기 Enzeevu를 미국에 출시했다.",
+     "date": "2026-11-16",
+     "source": "Sandoz",
+     "url": "https://www.eqs-news.com/company/sandoz-group-ag/share/0597d44a-2c21-11f0-8394-826ba94ea730",
+     "grade": "공시",
+     "by": "REGN",
+     "study": null,
+     "as_of": "2026-11-25"
+    },
+    {
+     "kind": "경쟁",
+     "text": "GSK의 Exdensur가 호산구성 중증 천식에 연 2회 투여로 미국 승인을 받았다. 긴 투여 간격만으로는 차별점이 되지 않는다.",
+     "date": "2025-12-16",
+     "source": "GSK",
+     "url": "https://www.businesswire.com/news/home/20251216764904/en",
+     "grade": "회사",
+     "by": "GENB",
+     "study": null,
+     "as_of": "2026-11-13"
     }
    ]
   },
@@ -6697,6 +7914,10 @@
      "ticker": "DXCM",
      "name": "Dexcom",
      "chain_position": "연속혈당(CGM)"
+    },
+    {
+     "ticker": "GKOS",
+     "name": "Glaukos"
     }
    ],
    "tier": "NEUTRAL",
@@ -6728,6 +7949,41 @@
     {
      "week": "2026-W52",
      "pulse": "FLAT"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "정책",
+     "text": "메디케어 지역 심사기관 7곳 중 5곳이 2027-01-24 진료부터 눈 속 녹내장 약물 임플란트에 안약 2종과 레이저 치료를 먼저 요구하고, 같은 눈에 2년 안에 다시 넣는 것을 인정하지 않는다.",
+     "date": "2026-12-10",
+     "source": "미국 CMS",
+     "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40363",
+     "grade": "공시",
+     "by": "GKOS",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "경쟁",
+     "text": "백내장 수술용 렌즈에 녹내장 약을 붙인 SpyGlass의 장치가 3상 중이다. 환자 등록 완료는 2027년, 성공하면 허가 신청은 2028년 예정이다.",
+     "date": "2026-11-11",
+     "source": "SpyGlass Pharma",
+     "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000055/exhibit991-8kprx111126.htm",
+     "grade": "공시",
+     "by": "GKOS",
+     "study": null,
+     "as_of": "2026-12-22"
+    },
+    {
+     "kind": "병목",
+     "text": "고가 시술약은 허가보다 보험 청구 절차가 매출 시점을 정한다. 전용 청구 코드가 시행된 뒤 첫 분기에 Epioxa 매출이 $11M에서 $53M으로 뛰었다.",
+     "date": "2026-10-28",
+     "source": "Glaukos",
+     "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526436147/gkos-ex99_2.htm",
+     "grade": "회사",
+     "by": "GKOS",
+     "study": null,
+     "as_of": "2026-12-22"
     }
    ]
   },
@@ -6881,6 +8137,14 @@
      "name": "Nautilus Biotechnology",
      "chain_position": "단일분자 단백질 분석 도구·서비스",
      "note": "MODE B 2026-09-29 DD: 광범위 단백질체 플랫폼에서 targeted proteoform 상업화로 초기 경로 조정. 최초 grant/service 매출은 확인되나 장비 ASP·소모품·가동·서비스 원가는 아직 미공개."
+    },
+    {
+     "ticker": "CRL",
+     "name": "Charles River Laboratories"
+    },
+    {
+     "ticker": "TWST",
+     "name": "Twist Bioscience"
     }
    ],
    "tier": "WARM",
@@ -6910,6 +8174,140 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "외주 안전성시험 수요가 돌아오고 있다. 대형 대행사 CRL의 신규 수주(취소 제외)가 네 분기 연속 매출을 웃돌았고 2026년 3분기 비율은 1.09배였다.",
+     "date": "2026-11-04",
+     "source": "Charles River Laboratories",
+     "url": "https://ir.criver.com/static-files/f821fda1-e88c-496a-829a-b49a3e8df374",
+     "grade": "회사",
+     "by": "CRL",
+     "study": null,
+     "as_of": "2026-12-23"
+    },
+    {
+     "kind": "병목",
+     "text": "AI 신약 탐색 실험의 병목은 DNA 합성보다 뒤쪽의 단백질·데이터 생산이라고 Twist 경영진이 설명했다.",
+     "date": "2026-12-01",
+     "source": "Twist Bioscience 투자자 행사",
+     "url": "https://www.investing.com/news/transcripts/twist-bioscience-at-evercore-healthconx-ai-growth-drives-scaleup-93CH-5058593",
+     "grade": "2차",
+     "by": "TWST",
+     "study": null,
+     "as_of": "2026-12-09"
+    },
+    {
+     "kind": "가격",
+     "text": "임상 위탁에서 AI는 별도 가격 항목이 아니다. 대형 제약사 단가는 제휴 과정에서 이미 재협상됐다고 IQVIA 경영진이 설명했다.",
+     "date": "2026-10-27",
+     "source": "IQVIA 3분기 실적 콜",
+     "url": "https://stockanalysis.com/stocks/iqv/transcripts/717128-q3-2026/",
+     "grade": "2차",
+     "by": "IQV",
+     "study": null,
+     "as_of": "2026-11-24"
+    },
+    {
+     "kind": "가격",
+     "text": "안전성시험 할인 폭이 줄기 시작했지만 매출에는 아직 보이지 않는다. 가격 효과는 2027년 하반기 이후로 예상된다.",
+     "date": "2026-11-04",
+     "source": "Charles River Laboratories",
+     "url": "https://ir.criver.com/static-files/f821fda1-e88c-496a-829a-b49a3e8df374",
+     "grade": "회사",
+     "by": "CRL",
+     "study": null,
+     "as_of": "2026-12-23"
+    },
+    {
+     "kind": "수요",
+     "text": "혈액으로 암 재발을 찾는 검사가 빠르게 늘고 있다. Natera의 3분기 종양 검사는 339,500건으로 60.9% 늘었다.",
+     "date": "2026-11-05",
+     "source": "Natera",
+     "url": "https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/",
+     "grade": "회사",
+     "by": "TWST",
+     "study": null,
+     "as_of": "2026-12-09"
+    },
+    {
+     "kind": "수요",
+     "text": "임상 위탁사의 총잔고에는 오래 멈춘 시험이 섞여 있을 수 있다. IQVIA는 휴면 시험 $2.1B를 잔고에서 뺐다. 12개월 매출 전환 예상이 더 쓸모 있다.",
+     "date": "2026-10-27",
+     "source": "IQVIA",
+     "url": "https://www.sec.gov/Archives/edgar/data/1478242/000162828026067406/iqv-q3x2026earningspressre.htm",
+     "grade": "공시",
+     "by": "IQV",
+     "study": null,
+     "as_of": "2026-11-24"
+    },
+    {
+     "kind": "경쟁",
+     "text": "중국 안전성시험 업체도 회복 중이다. JOINN의 2026년 1~9월 신규 계약은 34.2억 위안(+109%), 잔고는 45억 위안(+80%)이다.",
+     "date": "2026-10-28",
+     "source": "JOINN Laboratories",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1028/2026102800890_c.pdf",
+     "grade": "공시",
+     "by": "CRL",
+     "study": null,
+     "as_of": "2026-12-23"
+    },
+    {
+     "kind": "경쟁",
+     "text": "대형 제약사는 외주 대신 자체 자율실험실을 둘 수 있다. Novo가 Ginkgo와 자율실험실 계약을 맺었다.",
+     "date": "2026-11-05",
+     "source": "Ginkgo Bioworks",
+     "url": "https://www.sec.gov/Archives/edgar/data/1830214/000162828026071022/ex991earningspr.htm",
+     "grade": "공시",
+     "by": "TWST",
+     "study": null,
+     "as_of": "2026-12-09"
+    },
+    {
+     "kind": "경쟁",
+     "text": "IQVIA가 Veeva의 임상 운영 소프트웨어를 전사 표준으로 골랐다. 임상 업무 화면을 소프트웨어 회사가 가져가고 있다.",
+     "date": "2026-10-13",
+     "source": "IQVIA",
+     "url": "https://ir.iqvia.com/press-releases/press-release-details/2026/IQVIA-Selects-Veeva-Clinical-Operations-Applications/default.aspx",
+     "grade": "회사",
+     "by": "IQV",
+     "study": null,
+     "as_of": "2026-11-24"
+    },
+    {
+     "kind": "정책",
+     "text": "FDA 초안은 단일표적 항체에서 3개월 동물시험 자료와 종합 근거가 있으면 그보다 긴 시험을 대체로 권고하지 않는다. 다중표적 항체, 항체약물접합체, 항암제는 범위 밖이다.",
+     "date": "2025-12-31",
+     "source": "미국 FDA",
+     "url": "https://www.fda.gov/media/189920/download",
+     "grade": "공시",
+     "by": "CRL",
+     "study": null,
+     "as_of": "2026-12-23"
+    },
+    {
+     "kind": "경쟁",
+     "text": "AI 신약용 실험 공급이 늘고 있다. GenScript의 상반기 생명과학 매출은 $319M(+28.8%)이고 자체 정의 AI 사업은 두 배가 됐다.",
+     "date": "2026-08-18",
+     "source": "GenScript",
+     "url": "https://www.genscript.com/genscript-biotech-announces-2026-interim-results.html",
+     "grade": "회사",
+     "by": "TWST",
+     "study": null,
+     "as_of": "2026-12-09"
+    },
+    {
+     "kind": "수요",
+     "text": "2025년 신약 자금과 대형 제약사 연구비가 둔화했고 여러 치료 영역에서 임상 착수가 소폭 줄었다. 종양 착수는 4% 줄었지만 2상은 3%, 3상은 4% 늘었다.",
+     "date": "2026-03-25",
+     "source": "IQVIA Institute",
+     "url": "https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/global-r-and-d-trends-2026",
+     "grade": "2차",
+     "by": "IQV",
+     "study": null,
+     "as_of": "2026-11-24"
     }
    ]
   },
@@ -7211,6 +8609,30 @@
      "week": "2026-W52",
      "pulse": "FLAT"
     }
+   ],
+   "bottom_up": [
+    {
+     "kind": "정책",
+     "text": "영국은 2024년 10월 7일부터 고객이 속아서 직접 보낸 이체의 환급 비용을 보낸 금융사와 받은 금융사가 절반씩 부담하게 했다. 사칭 사기가 은행 손익으로 들어오면서 양쪽 모두 막을 이유가 생겼다.",
+     "date": "2024-10-07",
+     "source": "영국 지급결제감독기관",
+     "url": "https://www.psr.org.uk/publications/policy-statements/ps233-fighting-authorised-push-payment-fraud-a-new-reimbursement-requirement/",
+     "grade": "2차",
+     "by": null,
+     "study": "AI 사이버보안 산업 지도",
+     "as_of": "2026-12-05"
+    },
+    {
+     "kind": "가격",
+     "text": "미국 주택지분 신용한도(HELOC)의 전국 평균 금리는 7.49%다.",
+     "date": "2026-11-04",
+     "source": "Bankrate",
+     "url": "https://www.bankrate.com/home-equity/heloc-rates/?zipCode=60035",
+     "grade": "2차",
+     "by": "FIGR",
+     "study": null,
+     "as_of": "2026-11-16"
+    }
    ]
   },
   {
@@ -7413,6 +8835,19 @@
      "week": "2026-W52",
      "pulse": "FLAT"
     }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "보험사가 HELOC 유동화증권의 새 매수자로 들어오고 있다. New York Life와 Nationwide가 Figure 물량의 최상위 등급(AAA) 매수자로 추가됐다.",
+     "date": "2026-11-12",
+     "source": "Figure 실적 발표회 녹취",
+     "url": "https://www.fool.com/earnings/call-transcripts/2026/11/12/figure-tech-figr-q3-2026-earnings-call-transcript/",
+     "grade": "2차",
+     "by": "FIGR",
+     "study": null,
+     "as_of": "2026-11-16"
+    }
    ]
   },
   {
@@ -7581,6 +9016,19 @@
     {
      "week": "2026-W52",
      "pulse": "DOWN"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "2025년 미국 사이버보험의 원수보험료는 약 94.6억 달러로 집계됐다. 보안 제품 지출과는 따로 남은 위험을 보험사에 넘기는 데 쓰는 돈이다.",
+     "date": "2026-10-21",
+     "source": "미국보험감독관협의회(NAIC)",
+     "url": "https://content.naic.org/article/naic-report-finds-cyber-insurance-market-has-nearly-tripled-2020-cyber-risk-grows",
+     "grade": "2차",
+     "by": null,
+     "study": "AI 사이버보안 산업 지도",
+     "as_of": "2026-12-05"
     }
    ]
   },
@@ -7899,6 +9347,18 @@
     {
      "ticker": "BE",
      "name": "Bloom Energy"
+    },
+    {
+     "ticker": "0158S0.KQ",
+     "name": "엘리스그룹"
+    },
+    {
+     "ticker": "BRUN",
+     "name": "Boost Run"
+    },
+    {
+     "ticker": "CBRS",
+     "name": "Cerebras Systems"
     }
    ],
    "tier": "HEAT",
@@ -7928,6 +9388,140 @@
     {
      "week": "2026-W52",
      "pulse": "UP"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "가격",
+     "text": "앨라배마의 AI 데이터센터 15MW 임대 계약은 전력 1kW당 월 195달러, 매년 3% 인상, 기간 10년 조건이다.",
+     "date": "2026-11-13",
+     "source": "Digi Power X",
+     "url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026119394/R26.htm",
+     "grade": "공시",
+     "by": "CBRS",
+     "study": null,
+     "as_of": "2026-12-16"
+    },
+    {
+     "kind": "정책",
+     "text": "텍사스 환경당국이 데이터센터를 직접 지원하는 인프라의 허가 발급을 모두 일시 중단했다. 현장 발전 설비도 대기 허가를 받아야 해 납품과 가동이 늦어질 수 있다.",
+     "date": "2026-10-19",
+     "source": "텍사스 환경품질위원회(TCEQ)",
+     "url": "https://www.tceq.texas.gov/downloads/response/tceq-response-gov-abbott-dc-directive.pdf",
+     "grade": "공시",
+     "by": "INIO",
+     "study": null,
+     "as_of": "2026-12-01"
+    },
+    {
+     "kind": "병목",
+     "text": "자체 발전을 갖춘 데이터센터도 허가에서 막힌다. 뉴멕시코의 Oracle 대형 부지는 가스관 허가가 거부된 이력이 있고, 대기 허가 청문이 2026년 12월 7일로 미뤄졌다.",
+     "date": "2026-10-17",
+     "source": "Microgrid Knowledge",
+     "url": "https://mgrid.org/2026/10/17/oracle-says-fuel-cell-redesign-cuts-project-jupiter-emissions-35-as-new-mexico-moves-permit-hearing-to-dec-7/",
+     "grade": "2차",
+     "by": "BE",
+     "study": null,
+     "as_of": "2026-11-19"
+    },
+    {
+     "kind": "수요",
+     "text": "CoreWeave의 가동 전력이 9월 말 1.7GW를 넘었고 계약 잔고는 약 $132.5B다.",
+     "date": "2026-11-10",
+     "source": "CoreWeave",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+     "grade": "공시",
+     "by": "BRUN",
+     "study": null,
+     "as_of": "2026-11-11"
+    },
+    {
+     "kind": "경쟁",
+     "text": "채굴용 전력 부지를 AI 데이터센터로 바꾸는 회사가 늘고 있다. Core Scientific은 2026년 9월 말 485MW에서 임대료를 받고 있다.",
+     "date": "2026-11-05",
+     "source": "Core Scientific",
+     "url": "https://investors.corescientific.com/news-events/press-releases/detail/146/core-scientific-announces-third-quarter-2026-results",
+     "grade": "회사",
+     "by": "APLD",
+     "study": null,
+     "as_of": "2026-11-08"
+    },
+    {
+     "kind": "공급",
+     "text": "삼성SDS가 구미에 AI 데이터센터를 착공했다. 처음 60MW로 시작해 최대 120MW까지 늘리며 준공 목표는 2028년 말이다.",
+     "date": "2026-11-02",
+     "source": "삼성SDS",
+     "url": "https://www.samsungsds.com/kr/news/gmdc-261102.html",
+     "grade": "회사",
+     "by": null,
+     "study": "한국 AI 데이터센터",
+     "as_of": "2026-11-07"
+    },
+    {
+     "kind": "가격",
+     "text": "한국 GPU 클라우드의 게시 가격은 시간당 B300 7.79달러, B200 6.82달러, H100 3.57달러, A100 1.62달러다. 세대가 지날수록 값이 크게 낮아지며, 대형 계약의 실제 단가는 공개되지 않는다.",
+     "date": "2026-10-31",
+     "source": "엘리스그룹",
+     "url": "https://elice.io/en/cloud/eci",
+     "grade": "회사",
+     "by": "0158S0.KQ",
+     "study": null,
+     "as_of": "2026-11-07"
+    },
+    {
+     "kind": "공급",
+     "text": "2025년 말 미국에서 가동 중인 데이터센터 용량은 50GW를 넘은 것으로 추정된다.",
+     "date": "2026-03-19",
+     "source": "미국 연방에너지규제위원회(FERC)",
+     "url": "https://www.ferc.gov/sites/default/files/2026-03/26_State-of-the-Market_0324_1430.pdf",
+     "grade": "2차",
+     "by": null,
+     "study": "AI 데이터센터 산업 구조",
+     "as_of": "2026-09-10"
+    },
+    {
+     "kind": "병목",
+     "text": "고객이 추가 용량을 요청해도 데이터센터 시설이 모자라 추론 서비스를 넓히지 못한 사례가 나왔다. 지금 매출 시점을 정하는 것은 전력 연결, 냉각 시운전, 칩 인도다.",
+     "date": "2026-11-13",
+     "source": "Data Center Dynamics (Cerebras CEO 발언)",
+     "url": "https://www.datacenterdynamics.com/en/news/cerebras-secures-microsoft-as-a-customer/",
+     "grade": "2차",
+     "by": "CBRS",
+     "study": null,
+     "as_of": "2026-12-16"
+    },
+    {
+     "kind": "병목",
+     "text": "IREN이 AI 클라우드 연환산 매출 $4B 달성 시점을 연말에서 1월, 늦으면 2월 말로 미뤘다. 고객의 설계 변경과 공급 일정 때문이다.",
+     "date": "2026-11-05",
+     "source": "IREN",
+     "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+     "grade": "공시",
+     "by": "BRUN",
+     "study": null,
+     "as_of": "2026-11-11"
+    },
+    {
+     "kind": "병목",
+     "text": "장기 임대계약이 있어도 건설 자금이 병목이다. Applied Digital은 계약한 1,410MW 가운데 약 800MW의 자금을 아직 구하지 못했고, 최고경영자는 국채금리와 가산금리가 모두 올랐다고 말했다.",
+     "date": "2026-11-02",
+     "source": "Stocktwits(CNBC 인터뷰 보도)",
+     "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-hits-1-year-low-ceo-says-not-a-neocloud-800-mw-capacity-still-needs-financing/cNGaPUQR9Pl",
+     "grade": "2차",
+     "by": "APLD",
+     "study": null,
+     "as_of": "2026-11-08"
+    },
+    {
+     "kind": "병목",
+     "text": "Microsoft는 외부 데이터센터의 인도가 늦어지고 있다고 설명했다. 다만 그 주문이 한국으로 옮겨 왔다는 계약은 확인되지 않았다.",
+     "date": "2026-10-28",
+     "source": "Microsoft 2027 회계연도 1분기 실적발표",
+     "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+     "grade": "회사",
+     "by": null,
+     "study": "한국 AI 데이터센터",
+     "as_of": "2026-11-07"
     }
    ]
   },
@@ -8758,6 +10352,10 @@
      "name": "Cleveland-Cliffs",
      "chain_position": "자동차용 철강 공급",
      "note": "connected 귀속(primary=MAT-01)·자동차 사이클 순노출 · 딥다이브 완료(B3)"
+    },
+    {
+     "ticker": "BB",
+     "name": "BlackBerry"
     }
    ],
    "tier": "COLD",
@@ -8788,6 +10386,30 @@
     {
      "week": "2026-W52",
      "pulse": "DOWN"
+    }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "EU의 2026년 1~10월 신차 등록은 5.4% 늘었고 순수전기차 비중은 16.4%에서 23.4%로 높아졌다.",
+     "date": "2026-11-24",
+     "source": "유럽자동차제조업협회(ACEA)",
+     "url": "https://www.acea.auto/pc-registrations/new-car-registrations-5-4-in-october-2026-year-to-date-battery-electric-23-4-market-share/",
+     "grade": "2차",
+     "by": "BB",
+     "study": null,
+     "as_of": "2026-12-03"
+    },
+    {
+     "kind": "기술",
+     "text": "2026년 중국 새 승용차의 약 70%에 복합 주행보조가, 30% 넘는 차에 내비게이션 연동 주행보조가 실렸다. 관련 국가 표준은 2027년 1월 1일 시행 예정이다.",
+     "date": "2026-07-02",
+     "source": "중국 시장감독관리총국",
+     "url": "https://english.samr.gov.cn/News/PressReleases/art/2026/art_3a018b54c031478da1cc6d762876b348.html",
+     "grade": "공시",
+     "by": "BB",
+     "study": null,
+     "as_of": "2026-12-03"
     }
    ]
   },
@@ -9294,6 +10916,41 @@
      "week": "2026-W52",
      "pulse": "UP"
     }
+   ],
+   "bottom_up": [
+    {
+     "kind": "수요",
+     "text": "블랙프라이데이에 AI 에이전트가 넣은 실제 주문이 나왔지만 전체 주문에서 차지하는 비중은 아직 작다.",
+     "date": "2026-12-03",
+     "source": "Riskified",
+     "url": "https://www.riskified.com/blog/holiday-ai-agent-orders/",
+     "grade": "회사",
+     "by": "RSKD",
+     "study": null,
+     "as_of": "2026-12-15"
+    },
+    {
+     "kind": "수요",
+     "text": "AI를 거친 쇼핑이 빠르게 는다. Shopify 매장의 직전 분기 AI 유입은 1년 전의 2.6배, 그 주문은 3.3배였다. 전체 유입에서 차지하는 비중은 아니다.",
+     "date": "2026-11-13",
+     "source": "Shopify",
+     "url": "https://www.shopify.com/news/a-stronger-network",
+     "grade": "회사",
+     "by": "CRTO",
+     "study": null,
+     "as_of": "2026-11-30"
+    },
+    {
+     "kind": "수요",
+     "text": "미국 3분기 소매 전자상거래는 3,473억 달러로 1년 전보다 10.4% 늘었고 전체 소매의 17.9%를 차지했다.",
+     "date": "2026-11-19",
+     "source": "미국 인구조사국",
+     "url": "https://www.census.gov/retail/ecommerce.html",
+     "grade": "공시",
+     "by": "RSKD",
+     "study": null,
+     "as_of": "2026-12-15"
+    }
    ]
   },
   {
@@ -9412,6 +11069,10 @@
      "name": "Electra Consumer Products",
      "chain_position": "전기전자 소매 97점",
      "note": "연결 산업(대표=DIS-04)"
+    },
+    {
+     "ticker": "RUN",
+     "name": "Sunrun"
     }
    ],
    "tier": "NEUTRAL",
@@ -13157,7 +14818,73 @@
    "industries": [
     "ITC-01"
    ],
-   "verification": "SHALLOW"
+   "verification": "DEEP_DIVED",
+   "role_ko": "CPU 설계도를 반도체·클라우드 회사에 빌려주고 라이선스료와 칩당 사용료를 받는다. 2027년 초부터는 직접 만든 서버 CPU도 팔 계획이다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-16",
+    "edition": "FINAL",
+    "thesis_oneline": "서버에서 Arm 설계의 자리는 더 단단해졌다. 다만 앞으로의 이익은 점유율보다 자체 칩이 실제로 납품·수금되는지와 주식보상을 뺀 뒤에도 높은 마진이 남는지에 달렸다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "전환비용;기술·IP",
+      "why": "엔비디아 Vera와 마이크로소프트 Cobalt 200 등 서로 다른 회사가 Arm 기반 서버 CPU를 상용화했다. 펌웨어·운영·보안 검증까지 옮겨야 해 바꾸기 어렵지만, 자체 칩 사업의 해자는 아직 검증되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "시장조사업체는 전 세계 서버 CPU 출하가 2026년 31%, 2027년 40% 넘게 늘 것으로 본다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2026년 7~9월 특수관계자를 뺀 외부 매출이 7억1300만 달러에서 10억1900만 달러로 늘었다. 가장 약한 고리는 자체 칩으로, 20억 달러에 가까운 구매주문은 있지만 인도·검수·수금은 확인되지 않았다. 지금 병목은 전력, 공급 물량, 검증된 서버다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "서버 출하 비중은 커지지만 칩당 사용료가 공개되지 않아 고객 지출에서 가져가는 몫의 방향을 알 수 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "2026년 7~9월 회계기준 영업이익률은 13.9%, 주식보상 등을 뺀 조정 기준은 44.2%다. 같은 기준의 업종 내 순위는 확인되지 않았다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "스마트폰 출하가 줄어도 높은 칩당 사용료가 일부를 메웠다고 경영진이 설명했다. 실제 계약 단가는 공개되지 않았다."
+     }
+    },
+    "crossroads": "20억 달러에 가까운 자체 서버 칩 주문이 비싼 개발비와 공급 선지급을 감당할 만큼 검수와 현금으로 바뀌는가",
+    "changed": null,
+    "checks": [
+     {
+      "name": "자체 칩 첫 상업 인도",
+      "metric": "AGI CPU의 상업 인도와 고객 검수·인식 매출·입금",
+      "up": "첫 인도와 함께 검수·매출·입금이 확인됨",
+      "down": null,
+      "date": "2027-03-31"
+     },
+     {
+      "name": "칩당 사용료 매출의 재가속",
+      "metric": "2028 회계연도 상반기 전체 로열티 증가율",
+      "up": "두 분기 연속 15% 초과",
+      "down": null,
+      "date": "2027-09-30"
+     },
+     {
+      "name": "자체 칩의 고정비 흡수",
+      "metric": "2028 회계연도 말까지 자체 칩 사업 영업손익",
+      "up": "매출이 적어도 흑자이고 개발비·선투입 현금이 규모에 맞게 줄어듦",
+      "down": null,
+      "date": "2028-03-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
   },
   {
    "ticker": "TSM",
@@ -14431,8 +16158,73 @@
    "industries": [
     "HLT-02"
    ],
-   "verification": "SHALLOW",
-   "role_ko": "항체 등 바이오의약품과 협업 파이프라인을 개발합니다."
+   "verification": "DEEP_DIVED",
+   "role_ko": "항체 의약품을 만든다. 듀피젠트 이익을 사노피와 나누고, 미국에서 안과약 아일리아를, 세계에서 항암제 리브타요를 직접 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-25",
+    "edition": "FINAL",
+    "thesis_oneline": "듀피젠트의 이익 증가가 아일리아 하락을 이미 덮었다. 이제는 후속 면역약과 독립 신제품이 보험 적용 환자를 얼마나 모으느냐가 핵심이다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "규제·허가",
+      "why": "듀피젠트의 미국 물질 특허는 2031-03-28까지다. 가격 방어력은 질환마다 다르다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "면역약 수요가 환자와 처방으로 확인된다. 미국 의약품 순지출은 2025년 10.6% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 듀피젠트 세계 매출은 $6.54B(+35%)다. 약한 고리는 공개되지 않는 적응증별 환자 수, 유지율, 순가격이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 영업이익률 40.0%에는 개발비 상환이 끝난 효과가 섞여 있다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "듀피젠트는 공제 관리와 정산 개선이 도움이 됐다. 아일리아 HD는 일부 외래 주문에 도매가격 대비 20.81%를 깎아 준다."
+     }
+    },
+    "crossroads": "듀피젠트가 벌어 주는 시간 안에 후속 면역약과 독립 신제품이 보험 적용 환자를 모을 수 있는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "아일리아 HD 프리필드 주사기",
+      "metric": "미국 FDA 허가와 실제 채택",
+      "up": "허가와 공급업체 가동 확인",
+      "down": "추가 지연",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "미국 안과 바닥",
+      "metric": "미국 아일리아 HD·2mg 합산 매출과 바이엘 이익 배분",
+      "up": "미국 합산 개선과 해외 이익 안정이 함께 확인",
+      "down": "둘 중 하나라도 하락 지속",
+      "date": "2027-01-31"
+     },
+     {
+      "name": "면역 이익의 질",
+      "metric": "사노피 상업 이익 배분과 순가격",
+      "up": null,
+      "down": "환자가 늘어도 순가격이나 이익 몫이 두 분기 연속 따라오지 않음",
+      "date": "2027-03-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
   },
   {
    "ticker": "GILD",
@@ -14692,8 +16484,73 @@
    "industries": [
     "HLT-04"
    ],
-   "verification": "SHALLOW",
-   "role_ko": "임상시험·의료 데이터와 생명과학 분석 서비스를 제공합니다."
+   "verification": "DEEP_DIVED",
+   "role_ko": "처방·의료 데이터를 팔고 제약사의 임상시험을 대신 운영한다. 매출의 약 60%가 임상 위탁이다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-24",
+    "edition": "FINAL",
+    "thesis_oneline": "임상 수주의 회복은 숫자로 확인됐다. AI의 별도 유료 수입, 현금 전환, 인수의 수익률은 아직 증명되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "데이터;전환비용;규모·원가",
+      "why": "연차보고서 기준 데이터 공급원 약 15만 개, 비식별 환자기록 12억 건 이상이다. 갱신율과 단가가 비공개라 가격까지 지키는지는 확인되지 않았다."
+     },
+     "industry": {
+      "state": "회복",
+      "why": "2026년 3분기 순수주는 IQVIA +15%, Medpace +10.6%다. 매출은 ICON −2.9%, Fortrea −1.4%로 회사마다 갈린다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 임상 순수주 $3.2B, 임상 매출 $2.64B(+8.7%)다. 약한 고리는 현금이다. 9개월 조정 EBITDA는 7.9%, 잉여현금은 1.9% 늘었다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "조정 이익률은 임상 21.6%, 상업 22.9%다. 같은 정의로 비교할 경쟁사 자료가 부족하다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "단가와 갱신율이 비공개다. 대형 제약사 단가는 이미 재협상됐다고 경영진이 설명했다."
+     }
+    },
+    "crossroads": "고객이 데이터와 AI에 따로 돈을 내는가, 아니면 줄어든 임상 비용을 고객이 가져가는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "수주의 매출 전환",
+      "metric": "12개월 매출 전환 예상액($9.4B)과 상환비 제외 임상 매출 성장률",
+      "up": "전환 예상 증가와 6%대 성장 유지",
+      "down": "정체, 추가 잔고 정리, 성장 둔화",
+      "date": "2027-02-28"
+     },
+     {
+      "name": "현금 전환",
+      "metric": "잉여현금 증가율과 조정 EBITDA 증가율",
+      "up": "두 증가율이 가까워짐",
+      "down": "격차가 두 분기 더 이어짐",
+      "date": "2027-02-28"
+     },
+     {
+      "name": "유기 성장",
+      "metric": "2027년 회사 안내의 유기 성장률",
+      "up": "5% 이상",
+      "down": "4% 이하이고 인수에 의존",
+      "date": "2027-02-28"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
   },
   {
    "ticker": "ICLR",
@@ -16588,62 +18445,77 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-08-24",
-    "stance_zone": "관망 / 신규 진입 대기 (증거 확인 우선, 현재 $109.89)",
-    "thesis_oneline": "스핀트로닉스(MRAM·자기 절연·센서) 초고마진 니치 — 신제품 채택이 성장 트리거이나 매출 정체·고객 집중 리스크. 배당 FCF 커버·순현금 견고, 증거 확인이 신규진입 요건.",
-    "moat_verdict": "스핀트로닉스 IP·의료/산업 인증·초고마진이 해자이나 소규모·저성장.",
-    "mgmt_verdict": "신제품 채택·고객 다변화·배당 지속가능성. 순현금+증권 견고.",
-    "kpi_tripwires": [
-     "분기 매출 런레이트 회복",
-     "총마진 유지",
-     "신제품 채택",
-     "고객 집중/배당 FCF 커버"
+    "as_of": "2026-12-17",
+    "edition": "FINAL",
+    "thesis_oneline": "이식형 심장기기에 들어간 부품은 바꾸기 어려워 오래 팔리고 일부 가격 인상도 확인된다. 로봇과 전력 분야의 양산 재주문은 아직 확인되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "전환비용",
+      "why": "Abbott 계열사와 2006년부터 이어진 공급 계약이 2027년 12월 31일까지 연장돼 있고, 개정 계약에서 일부 품목 가격이 올랐다. 회사 전체의 독점은 아니다."
+     },
+     "industry": {
+      "state": "미확인",
+      "why": ""
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "FY27 상반기 매출은 $16.87M으로 35.5% 늘었다. 다만 2분기는 직전 분기보다 47.1% 줄었다. 약한 고리는 새 고객의 두 번째 발주이고 로봇 채택은 견본에서 수천 개 수준이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "고객 제품 한 대에 들어가는 금액과 계약 단가가 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "FY26 영업이익률은 60.5%로 높다. 다만 총마진은 84%에서 79%로 내려왔고 같은 제품군의 비교 회사가 없다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "기존 의료 부품은 계약으로 가격을 올렸고 FY26 제품 매출이 2.4% 늘었다. 반면 유통 판매 증가와 제품 구성 악화로 총마진은 낮아졌다."
+     }
+    },
+    "crossroads": "상반기의 급증이 새 고객의 반복 발주로 이어지는가, 아니면 주문이 앞당겨진 것에 그치는가?",
+    "changed": "8월에는 매출 정체와 신제품 채택이 쟁점이었다. 이번에는 상반기 매출이 35.5% 늘었지만 2분기에 급감하고 주문 이동이 확인돼, 쟁점이 하반기 매출과 최대 고객을 뺀 매출로 옮겨졌다.",
+    "checks": [
+     {
+      "name": "하반기 매출",
+      "metric": "FY27 하반기(2026년 10월~2027년 3월) 매출",
+      "up": "상반기 수준인 약 $16.9M 도달",
+      "down": null,
+      "date": "2027-03-31"
+     },
+     {
+      "name": "최대 고객을 뺀 매출",
+      "metric": "FY27 연간 매출에서 고객 A를 뺀 금액",
+      "up": null,
+      "down": "$19M 미만",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "로봇 양산 채택",
+      "metric": "중국 로봇 제조사의 양산 채택 또는 연간 로봇 매출",
+      "up": "양산 채택 확인 또는 연 $3M",
+      "down": null,
+      "date": "2028-03-31"
+     }
     ],
     "atlas_stance": {
      "contract": "v1",
      "contract_source": "ATLAS_DERIVED",
-     "label": "WATCH",
-     "label_basis": "IRR",
-     "valuation_mode": "Mode C - Mature Compounder",
-     "ladder": [
-      {
-       "lo": null,
-       "hi": 82,
-       "tier": "AGGRESSIVE",
-       "src": "<82"
-      },
-      {
-       "lo": 82,
-       "hi": 90,
-       "tier": "ATTRACTIVE",
-       "src": "82-90"
-      },
-      {
-       "lo": 90,
-       "hi": 98,
-       "tier": "ATTRACTIVE",
-       "src": "90-98"
-      },
-      {
-       "lo": 98,
-       "hi": 115,
-       "tier": "WATCH",
-       "src": "98-115"
-      },
-      {
-       "lo": 115,
-       "hi": null,
-       "tier": "AVOID",
-       "src": ">115"
-      }
-     ],
-     "ref_price": 109.89,
-     "price_asof": "2026-08-21",
-     "hurdle": null,
-     "hurdle_unit": "decimal",
-     "derived_note": "B계열. zone '관망 / 신규 진입 대기'. IRR 7.37%, EV 97.48"
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
-   }
+   },
+   "dd_history": [
+    {
+     "as_of": "2026-08-24",
+     "thesis": "스핀트로닉스(MRAM·자기 절연·센서) 초고마진 니치 — 신제품 채택이 성장 트리거이나 매출 정체·고객 집중 리스크. 배당 FCF 커버·순현금 견고, 증거 확인이 신규진입 요건."
+    }
+   ],
+   "role_ko": "자기장의 작은 변화를 읽는 센서와 회로 사이를 전기적으로 끊어 주는 절연 부품을 의료기기·산업·방산 고객에게 판다."
   },
   {
    "ticker": "S",
@@ -16717,19 +18589,77 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-08-24",
-    "stance_zone": "WATCH / 신규 진입 금지 (테일 업사이드 의존, 현재 $18.64)",
-    "thesis_oneline": "아이덴티티 보안(IGA) SaaS 전환주 — SaaS ARR +36%·$1M+ 고객 +32% 고성장. 기대IRR 13.8%>12%이나 Base IRR 10.5%·실행 U/D 0.77로 테일 업사이드 의존.",
-    "moat_verdict": "엔터프라이즈 아이덴티티 거버넌스 리더십·AI ARR 확장이 해자.",
-    "mgmt_verdict": "SaaS 전환·NRR 113%·AI ARR FY27 $100M+ 목표 달성 실행이 관건.",
-    "kpi_tripwires": [
-     "총 ARR +26%·SaaS ARR +36%",
-     "NRR 113%",
-     "$1M+ ARR 고객 +32%",
-     "AI ARR FY27 $100M+ 목표"
-    ]
+    "as_of": "2026-11-25",
+    "edition": "FINAL",
+    "thesis_oneline": "사람의 권한을 관리하던 자리를 AI 에이전트까지 넓힐 수 있다. 다만 고객이 AI 몫으로 새 돈을 내는지는 아직 확인되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "숫자로 확인",
+      "type": "전환 비용",
+      "why": "순유지율 113%, 신원 거버넌스 시장 점유율 39.4%(회사가 인용한 IDC)다. 승인 규칙과 감사 기록을 옮기는 비용이 크다. AI 에이전트 보안에는 같은 해자가 입증되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "가트너는 AI를 보호하는 지출이 2027년 약 48억 달러로 68.7% 늘 것으로 본다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "전사 ARR이 25% 늘어 12억3,100만 달러다. 가장 약한 고리는 AI 몫의 별도 청구다. 실행 중인 에이전트를 막는 지점은 CrowdStrike·Palo Alto·Microsoft도 쥐고 있다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "고객의 다음 보안 예산을 누가 가져갈지 아직 갈리지 않았다."
+     },
+     "margin": {
+      "state": "하위",
+      "why": "최근 분기 조정 영업이익률 20.3%, 잉여현금 이익률 12.1%로 Okta(28%, 28%)와 CrowdStrike(25.6%, 30.0%)보다 낮다. 회사마다 조정 항목은 다르다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "새 약관에 에이전트 계정 수에 따른 추가 요금이 생겼지만 실제 단가와 할인율은 공개되지 않았다."
+     }
+    },
+    "crossroads": "AI로 분류한 ARR이 새 돈인가, 기존 계약을 새 묶음으로 바꿔 부른 것인가?",
+    "changed": "8월 판의 결론인 'SaaS 전환은 입증, 별도 AI 지출은 미확인'은 그대로다. 에이전트 계정 수에 따라 과금하는 11월 약관이 새로 확인됐고 코어 성장이 다시 빨라진다는 증거는 없다.",
+    "checks": [
+     {
+      "name": "코어 체력",
+      "metric": "순유지율과 12개월 내 인식 잔고 증가율(2분기 113%, +27%)",
+      "up": "순유지율 114% 이상 연속",
+      "down": "순유지율 111% 이하, 또는 잔고 성장 20% 이하가 두 분기",
+      "date": "2026-12-08"
+     },
+     {
+      "name": "보상 뒤 남는 현금",
+      "metric": "FY27 하반기 잉여현금과 주식보상/매출",
+      "up": "하반기 약 1억3,000만 달러 달성과 보상 비중 하락",
+      "down": "채권 회수 시점 덕에만 달성",
+      "date": "2027-01-31"
+     },
+     {
+      "name": "에이전트 과금의 첫 증거",
+      "metric": "신약관 고객의 용량 추가 청구와 유료 갱신",
+      "up": "재분류를 뺀 별도 청구와 갱신 확인",
+      "down": "AI 분류 ARR만 늘고 전체 ARR·신규 고객은 정체",
+      "date": "2027-04-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
    },
-   "role_ko": "기업 신원·접근 거버넌스 소프트웨어를 제공합니다."
+   "role_ko": "대기업에서 누가 어떤 시스템에 접근할 수 있는지 정하고 승인·감사하는 신원 관리 소프트웨어를 구독으로 판다.",
+   "dd_history": [
+    {
+     "as_of": "2026-08-24",
+     "thesis": "아이덴티티 보안(IGA) SaaS 전환주 — SaaS ARR +36%·$1M+ 고객 +32% 고성장. 기대IRR 13.8%>12%이나 Base IRR 10.5%·실행 U/D 0.77로 테일 업사이드 의존."
+    }
+   ]
   },
   {
    "ticker": "HOOD",
@@ -17098,57 +19028,77 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-08-25",
-    "stance_zone": "회피 / 기존 보유 시 축소 검토 (현재 $204.02, avoid_reduce >$170·EV $166·IRR 6.8%)",
-    "thesis_oneline": "고체산화물 연료전지 온사이트 발전 — 데이터센터 time-to-power 수요(Oracle 1.2GW·AEP 100MW)에 노출, 제품 GM 37.2%. 다만 톱고객 집중 ~73%·워런티 충당($58.3M) 리스크, 현재가는 avoid_reduce 밴드(Base $161, p0.55·Bull $272). 대표 IND-03(발전기기)+연결 RLE-02(DC 전력).",
-    "moat_verdict": "무수·고효율(LHV 53~65%) 연료전지 플랫폼과 fleet 가용성(99.9% 회사주장)이 잠재 해자. 다만 고객 다변화·마진 지속성 미검증.",
-    "mgmt_verdict": "Fremont run-rate 1→2GW(2026말) 증설. 톱고객 집중·설치 마진(−1.4%) 개선이 관건.",
-    "kpi_tripwires": [
-     "톱고객 매출 집중 <50%로 다변화(현 ~73%)",
-     "제품 non-GAAP GM ≥36% ex-abnormal(현 37.2%)",
-     "톱고객 외 신규 firm MW 반복 증가(Oracle/AEP 외)",
-     "워런티 충당 안정/감소(현 $58.3M 충당)"
+    "as_of": "2026-11-19",
+    "edition": "LIMITED",
+    "thesis_oneline": "빠른 전원을 찾는 데이터센터 수요가 실제 매출로 바뀌었다. 우위는 기술 독점보다 생산·설치·금융을 묶은 실행력에 있어, 고객 두 곳에 몰린 매출이 현금으로 회수되는지와 2028년 이후 엔진·터빈 공급이 늘어도 버티는지가 남은 질문이다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "규모·원가",
+      "why": "2026년 3분기 제품 매출총이익률이 약 37.9%이고 서로 다른 대형 고객이 반복해 골랐다. 다만 유지보수 계약은 해마다 갱신하고 경쟁사와의 원가 비교 자료가 없어 우위의 지속성은 확인되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "미국 데이터센터 전력 사용은 2024년 177~192TWh에서 2030년 380~790TWh로 늘 것으로 추정되고, 계통 접속이 늦어 현장 전원 수요가 생긴다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 제품 매출은 10억 7,360만 달러로 전년보다 179% 늘었다. 약한 고리는 대기 허가와 가스관이며, 매출의 69%가 고객 두 곳에서 나온다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": ""
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": ""
+     }
+    },
+    "crossroads": "계통과 가스터빈 공급이 따라잡은 뒤에도 고객이 빠른 현장 전원에 지금 같은 값을 계속 낼 것인가?",
+    "changed": "8월에는 Oracle 1.2GW와 AEP 100MW가 중심이었지만, Nebius 328MW와 NTT DATA 900MW가 더해져 구매자가 넓어졌다. 최대 고객 비중은 2분기 약 73%에서 3분기 43%로 낮아졌으나 상위 두 곳이 69%다.",
+    "checks": [
+     {
+      "name": "4분기 납품과 현금 회수",
+      "metric": "2026년 연간 매출과 유동 계약자산(9월 말 7억 9,280만 달러)",
+      "up": "연간 매출 44억~46억 달러 달성과 계약자산 회전 개선",
+      "down": "매출과 계약자산이 함께 늘거나 지급이 늦어짐",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "제품 이익률 유지",
+      "metric": "제품 매출총이익률(2026년 3분기 약 37.9%)",
+      "up": "출하가 늘어도 35% 이상",
+      "down": "30% 미만",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "고객 분산",
+      "metric": "최대 고객의 매출 비중(2026년 3분기 43%)",
+      "up": "여러 분기 연속 40% 미만",
+      "down": "70% 이상 지속",
+      "date": "2027-03-31"
+     }
     ],
     "atlas_stance": {
      "contract": "v1",
      "contract_source": "ATLAS_DERIVED",
-     "label": "AVOID",
-     "label_basis": "IRR",
-     "valuation_mode": "Mode B — Hybrid / Expectation-Driven v3.3",
-     "ladder": [
-      {
-       "lo": 105,
-       "hi": 120,
-       "tier": "AGGRESSIVE",
-       "src": "active_interest"
-      },
-      {
-       "lo": 121,
-       "hi": 150,
-       "tier": "ATTRACTIVE",
-       "src": "conditional_interest"
-      },
-      {
-       "lo": 151,
-       "hi": 170,
-       "tier": "WATCH",
-       "src": "fair_value_watch"
-      },
-      {
-       "lo": 170,
-       "hi": null,
-       "tier": "AVOID",
-       "src": "avoid_reduce_zone"
-      }
-     ],
-     "ref_price": 204.02,
-     "price_asof": "2026-08-24",
-     "hurdle": null,
-     "hurdle_unit": "decimal",
-     "derived_note": "zone '회피 / 축소 검토'. IRR 6.81%, U/D 0.43. 팩의 'current: $204.02'는 밴드가 아니라 참조값이므로 사다리에서 제외"
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
    },
-   "role_ko": "연료전지 기반 분산발전 장비를 공급합니다."
+   "role_ko": "천연가스 등을 태우지 않고 전기로 바꾸는 고체산화물 연료전지를 만들어 데이터센터와 기업 부지에 현장 전원으로 팔고, 설치와 유지보수를 맡는다.",
+   "dd_history": [
+    {
+     "as_of": "2026-08-25",
+     "thesis": "고체산화물 연료전지 온사이트 발전 — 데이터센터 time-to-power 수요(Oracle 1.2GW·AEP 100MW)에 노출, 제품 GM 37.2%. 다만 톱고객 집중 ~73%·워런티 충당($58.3M) 리스크, 현재가는 avoid_reduce 밴드(Base $161, p0.55·Bull $272). 대표 IND-03(발전기기)+연결 RLE-02(DC 전력)."
+    }
+   ]
   },
   {
    "ticker": "FORM",
@@ -17158,62 +19108,77 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-08-24",
-    "stance_zone": "AVOID / >$100 보유자 트림 검토 (현재 $106.99, >$100 avoid·EV $76.25·IRR 2.65%)",
-    "thesis_oneline": "HBM·선단 로직 프로브카드·테스트 순노출 — 분기 매출 $258m·프로브 GM 54.4%·DRAM $85m. HBM 검사 수요가 구조 드라이버이나 현재가는 실행 부담 밴드(Base $70.22, p0.45·Bull Exec $103). Texas 램프 late-Q4 2026.",
-    "moat_verdict": "선단 프로브카드(DRAM/HBM·Foundry&Logic) 기술·고객 인증이 해자. 다만 메모리 사이클·HBM allocation 변동에 노출.",
-    "mgmt_verdict": "Texas 팹 램프(2027)·2028 GM 개선 목표 실행이 관건. 희석 관리 필요.",
-    "kpi_tripwires": [
-     "프로브카드 GM ≥52%(현 54.4%, 2분기 연속 <47% 시 반증)",
-     "DRAM 매출 ≥$80m·HBM allocation 유지(현 $85m)",
-     "Foundry&Logic ≥$120m(현 $121.8m)",
-     "Texas 램프 late-Q4 2026 개시(>2분기 지연 시 반증)"
+    "as_of": "2026-12-04",
+    "edition": "FINAL",
+    "thesis_oneline": "AI 반도체 증설의 수혜는 서버 CPU·네트워크 칩, DDR5, 광 검사 장비 매출로 이미 확인됐다. HBM4와 GPU 새 세대에서 가져갈 몫은 아직 증명되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "숫자로 확인",
+      "type": "전환비용",
+      "why": "경쟁사가 파악한 SK hynix의 DRAM용 카드 발주에서 이 회사 비중은 2023년 64.2%에서 2025년 76.5%로 올랐다. 양산 중인 설계는 바꾸기 어렵지만 새 세대마다 경쟁이 다시 열린다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "TSMC는 2026년 설비투자를 600억~640억 달러로 안내했다. 2025년 실제 투자는 409억 달러였다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2026년 7~9월 매출은 2억8050만 달러로 38.4% 늘었다. 가장 약한 고리는 GPU로, 한 설계의 첫 출하 수백만 달러만 확인됐고 반복 발주는 없다. 카드를 사고 공급사를 나누는 쪽은 파운드리·메모리·후공정 회사다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "경영진은 한 대형 GPU 고객에서 초기 20~30% 배분을 목표로 말했지만, HBM4와 GPU의 실제 배분은 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "관세 환급을 뺀 2026년 7~9월 조정 총이익률은 53.4%다. 경쟁사가 더 높은 이익률을 내지만 이익 정의와 사업 범위가 달라 순위를 매기지 않았다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "카드 단가와 배분 조건이 공개되지 않았다."
+     }
+    },
+    "crossroads": "HBM4와 GPU 세대 교체에서 새 배분을 따내는가, 아니면 CPU·네트워크와 DDR5에 머무는가",
+    "changed": "8월 판 이후 로직용 카드 분기 매출이 1억2180만 달러에서 1억3400만 달러로 늘고 GPU 첫 출하가 나왔다. 반면 DRAM용은 8490만 달러로 제자리였고 HBM용 카드 감소를 DDR5가 메웠다.",
+    "checks": [
+     {
+      "name": "GPU 반복 발주",
+      "metric": "두 번째 GPU 설계 또는 다른 생산라인의 실제 출하",
+      "up": "같은 설계의 반복 매출과 별도 설계·라인의 출하",
+      "down": "한 설계의 일회성 출하에 그치고 성장이 CPU·네트워크로만 설명됨",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "환급을 뺀 마진",
+      "metric": "2026년 4분기 관세 환급 제외 조정 총이익률",
+      "up": "53.4% 이상",
+      "down": "52.5% 미만",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "텍사스 공장 가동",
+      "metric": "2027년 말 연율 약 4억 달러 생산능력과 현금 회수",
+      "up": "고객 검수 뒤 출하, 현금 전환, 마진 안정",
+      "down": "투자 지급은 빨라지는데 가동률과 마진이 함께 약해짐",
+      "date": "2027-12-31"
+     }
     ],
     "atlas_stance": {
      "contract": "v1",
      "contract_source": "ATLAS_DERIVED",
-     "label": "AVOID",
-     "label_basis": "IRR",
-     "valuation_mode": "Mode B Hybrid + Mode D cyclical cross-check",
-     "ladder": [
-      {
-       "lo": null,
-       "hi": 63,
-       "tier": "AGGRESSIVE",
-       "src": "active_interest"
-      },
-      {
-       "lo": 63,
-       "hi": 76,
-       "tier": "ATTRACTIVE",
-       "src": "conditional_interest"
-      },
-      {
-       "lo": 76,
-       "hi": 81,
-       "tier": "WATCH",
-       "src": "watch"
-      },
-      {
-       "lo": 81,
-       "hi": 100,
-       "tier": "AVOID",
-       "src": "expectation_burden"
-      },
-      {
-       "lo": 100,
-       "hi": null,
-       "tier": "AVOID",
-       "src": "avoid_or_trim_review"
-      }
-     ],
-     "ref_price": 106.99,
-     "price_asof": "2026-08-24",
-     "hurdle": 0.11,
-     "hurdle_unit": "decimal",
-     "derived_note": "zone 'AVOID / trim review >$100'. IRR 2.65%<허들 11%, U/D 0.34"
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
-   }
+   },
+   "dd_history": [
+    {
+     "as_of": "2026-08-24",
+     "thesis": "HBM·선단 로직 프로브카드·테스트 순노출 — 분기 매출 $258m·프로브 GM 54.4%·DRAM $85m. HBM 검사 수요가 구조 드라이버이나 현재가는 실행 부담 밴드(Base $70.22, p0.45·Bull Exec $103). Texas 램프 late-Q4 2026."
+    }
+   ],
+   "role_ko": "웨이퍼 상태의 칩에 전기를 넣어 불량을 가려내는 맞춤형 검사 부품(프로브 카드)과 광 반도체 검사 장비를 판다."
   },
   {
    "ticker": "NBIS",
@@ -17453,63 +19418,77 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-08-26",
-    "stance_zone": "관망 / 보유 시 축소 검토 (모델참조 $28.85, watch $26.6~34.5; 신규매수 ≤$24.8 요구)",
-    "thesis_oneline": "비트코인 채굴 전환 AI-DC 개발·소유주(Layer 1). CoreWeave 등 IG 하이퍼스케일러와 5개 캠퍼스 계약 ~1,410MW(계약매출 합 $36B대), 라이브 175MW(2026-06)→2027 400MW+ 램프가 밸류 스윙. 전력확보 속도·자금조달 코스트(PF 노트 6.75~9.25%)·희석이 관건.",
-    "moat_verdict": "부지·전력·계통접속 선점 Layer 1 소유자 + IG 테넌트 장기 take-or-pay(예: CoreWeave PF1 400MW/$11B). 단 전력·건설 실행 리스크 상존.",
-    "mgmt_verdict": "RFS(Ready-for-Service) 일정준수·개발원가 $11~13M/MW·희석 관리가 관건. PF1 첫 100MW 정시, 이후 150MW 부분 지연.",
-    "kpi_tripwires": [
-     "HPC 빌링 MW 175(2026-06)→2027-05 ≥400 (red <300)",
-     "RFS 일정준수 ≥90% (red <75% 또는 2캠퍼스 반복지연)",
-     "개발원가 ≤$12M/MW (red >$13M 무보상)",
-     "신규 담보부채 코스트 <7.5% (red >9.0% 반복)",
-     "희석주식수 ≤330M FY27말 (red >350M)"
+    "as_of": "2026-11-08",
+    "edition": "LIMITED",
+    "thesis_oneline": "1,410MW 장기 계약과 250MW 가동으로 사업은 실재한다. 다만 임대료는 프로젝트 채권과 우선지분이 먼저 가져가고 약 800MW의 건설 자금이 아직 없어, 보통주 몫은 조달 조건에 달려 있다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "규제·허가;전환비용",
+      "why": "전력이 연결된 부지를 실제로 250MW 가동했고 같은 고객이 세 캠퍼스를 이어서 계약했다. 다만 Core Scientific, TeraWulf, Cipher도 같은 길을 가고 있어 독점은 아니다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "국제에너지기구는 데이터센터 전력 소비가 2025년 485TWh에서 2030년 950TWh로 늘 것으로 본다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "분기 기본임대료가 1년 전에는 없다가 6,580만 달러가 됐다. 병목은 수요가 아니라 송전 연결, 공사, 건설 자금이며 임차인은 세 곳뿐이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": ""
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "운영비는 고객에게 따로 받지만 임대료가 15년 고정이라 공사비와 금리 상승은 개발사가 떠안는다."
+     }
+    },
+    "crossroads": "남은 약 800MW를 보통주 발행과 비싼 우선지분에 기대지 않고 지을 수 있는가?",
+    "changed": "가동 용량이 8월판의 175MW에서 10월 250MW로 늘었고 5개 캠퍼스 1,410MW 계약은 그대로다. 핵심 질문은 인도 일정에서 약 800MW의 미조달 자금과 우선지분 부담으로 옮겨 갔다.",
+    "checks": [
+     {
+      "name": "노스다코타 300MW 인도",
+      "metric": "노스다코타 가동 용량(2026-10-01 기준 250MW)",
+      "up": "연말까지 300MW",
+      "down": "연말 미달 또는 추가 분할 인도",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "반복 임대료",
+      "metric": "분기 기본임대료(2026년 6~8월 6,580만 달러)",
+      "up": "약 1억 달러",
+      "down": "1억 달러에 크게 미달",
+      "date": "2027-01-31"
+     },
+     {
+      "name": "800MW 조달 조건",
+      "metric": "미조달 약 800MW의 차입 비율, 금리, 주식 비중",
+      "up": "차입 비율 75% 이상, 금리 7%대 이하, 보통주 비중 낮음",
+      "down": "보통주와 전환우선주 위주, 금리 8% 이상",
+      "date": "2027-11-02"
+     }
     ],
     "atlas_stance": {
      "contract": "v1",
      "contract_source": "ATLAS_DERIVED",
-     "label": "WATCH",
-     "label_basis": "IRR",
-     "valuation_mode": "Mode F Asset/NAV with Mode B Hybrid execution overlay",
-     "ladder": [
-      {
-       "lo": null,
-       "hi": 24.8,
-       "tier": "AGGRESSIVE",
-       "src": "active_interest"
-      },
-      {
-       "lo": 24.8,
-       "hi": 26.6,
-       "tier": "ATTRACTIVE",
-       "src": "conditional_interest"
-      },
-      {
-       "lo": 26.6,
-       "hi": 34.5,
-       "tier": "WATCH",
-       "src": "watch"
-      },
-      {
-       "lo": 34.5,
-       "hi": null,
-       "tier": "AVOID",
-       "src": "reduce_or_avoid"
-      },
-      {
-       "lo": 50,
-       "hi": null,
-       "tier": "AVOID",
-       "src": "high_expectation_zone"
-      }
-     ],
-     "ref_price": 28.85,
-     "price_asof": "2026-08-25",
-     "hurdle": null,
-     "hurdle_unit": "decimal",
-     "derived_note": "AVOID 칸이 2개(>34.5, >50) — 팩이 중첩 정의. 병합하지 않고 둘 다 전사. IRR 8.81%, U/D 2.24"
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
-   }
+   },
+   "dd_history": [
+    {
+     "as_of": "2026-08-26",
+     "thesis": "비트코인 채굴 전환 AI-DC 개발·소유주(Layer 1). CoreWeave 등 IG 하이퍼스케일러와 5개 캠퍼스 계약 ~1,410MW(계약매출 합 $36B대), 라이브 175MW(2026-06)→2027 400MW+ 램프가 밸류 스윙. 전력확보 속도·자금조달 코스트(PF 노트 6.75~9.25%)·희석이 관건."
+    }
+   ],
+   "role_ko": "전력을 확보한 땅에 액체냉각 고밀도 데이터센터를 지어 AI 클라우드 회사와 대형 기술기업에 약 15년씩 빌려주고 MW 단위로 임대료를 받는다."
   },
   {
    "ticker": "CORZ",
@@ -18110,64 +20089,75 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-08-27",
-    "stance_zone": "EXECUTION_PREMIUM / WAIT (현재 $399.59, $381~420 프리미엄; 매력 ≤$332)",
-    "thesis_oneline": "앱 딜리버리(ADC)+보안. Systems +32%·Software +7%·반복매출 69%(SW 구독 90%)·GAAP GM 82.2%. AI 직접매출 H1FY26 $50M(+2x YoY, AI 런타임 보안·AI factory 로드밸런싱). Systems 리프레시 이후 SW 성장 승계가 관건.",
-    "moat_verdict": "ADC 설치기반·앱 보안·하이브리드. Systems 리프레시 클리프 리스크.",
-    "mgmt_verdict": "Software 2분기평균 ≥10%·반복매출 ≥70%·AI monetization 실증이 green.",
-    "kpi_tripwires": [
-     "Software 성장 2분기평균 ≥10% (현 +7%)",
-     "Systems total product ≥8% 정상화 후 (현 +32% 리프레시)",
-     "반복매출 ≥70% (현 69%)",
-     "AI 직접 monetization 실증 (현 $50M)",
-     "GAAP GM ≥81% (현 82.2%)"
+    "as_of": "2026-12-20",
+    "edition": "FINAL",
+    "thesis_oneline": "고객이 이미 돈을 내는 것은 운영 체계와 기술 지원이다. 양자컴퓨터에도 견디는 새 암호는 그 자리를 지키는 기능이고, 새 성장은 고객이 장비를 더 사거나 경쟁사에서 넘어와야 생긴다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "전환비용",
+      "why": "앱별 접속 규칙을 새 제품으로 옮기는 부담이 크다. 2026 회계연도 매출의 48%가 지원 등 서비스이고 앞으로 제공할 계약이 $2.2B 남아 있다. 고객별 갱신률은 공개되지 않아 부분 입증이다."
+     },
+     "industry": {
+      "state": "미확인",
+      "why": "2026 회계연도 장비 매출은 31% 늘었지만 회사는 2027 회계연도 하반기 순수 교체 주문 둔화를 예고했다. 시장 전체의 단계는 보고서가 판정하지 않았다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "장비 교체와 AI 데이터 전송은 매출로 확인됐다. 약한 고리는 새 암호의 유료 주문으로, 금액이 공개된 적이 없다. AI 보안은 아직 의미 있는 규모가 아니다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "같은 기준으로 비교한 최신 점유율이 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "2026 회계연도 영업이익률은 23.9%다. 같은 기준의 경쟁사 비교가 없다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "2025년 1월 가격 조정은 확인됐다. 새 암호 기능은 추가 요금이 없고 할인율과 단가는 공개되지 않는다."
+     }
+    },
+    "crossroads": "장비 교체가 끝난 뒤에도 고객이 증설과 소프트웨어 갱신에 다시 돈을 내는가.",
+    "changed": "8월에는 교체 뒤 소프트웨어가 성장을 이어받는지가 관건이었다. 이번에는 회사가 2027 회계연도 하반기 교체 주문 둔화를 예고했고, 새 암호 전환과 약 $700M의 Zenity 인수가 새 변수로 들어왔다.",
+    "checks": [
+     {
+      "name": "교체 공백을 메우는가",
+      "metric": "2027 회계연도 하반기 장비·소프트웨어 매출 전년 대비",
+      "up": "장비 감소 5% 이내, 그리고 소프트웨어 +13% 이상",
+      "date": "2027-09-30"
+     },
+     {
+      "name": "암호 전환이 유료 주문이 되는가",
+      "metric": "양자내성암호 주문·예약·매출 기여액의 별도 공개",
+      "up": "4분기 발표까지 금액을 숫자로 공개",
+      "down": "공개 없음. 방어 기능으로만 평가",
+      "date": "2027-10-31"
+     },
+     {
+      "name": "재고 효과를 빼도 현금이 늘었는가",
+      "metric": "2027 회계연도 잉여현금(재고 효과와 주식보상 제외)",
+      "up": "2026 회계연도 $768.226M 이상",
+      "date": "2027-09-30"
+     }
     ],
     "atlas_stance": {
      "contract": "v1",
      "contract_source": "ATLAS_DERIVED",
-     "label": "AVOID",
-     "label_basis": "IRR",
-     "valuation_mode": "Mode C — Mature Compounder",
-     "ladder": [
-      {
-       "lo": null,
-       "hi": 332,
-       "tier": "AGGRESSIVE",
-       "src": "≤$332"
-      },
-      {
-       "lo": 332,
-       "hi": 355,
-       "tier": "ATTRACTIVE",
-       "src": ">$332–$355"
-      },
-      {
-       "lo": 355,
-       "hi": 381,
-       "tier": "ATTRACTIVE",
-       "src": ">$355–$381"
-      },
-      {
-       "lo": 381,
-       "hi": 420,
-       "tier": "AVOID",
-       "src": ">$381–$420"
-      },
-      {
-       "lo": 420,
-       "hi": null,
-       "tier": "AVOID",
-       "src": ">$420"
-      }
-     ],
-     "ref_price": 399.59,
-     "price_asof": "2026-08-26",
-     "hurdle": 0.11,
-     "hurdle_unit": "decimal",
-     "derived_note": "B계열. WATCH 구간 정의 없음(팩이 조건부관심→execution premium 직결). zone 'EXECUTION_PREMIUM / WAIT'. IRR 8.95%<허들 11%"
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
    },
-   "role_ko": "애플리케이션 전달·보안과 AI 접근 솔루션을 제공합니다."
+   "role_ko": "기업 앱 앞단에서 접속을 나누고 공격을 거르는 장비와 소프트웨어를 팔고, 설치 뒤 기술 지원료를 받는다.",
+   "dd_history": [
+    {
+     "as_of": "2026-08-27",
+     "thesis": "앱 딜리버리(ADC)+보안. Systems +32%·Software +7%·반복매출 69%(SW 구독 90%)·GAAP GM 82.2%. AI 직접매출 H1FY26 $50M(+2x YoY, AI 런타임 보안·AI factory 로드밸런싱). Systems 리프레시 이후 SW 성장 승계가 관건."
+    }
+   ]
   },
   {
    "ticker": "FICO",
@@ -19804,59 +21794,77 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-09-20",
-    "stance_zone": "관망",
-    "thesis_oneline": "가스엔진 전원장비와 설치기반 서비스. 데이터센터 주문이 확대되지만 firm order·framework·capacity target을 분리하고 선급금에 의존한 현금흐름과 증설을 검증한다.",
-    "moat_verdict": "설치기반 서비스·엔진 기술이 잠재 강점; 고객별 대체불가능성이나 독점성은 단정하지 않는다.",
-    "mgmt_verdict": "3.5GW→10GW capacity 목표 실행, 고객 선급금·운전자본·내부통제 material weakness 관리.",
-    "kpi_tripwires": [
-     "firm backlog·인도 전환",
-     "framework/reservation vs firm",
-     "증설 능력·납기",
-     "고객 advance 제외 CFO/FCF",
-     "내부통제 remediation"
+    "as_of": "2026-12-01",
+    "edition": "LIMITED",
+    "thesis_oneline": "데이터센터 수주가 매출과 이익으로 바뀌는 것은 확인됐다. 이제는 고객 선수금이 줄어도 납품 뒤에 현금이 남는지, 장비가 장기 정비 매출로 이어지는지를 확인할 차례다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "규모·원가",
+      "why": "한 미국 고객이 1.10GW에 이어 620MW를 다시 주문했고 첫 500MW에는 장기 정비 계약이 붙었다. 약속한 때에 여러 대를 공급하고 정비까지 맡는 능력이 강점이며, 데이터센터 정비의 수익성은 아직 공개되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "장비 수주잔고가 6월 65억 8천만 달러에서 9월 79억 6천만 달러로 늘었고, 9개월 장비 수주의 약 70%가 데이터센터다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 데이터센터 장비 매출이 전년 3,850만 달러에서 4억 6,300만 달러로 늘었다. 약한 고리는 대기 허가, 가스 공급, 고객 자금이며 상위 5개 고객이 매출의 54%다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": ""
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": ""
+     }
+    },
+    "crossroads": "고객 선수금이 둔화해도 납품 뒤 현금이 남고, 데이터센터 엔진이 상시 가동되며 장기 정비 매출을 만드는가?",
+    "changed": "9월에는 주문이 확정된 것인지와 선수금 의존을 걱정했다. 3분기 장비 조정 이익률이 2분기 13.8%에서 17.1%로 올라 첫 증거가 나왔고, 질문은 선수금을 뺀 현금과 정비 매출로 옮겨 갔다.",
+    "checks": [
+     {
+      "name": "장비 이익률 재현",
+      "metric": "장비 부문 조정 EBITDA 이익률(2026년 3분기 17.1%)",
+      "up": "17% 이상을 다시 기록하고 인도량도 증가",
+      "down": "15% 미만 또는 인도 지연",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "선수금을 뺀 현금",
+      "metric": "운전자본 효과를 뺀 현금흐름과 회사 기준 레버리지(9월 2.1배)",
+      "up": "현금이 개선되고 레버리지 2배 아래",
+      "down": "계약부채 감소와 재고 증가가 겹치고 차입도 증가",
+      "date": "2027-12-31"
+     },
+     {
+      "name": "정비 계약 확대",
+      "metric": "데이터센터 장기 정비 계약 범위(첫 고객 500MW)",
+      "up": "다른 고객으로 계약 확대, 정비 매출과 가동시간 공개",
+      "down": "장비 수주만 늘고 정비 계약은 그대로",
+      "date": "2027-12-31"
+     }
     ],
     "atlas_stance": {
      "contract": "v1",
      "contract_source": "ATLAS_DERIVED",
-     "currency": "USD",
-     "derived_note": "원문 실제 가격구간 4개만 전사.15–17,18.2–20,22–25 및14.5이하는 미정 구간; UD1/2 수학점은 별도 보존, gap 메우기 금지.",
-     "hurdle": null,
-     "hurdle_unit": "decimal",
-     "label": "WATCH",
-     "label_basis": "IRR",
-     "ladder": [
-      {
-       "hi": 15,
-       "lo": 14.5,
-       "src": "strong_interest",
-       "tier": "AGGRESSIVE"
-      },
-      {
-       "hi": 18.2,
-       "lo": 17,
-       "src": "conditional_interest",
-       "tier": "ATTRACTIVE"
-      },
-      {
-       "hi": 22,
-       "lo": 20,
-       "src": "fair_value_zone",
-       "tier": "WATCH"
-      },
-      {
-       "hi": null,
-       "lo": 25,
-       "src": "diminishing_at_or_above",
-       "tier": "AVOID"
-      }
-     ],
-     "price_asof": "2026-09-18",
-     "ref_price": 21.15,
-     "valuation_mode": "B_HYBRID"
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
    },
-   "role_ko": "가스엔진·분산발전과 설치기반 서비스를 공급합니다."
+   "role_ko": "발전용 가스엔진(Jenbacher)과 가스 압축용 엔진(Waukesha)을 만들어 데이터센터, 산업체, 가스회사에 팔고 부품과 정비로 오래 번다.",
+   "dd_history": [
+    {
+     "as_of": "2026-09-20",
+     "thesis": "가스엔진 전원장비와 설치기반 서비스. 데이터센터 주문이 확대되지만 firm order·framework·capacity target을 분리하고 선급금에 의존한 현금흐름과 증설을 검증한다."
+    }
+   ]
   },
   {
    "ticker": "LAES",
@@ -20195,60 +22203,77 @@
    ],
    "verification": "DEEP_DIVED",
    "deep_dive_ref": {
-    "as_of": "2026-10-04",
-    "stance_zone": "신규 매수 관망 / 가격 규율 우선",
-    "thesis_oneline": "소프트웨어 산출물·바이너리/AI 자산의 저장·배포·보안/거버넌스 플랫폼. 클라우드·대형고객·유료 확장은 개선되지만 AI 단독 기여, 보안/가용성, SBC·경제적 희석을 분리해서 검증한다.",
-    "moat_verdict": "다환경 아티팩트·메타데이터·정책 통합의 전환비용이 강점. 무료/번들 대안과 보안 책임이 가격방어를 제약하며 동일조건 성능/TCO 우위는 미공개.",
-    "mgmt_verdict": "최근 성장/가이드 이행과2024하향 기록을 함께 평가. 보상·실제 매입·Qwak 회수·주당현금/희석 관리 검증 필요.",
-    "kpi_tripwires": [
-     "NDR ≥120% GREEN; ≤116% 2분기 RED",
-     "클라우드 YoY ≥40% GREEN; <30% 2분기 RED",
-     ">$1m ARR 고객 YoY ≥25% GREEN; <15% 2분기 RED",
-     "GAAP GM ≥77% GREEN; <75% 2분기 RED",
-     "경제적 신규 희석 ≤3% GREEN; >5%와 주당FCF 정체 RED",
-     "중대 보안사고+갱신손실은 즉시 재검토"
+    "as_of": "2026-11-28",
+    "edition": "FINAL",
+    "thesis_oneline": "기업용 배포 인프라로 더 단단해지고 있다. 최근 성장은 AI 보안 신제품보다 클라우드 사용량이 큰 약정으로 바뀐 덕이다.",
+    "six": {
+     "moat": {
+      "state": "숫자로 확인",
+      "type": "전환 비용",
+      "why": "총유지율 97%, 기존 고객 순유지율 124%다(회사 지표). 요금을 올려도 같은 유지율이 나올지는 확인되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "GitHub 자동화 작업이 1년 새 140억 건에서 454억 건으로 늘었다. 다만 작업량이 곧 배포량이나 보안 지출은 아니다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 클라우드 매출이 60% 늘어 1억150만 달러다. 가장 약한 고리는 AI 보안의 별도 매출로 아직 공개되지 않았다. 보안 예산은 코드 화면을 쥔 GitHub나 Sonatype으로 갈 수 있다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "점유율과 경쟁 승률이 공개되지 않는다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 GAAP 영업이익률 -1.0%, 조정 영업이익률 22.7%다. 같은 사업만 하는 상장 비교 대상이 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "고객이 약정을 늘리면서 할인을 받는 구조라 물량 증가를 단가 인상으로 볼 수 없다."
+     }
+    },
+    "crossroads": "저장소를 떠나지 않는 고객이 보안 예산까지 JFrog에 줄 것인가, 보안은 따로 살 것인가?",
+    "changed": "3분기 클라우드 매출 증가율 60%와 순유지율 124%가 이전 판의 합격선(40%, 120%)을 넘었다. AI 보안의 별도 매출은 여전히 공개되지 않았다.",
+    "checks": [
+     {
+      "name": "유료 보안 확대",
+      "metric": "FY26 보안 핵심 제품 비중(FY25 매출 7%, ARR 10%)",
+      "up": "같은 정의로 ARR 비중과 갱신 증가",
+      "down": "비중 정체 또는 재공시 없음",
+      "date": "2027-02-28"
+     },
+     {
+      "name": "기존 고객 확장",
+      "metric": "연말 순유지율(3분기 124%)",
+      "up": "소수 대형 계약 밖에서도 유지·확장",
+      "down": "회사 하한 122% 미달",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "약정의 매출 전환",
+      "metric": "12개월 안에 인식할 계약 잔고(9월 약 4억8,700만 달러)",
+      "up": "실제 인식과 매출이 함께 증가",
+      "down": "총잔고만 늘고 12개월분은 정체",
+      "date": "2027-05-31"
+     }
     ],
     "atlas_stance": {
      "contract": "v1",
      "contract_source": "ATLAS_DERIVED",
-     "currency": "USD",
-     "derived_note": "display_tables T60의 명시적4구간 전사. 최저 구간도 사업재검증 후 매수검토로 ATTRACTIVE이며 AGGRESSIVE로 강화하지 않음. 상단은 신규매수관망 WATCH이지 AVOID 아님. 표의 반올림값55.2/61.7/66.6과 stance.price_bands 정밀 hurdle points를 혼합하지 않음.",
-     "hurdle": 0.12,
-     "hurdle_unit": "decimal",
-     "label": "WATCH",
-     "label_basis": "IRR",
-     "ladder": [
-      {
-       "hi": 55.2,
-       "lo": null,
-       "src": "$55.2 이하",
-       "tier": "ATTRACTIVE"
-      },
-      {
-       "hi": 61.7,
-       "lo": 55.2,
-       "src": "$55.2–$61.7",
-       "tier": "ATTRACTIVE"
-      },
-      {
-       "hi": 66.6,
-       "lo": 61.7,
-       "src": "$61.7–$66.6",
-       "tier": "WATCH"
-      },
-      {
-       "hi": null,
-       "lo": 66.6,
-       "src": "$66.6 초과",
-       "tier": "WATCH"
-      }
-     ],
-     "price_asof": "2026-10-02T16:00:00-04:00 regular close",
-     "ref_price": 95.5,
-     "valuation_mode": "B — Hybrid"
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
    },
-   "role_ko": "소프트웨어 산출물·바이너리·AI 자산의 저장·배포·보안을 제공합니다."
+   "role_ko": "기업이 배포할 소프트웨어 파일과 AI 모델을 한곳에 보관하고 검사·승인하는 플랫폼을 구독으로 판다.",
+   "dd_history": [
+    {
+     "as_of": "2026-10-04",
+     "thesis": "소프트웨어 산출물·바이너리/AI 자산의 저장·배포·보안/거버넌스 플랫폼. 클라우드·대형고객·유료 확장은 개선되지만 AI 단독 기여, 보안/가용성, SBC·경제적 희석을 분리해서 검증한다."
+    }
+   ]
   },
   {
    "ticker": "XOM",
@@ -20695,6 +22720,2058 @@
     "COM-02"
    ],
    "verification": "SHALLOW"
+  },
+  {
+   "ticker": "0158S0.KQ",
+   "name": "엘리스그룹",
+   "industries": [
+    "RLE-02",
+    "ITC-07"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "AI 교육 플랫폼에서 출발해 지금은 GPU를 빌려주는 클라우드와 모듈형 데이터센터 구축·운영으로 매출의 대부분을 번다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-07",
+    "edition": "LIMITED",
+    "thesis_oneline": "교육에서 GPU 클라우드로의 전환은 매출과 이익에서 확인됐다. 다만 매출의 약 3분의 2가 정부 지급처 한 곳에서 나오고, 큰 선행투자를 민간 장기계약으로 회수할 수 있는지는 입증되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "규모·원가",
+      "why": "모듈형 데이터센터를 3개월에 짓고 전력효율지수 1.27을 냈다는 근거는 공급업체와 함께 쓴 사례다. GPU는 누구나 살 수 있는 제품이라 우위는 형성 단계다."
+     },
+     "industry": {
+      "state": "미확인",
+      "why": ""
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2026년 상반기 클라우드 매출이 261억 9천만 원으로 전체의 76.2%다. 약한 고리는 정보통신산업진흥원(NIPA) 관련 매출이 전체의 약 65.6%라는 지급처 집중이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": ""
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": ""
+     }
+    },
+    "crossroads": "공공 계약이 끝난 뒤 민간 고객이 장비 교체비와 자금비용을 넘는 값을 여러 해 동안 낼 것인가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "수도권 정부 GPU 시설",
+      "metric": "수도권 인프라 구축과 검수(운영 계획 2027~2031년)",
+      "up": "2026년 말 구축 완료와 운영 개시",
+      "down": "검수나 운영 개시 지연",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "민간 수요 확장",
+      "metric": "민간 매출과 장기계약(상반기 NIPA 비중 약 65.6%)",
+      "up": "민간 매출, 장기계약, 갱신이 함께 증가",
+      "down": "공공 계약 종료 뒤 빈 용량이나 단기 할인 판매",
+      "date": "2027-05-31"
+     },
+     {
+      "name": "호남 투자 집행",
+      "metric": "호남권 데이터센터·GPU 투자(승인 한도 3,300억 원)",
+      "up": "수요 계약과 맞춘 단계별 집행",
+      "down": "공사비 증액, 지연, 공실",
+      "date": "2027-06-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "300080.KQ",
+   "name": "플리토",
+   "industries": [
+    "ITC-07"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "AI 모델의 학습과 평가에 쓰는 다국어 텍스트·음성 데이터를 원어민과 전문가를 모아 만들어 팔고, 통번역 솔루션도 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-04",
+    "edition": "FINAL",
+    "thesis_oneline": "AI 데이터 수요가 실제 매출로 확인된 틈새 회사다. 한 고객에 매출이 몰려 있고 이익이 아직 현금으로 들어오지 않아 독점 데이터 플랫폼으로 보기는 이르다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "운영망",
+      "why": "희소 언어·음성을 모아 검수하는 운영망이 강점이다. 품질 99.8%는 회사 주장이고 데이터 독점과 재판매 권리는 확인되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "같은 일을 하는 Innodata 매출이 53%, Appen이 34% 늘었다(2026년 3분기)."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 매출이 51.0% 늘어 177.9억 원이다. 증가분의 87%가 한 고객에서 나왔다. 가장 약한 고리는 대형 납품 뒤의 후속 발주이고, 발주량은 고객이 정한다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "시장 점유율을 확인할 자료가 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 영업이익률은 50.4%지만 상반기는 10.0%였다. 대형 납품 효과를 떼어낼 원가 자료가 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "회사는 단가가 올랐다고 설명하지만 같은 규격의 단가와 입찰 결과가 공개되지 않는다."
+     }
+    },
+    "crossroads": "주력 납품이 끝난 뒤 다른 고객도 비슷한 규모로 다시 발주하는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "연말 납품",
+      "metric": "데이터 계약 B 납품(12월 26일)과 반도체 회사 통번역 구축(12월 30일)",
+      "up": "연기나 감액 없이 납품·검수",
+      "down": "기한 연장 또는 규모 축소",
+      "date": "2026-12-30"
+     },
+     {
+      "name": "이익의 현금 전환",
+      "metric": "FY26 영업현금흐름(1~9월 6.5억 원)",
+      "up": "70억 원 이상",
+      "down": "매출채권이 다시 증가",
+      "date": "2027-06-30"
+     },
+     {
+      "name": "고객 다변화",
+      "metric": "최대 고객 비중(3분기 73.5%)과 다른 고객의 재발주",
+      "up": "다른 고객 재발주와 솔루션 유지계약을 함께 확인",
+      "down": "최대 고객 비중 60% 이상이 장기화하거나 후속 발주 공백",
+      "date": "2027-06-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "4704.T",
+   "name": "Trend Micro",
+   "industries": [
+    "ITC-07"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "기업의 PC·서버·클라우드에서 위협을 찾아 한 화면에서 대응하게 돕는 보안 구독과 개인용 백신을 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-22",
+    "edition": "FINAL",
+    "thesis_oneline": "보안 수요는 늘지만 이익이 따라오는지는 아직 시험 중이다. 새 플랫폼이 늘어난 만큼 옛 제품이 줄었고 클라우드 비용이 매출보다 빨리 늘었다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "전환비용",
+      "why": "새 플랫폼 고객의 수익 유지율 87%는 회사가 발표한 지표다. 계산 방식과 고객이 떠난 이유는 공개되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "일본의 PC·서버 위협 탐지(EDR) 시장은 2024년에 13.3% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "기업용 반복 계약은 $1.292B로 8% 늘었지만 일본 기업용 매출은 9개월간 0.6% 줄었다. 약한 고리는 사고 문의가 유료 계약으로 바뀌는 단계다. 병목은 경보를 검토하고 고치는 고객 쪽 인력이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "일본 기업 대상 두 조사의 결과가 서로 달라 점유율 변화를 말할 수 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "2026년 9개월 영업이익률은 15.6%다. 같은 기준의 경쟁사 비교가 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "실제로 받은 가격과 할인, 고객 이탈이 공개되지 않는다."
+     }
+    },
+    "crossroads": "플랫폼 전환이 새 매출인가, 같은 계약을 옮긴 것인가.",
+    "changed": null,
+    "checks": [
+     {
+      "name": "기업용 반복 계약이 빨라지는가",
+      "metric": "2027년 2분기 기업용 반복 계약(ARR) 전년 대비, 같은 범위·고정환율",
+      "up": "+10% 이상",
+      "down": "+6% 이하",
+      "date": "2027-08-31"
+     },
+     {
+      "name": "환율을 빼도 매출이 느는가",
+      "metric": "2027년 상반기 연결 매출 전년 대비, 환율 제외",
+      "up": "+6% 이상",
+      "down": "+3% 이하",
+      "date": "2027-08-31"
+     },
+     {
+      "name": "이익률이 회복되는가",
+      "metric": "2027년 상반기 연결 영업이익률(일회성 클라우드 크레딧 제외, 주식보상 포함)",
+      "up": "18% 이상",
+      "down": "15% 이하",
+      "date": "2027-08-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "ATEN",
+   "name": "A10 Networks",
+   "industries": [
+    "ITC-06",
+    "ITC-07"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "통신사와 대기업에 접속 요청을 여러 서버로 나누고 대량 접속 공격을 막는 네트워크 장비와 소프트웨어를 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-04",
+    "edition": "FINAL",
+    "thesis_oneline": "매출보다 영업이익이 빠르게 늘고 있다. 성장이 최대 고객에게 몰려 있어 다른 고객으로 번지는지가 핵심이며, AI 보안 제품의 별도 매출은 아직 확인되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "전환 비용",
+      "why": "통신사와 대형 클라우드에서 검증된 장비라 바꾸기 번거롭다. 같은 조건의 단가, 고객 이탈률, 입찰 승률은 확인되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "AI 데이터센터와 AI 서비스 운영에 트래픽 분산·보안 장비 주문이 붙고 있다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 매출이 22.6% 늘었다. 가장 약한 고리는 최대 고객 밖의 수요로, 1~9월 나머지 매출은 약 2% 줄었고 3분기에만 약 11% 늘었다. 물량과 조건은 대형 고객이 쥔다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "트래픽이 늘어도 여유 용량부터 쓰기 때문에 고객 지출에서 가져오는 몫을 계산할 수 없다."
+     },
+     "margin": {
+      "state": "하위",
+      "why": "3분기 GAAP 영업이익률은 20.0%로 Fortinet 33.9%, Qualys 35.3%, F5 23.1%보다 낮다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "제품 총이익률이 1년 새 81.2%에서 77.2%로 내려갔다. 회사는 제품·지역 구성 변화로 설명하며 할인 때문인지는 확인되지 않는다."
+     }
+    },
+    "crossroads": "최대 고객에게 몰린 성장이 두 번째, 세 번째 대형 고객에게도 반복되는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "고객 확산",
+      "metric": "최대 고객을 뺀 매출 증가율(3분기 약 +11%)",
+      "up": "두 분기 더 두 자릿수 증가",
+      "down": null,
+      "date": "2027-03-31"
+     },
+     {
+      "name": "가격 협상력",
+      "metric": "제품 총이익률(3분기 77.2%)",
+      "up": "77% 안팎을 지킨 뒤 회복",
+      "down": "75% 미만",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "현금과 재고",
+      "metric": "4분기 잉여현금과 재고(9월 3,640만 달러)",
+      "up": "1,650만 달러 이상이면서 재고 증가 둔화",
+      "down": null,
+      "date": "2026-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "BBIO",
+   "name": "BridgeBio Pharma",
+   "industries": [
+    "HLT-02"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "희귀질환 치료제를 판다. 미국에서 심장약 Attruby를 직접 팔고 해외에서는 같은 성분의 판매액 일부를 로열티로 받는다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-21",
+    "edition": "FINAL",
+    "thesis_oneline": "약의 효능과 판매는 확인됐다. 가격결정력과 신약의 현금화는 검증이 덜 됐다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "규제·허가",
+      "why": "미국 희귀의약품 독점이 2031-11-22까지다. 경쟁약과의 무작위 직접 비교는 없고 2038~39년 특허의 방어 범위는 불확실하다."
+     },
+     "industry": {
+      "state": "미확인",
+      "why": ""
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2026년 3분기 미국 Attruby 순제품매출은 $253.2M(+134%)이다. 약한 고리는 공개되지 않는 재구매와 실수령 단가이고, 병목은 환자 발견과 보험 급여다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": ""
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "출시 정가는 기존 약보다 낮고, 값을 더 받을 힘은 입증되지 않았다."
+     }
+    },
+    "crossroads": "보험사가 더 싼 대안을 먼저 권해도 처방 증가가 로열티 지급 뒤 남는 현금으로 이어지는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "Attruby 성장",
+      "metric": "2027년 미국 Attruby 연간 순제품매출",
+      "up": "$1.42B 이상",
+      "down": "$1.36B 미만",
+      "date": "2027-12-31"
+     },
+     {
+      "name": "반복 현금",
+      "metric": "2027년 상·하반기별 영업현금−설비투자−로열티 지급−대형 마일스톤 수금",
+      "up": "각 반기 $0 초과",
+      "down": null,
+      "date": "2027-12-31"
+     },
+     {
+      "name": "두 번째 현금원",
+      "metric": "후보 2종의 미국 승인과 Welgemda 포함 추가 제품의 연 순매출",
+      "up": "2027-05-08까지 1종 이상 승인, 2027년 말 연 $200M 이상",
+      "down": null,
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "BB",
+   "name": "BlackBerry",
+   "industries": [
+    "ITC-07",
+    "DIS-01"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "자동차와 산업 기기를 안전하게 움직이게 하는 QNX 소프트웨어, 정부용 보안 통신, 특허 사용권을 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-03",
+    "edition": "FINAL",
+    "thesis_oneline": "자동차에서는 로열티 증가로 사업이 증명됐다. 로봇에서 같은 수익 구조가 반복된다는 증거는 아직 없다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "규제·허가;전환비용",
+      "why": "자동차(ASIL D)와 산업용(SIL 3) 안전 인증을 받았고 누적 2.75억 대 이상에 실렸다. 다시 인증받는 비용이 교체를 막는다. 인증받은 대안도 있고 점유율은 공개되지 않는다."
+     },
+     "industry": {
+      "state": "미확인",
+      "why": "2026년 상반기 세계 자동차 판매는 약 5% 줄었지만 운전자 보조 기능 탑재는 늘었다. 방향이 갈린다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "QNX 매출은 $80.3M로 27% 늘었고 증가분 $17.2M 중 $10.4M이 로열티다. 약한 고리는 로봇의 유료 양산이다. 생산 시점은 완성차와 부품사가 쥐고 있다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "차량 소프트웨어 지출에서 차지하는 몫을 보여주는 자료가 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "QNX의 조정 EBITDA 이익률은 36.1%다. 경쟁사 비교가 없다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "첫 신제품 계약의 개당 단가가 기존의 약 3배라고 회사가 설명했다. 전체 단가는 공개되지 않는다."
+     }
+    },
+    "crossroads": "안전 소프트웨어의 단가 상승이 여러 완성차와 로봇에서 반복되는가.",
+    "changed": null,
+    "checks": [
+     {
+      "name": "Valeo 양산이 시작되는가",
+      "metric": "복수 자동차 프로그램의 생산 개시",
+      "up": "고객이나 회사가 밝힌 양산 시점과 첫 유료 물량",
+      "down": "기존 목표를 다시 말하는 데 그침",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "자동차 밖 유료 고객이 나오는가",
+      "metric": "CES 2027 발표",
+      "up": "이름이 나온 고객의 유료 주문·양산, 또는 신제품 Alloy Kore의 두 번째 계약",
+      "down": "기술 시연만",
+      "date": "2027-01-09"
+     },
+     {
+      "name": "로열티 잔고의 질이 드러나는가",
+      "metric": "2027 회계연도 연간 발표의 QNX 잔고 내역과 보안 통신 유지율",
+      "up": "잔고의 연도별 구간과 최소보장 비율 공개, 유지율이 현재 91%에서 90%대 초반을 벗어남",
+      "date": "2027-04-08"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "BRUN",
+   "name": "Boost Run",
+   "industries": [
+    "RLE-02"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "엔비디아 GPU를 금융과 리스로 들여와 남의 데이터센터에 설치하고 AI 기업에 전용으로 빌려준다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-11",
+    "edition": "LIMITED",
+    "thesis_oneline": "큰 다년 계약과 선수금을 따내는 능력은 확인됐다. 장비에 들인 돈이 자본비용 이상을 버는지는 아직 입증되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "없음",
+      "type": "",
+      "why": "규모가 작고 시설을 소유하지 않아 비용 우위가 없다. 강점은 빠른 실행이지만 고객 Cohere는 Nebius도 쓴다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "CoreWeave의 계약 잔고가 약 $132.5B에 이를 만큼 AI 연산 수요가 강하다. 매출 시점은 수요보다 장비, 전력, 설치 일정이 정한다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2분기 매출이 $31.1M으로 270% 늘었고 97.7%가 임대에서 나왔다. 약한 고리는 고객의 장비 인수와 가동이다. Cohere 계약은 인수가 끝나야 요금을 청구할 수 있다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "하위",
+      "why": "2분기 영업이익률이 −41.4%로 CoreWeave −1.9%, Nebius −30.2%보다 낮다. 매출의 33.9%가 데이터센터 임차 비용으로 나갔다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "계약이 끝난 뒤의 재계약 단가와 갱신율이 공개되지 않았다."
+     }
+    },
+    "crossroads": "서명한 계약이 제때 가동돼 매출이 되고, 장비가 낡기 전에 투자비를 회수하는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "하반기 매출",
+      "metric": "2026년 3분기와 4분기 매출 합계",
+      "up": "$128~138M에 근접",
+      "down": "약 $118M(3분기 약 $47M)보다 뚜렷이 낮음",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "Cohere 장비 인수",
+      "metric": "계약상 최소 물량의 인수 여부",
+      "up": "최종 기한 안에 인수",
+      "down": "지연 통지 또는 부분 해지",
+      "date": "2027-07-15"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "CBRS",
+   "name": "Cerebras Systems",
+   "industries": [
+    "ITC-01",
+    "RLE-02"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "웨이퍼 한 장을 통째로 쓰는 AI 칩을 만들어, 장비로 팔거나 자체 데이터센터에서 빠른 AI 추론 용량으로 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-16",
+    "edition": "FINAL",
+    "thesis_oneline": "초고속 추론에 돈을 내는 수요는 확인됐다. 속도 우위가 오래 이익과 현금으로 남는지는 증설 뒤의 가격과 가동률이 정한다.",
+    "six": {
+     "moat": {
+      "state": "미확인",
+      "type": "기술·IP;전환비용",
+      "why": "공개 모델 시험에서 같은 작업을 약 0.8분에 끝내 Groq의 3.3분보다 빨랐다. 하지만 재구매 단가와 경제적 마진이 공개되지 않아 해자는 조건부다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "국제에너지기구는 2026년 대형 클라우드의 설비투자를 7000억 달러 이상으로 본다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "OpenAI에서 2026년 7~9월 7240만 달러의 매출이 인식됐다. 가장 약한 고리는 공급으로, 9월 말 계약 일정에 못 미쳤다. 병목은 전력 연결, 냉각 시운전, 칩 인도다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "고객의 추론 지출 가운데 이 회사가 받는 몫과 단가가 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "2026년 7~9월 회계기준 영업이익률은 −106%, 회사 조정 기준은 −14.3%다. 같은 기준의 동종사 비교는 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "빠른 응답에 웃돈을 받는 상품은 나왔지만, 이 회사가 실제로 받는 가격과 갱신 단가는 공개되지 않았다."
+     }
+    },
+    "crossroads": "2027년 용량이 풀린 뒤에도 고객이 더 빠른 속도에 웃돈을 내고 다시 계약하는가, 아니면 충분히 빠른 GPU로 옮겨 가는가",
+    "changed": null,
+    "checks": [
+     {
+      "name": "첫 시설의 과금 시작",
+      "metric": "앨라배마 15MW 시설의 서비스 개시와 과금",
+      "up": "서비스 개시와 과금 확인",
+      "down": null,
+      "date": "2027-01-31"
+     },
+     {
+      "name": "4분기 안내 이행",
+      "metric": "2026년 4분기 회사 조정 매출과 총이익률",
+      "up": "매출 3억1000만~3억3000만 달러, 총이익률 47~49%",
+      "down": null,
+      "date": "2026-12-31"
+     },
+     {
+      "name": "증설 뒤에도 가격 유지",
+      "metric": "클라우드의 회사 조정 총이익률과 최신 상용 모델 채택",
+      "up": "46.9%를 계속 웃돌고 동급 상용 모델이 올라옴",
+      "down": "비슷한 최신 모델의 유상 배치와 가격이 보이지 않음",
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "CHKP",
+   "name": "Check Point Software Technologies",
+   "industries": [
+    "ITC-07"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "은행·제조사·공공기관의 네트워크를 지키는 방화벽을 팔고, 보안 구독과 유지보수 요금을 반복해서 받는다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-22",
+    "edition": "FINAL",
+    "thesis_oneline": "기존 고객을 붙잡는 힘은 부분 입증됐다. 새 교체 물량을 따내는 힘과 값을 올리는 힘은 입증되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "전환비용",
+      "why": "2026년 3분기 제품 매출이 19.1% 줄었는데도 아직 매출로 잡히지 않은 계약은 5% 늘어 $2.5B다. 고객군별 갱신율이 공개되지 않아 부분 입증이다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "세계 방화벽 시장 매출은 2026년 1~3분기에 각각 9%, 18%, 19% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "보안 구독은 10.9% 늘었다. 약한 고리는 방화벽 교체 주문으로, 대형 교체 사업 일부가 2027년으로 밀렸다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "같은 분기 시장은 19% 크고 이 회사 제품 매출은 19.1% 줄었다. 집계 범위가 달라 점유율과 빼앗긴 물량은 계산하지 못했다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "연구개발 지원금을 뺀 3분기 영업이익률은 22.7%로 1년 전 29.4%보다 낮다. 경쟁사 비교는 없다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "10월에 방화벽 가격을 약 12~20% 올렸다. 과거 인상 때 실제로 받아낸 몫은 절반에 못 미쳤다."
+     }
+    },
+    "crossroads": "제품 부진이 영업 조직 개편과 발주 지연 탓인가, 경쟁사에 몫을 내준 것인가.",
+    "changed": null,
+    "checks": [
+     {
+      "name": "제품 매출이 돌아서는가",
+      "metric": "2027년 2분기 제품·라이선스 매출 전년 대비",
+      "up": "+8% 이상",
+      "date": "2027-06-30"
+     },
+     {
+      "name": "반복 매출이 빨라지는가",
+      "metric": "2027년 1·2분기 보안 구독과 유지보수 합계 매출 전년 대비",
+      "up": "두 분기 모두 +7% 이상",
+      "down": "약 4% 미만",
+      "date": "2027-06-30"
+     },
+     {
+      "name": "이익률이 회복되는가",
+      "metric": "2027년 상반기 영업이익률(연구개발 지원금 제외)",
+      "up": "25% 이상",
+      "down": "약 23% 미만",
+      "date": "2027-06-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "industries": [
+    "HLT-04"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "제약·바이오사의 신약 안전성시험을 건별로 대행하고 실험동물·검사 소모품을 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-23",
+    "edition": "FINAL",
+    "thesis_oneline": "시험 수요와 매출의 회복은 확인됐다. 경쟁사보다 더 많은 돈을 가져오거나 가격을 올려 이익과 현금을 지킬 수 있는지는 아직 증명되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "규모·원가;규제·허가",
+      "why": "시험용 원숭이의 약 80%를 내부에서 조달하고 핵심 생체 내 안전성시험의 33%를 맡는다는 것은 회사 추정이다. 시설 인증은 경쟁사도 갖출 수 있다."
+     },
+     "industry": {
+      "state": "회복",
+      "why": "2026년 3분기 신약발굴·안전성시험(DSA) 부문의 유기적 매출이 5.9% 늘었다. 2분기는 0.2%였다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 DSA 순수주 $652M, 잔고 $2.03B, 매출 $596.3M이다. 약한 고리는 공개되지 않는 DSA 수금이다. 시험실에 여유가 있어 아직 가격을 정하는 병목은 아니다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "2021년과 2026년 모두 점유율 33%라고 하지만 시장 범위가 달라 방향을 알 수 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "DSA 조정 영업이익률은 3분기 26.8%, 9개월 24.4%(전년 25.6%)다. 회사마다 정의가 달라 순위는 확인되지 않았다."
+     },
+     "pricing": {
+      "state": "안 됨",
+      "why": "할인을 조금씩 줄이고 있지만 3분기 매출에는 효과가 없다. 회사는 2027년 하반기 이후를 기대한다."
+     }
+    },
+    "crossroads": "늘어난 시험 물량이 할인 축소와 지속적인 이익·현금 개선으로 이어지는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "DSA 수주 회복",
+      "metric": "FY27 상반기 동일범위 DSA 합산 순수주/매출",
+      "up": "1.10배 이상",
+      "down": "1.00배 미만",
+      "date": "2027-08-04"
+     },
+     {
+      "name": "DSA 이익 회복",
+      "metric": "FY27 연간 DSA 조정 영업이익률",
+      "up": "27.6% 이상",
+      "down": "24.4% 이하",
+      "date": "2028-02-23"
+     },
+     {
+      "name": "실질 현금 회복",
+      "metric": "FY27 연간 영업현금−설비투자−주식보상",
+      "up": "$450M 이상",
+      "down": "$330M 미만",
+      "date": "2028-02-23"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "CRTO",
+   "name": "Criteo",
+   "industries": [
+    "COM-03"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "브랜드의 온라인 광고를 대신 집행하고, 유통사 쇼핑몰 안의 상품 광고를 운영하는 기술을 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-30",
+    "edition": "FINAL",
+    "thesis_oneline": "AI 광고를 실제로 집행한 인프라 후보지만 지금 본체는 매출 회복을 입증해야 하는 기존 광고 사업이다. 광고 집행액은 늘었는데 회사가 가져가는 몫은 줄었다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "데이터;전환 비용",
+      "why": "대형 유통사 네 곳의 다년 갱신은 전환 비용의 증거지만 금액이 공개되지 않았다. 두 고객이 맡기는 일을 줄여 FY26에 약 7,500만 달러가 빠진다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "미국 커머스 광고비는 2026년 13.6% 늘 전망이다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 유통사 광고 집행액이 22% 늘었다. 가장 약한 고리는 ChatGPT 광고의 반복 집행으로, 누적 약 3,600개 고객이 시험했지만 반복률이 공개되지 않았다. 광고 지면과 측정 규칙은 OpenAI·아마존·유통사가 쥔다."
+     },
+     "wallet": {
+      "state": "하락",
+      "why": "3분기 광고 집행액은 환율 일정 기준 9% 늘었지만 매체비를 뺀 회사 몫은 15% 줄었다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "광고 기술 경쟁사와 이익률 정의가 달라 순위를 매기지 않았다."
+     },
+     "pricing": {
+      "state": "안 됨",
+      "why": "노출당 매입 단가가 17% 오른 분기에 매체비를 뺀 몫이 17% 줄었다(보고 기준). 대형 유통사 두 곳은 맡기던 서비스 범위를 줄였다."
+     }
+    },
+    "crossroads": "AI 광고가 커질 때 이익은 지면을 가진 플랫폼과 유통사가 갖는가, 여러 지면을 잇는 중개사도 나눠 갖는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "연말 현금 회수",
+      "metric": "FY26 잉여현금/조정 EBITDA, 설비투자",
+      "up": "회사 전망 약 35% 달성 후 설비투자 정상화",
+      "down": "4분기 회수 실패 또는 주식보상 재증가",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "본업 바닥 다지기",
+      "metric": "성과형 광고의 매체비 차감 매출(3분기 환율 일정 -13%)",
+      "up": "신규 고객의 반복 집행과 대형 고객 개선을 함께 확인",
+      "down": "고객 손실 또는 가이던스 추가 하향",
+      "date": "2027-06-30"
+     },
+     {
+      "name": "유통사 AI 지면의 순증",
+      "metric": "같은 광고주의 AI 지면과 전체 쇼핑몰 광고 집행액",
+      "up": "둘이 함께 늘고 대조군보다 회사 몫도 증가",
+      "down": "지면만 옮겨 가고 전체 예산은 정체",
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco Systems",
+   "industries": [
+    "ITC-06",
+    "ITC-07"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "회사와 데이터센터를 잇는 네트워크 장비, 접속을 지키는 보안 소프트웨어, 설치 뒤 지원을 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-21",
+    "edition": "FINAL",
+    "thesis_oneline": "방화벽 주문과 보안 매출은 좋아졌지만 반복되는 성장인지는 아직 모른다. 이번 성장의 대부분은 보안이 아니라 네트워크 장비에서 나왔다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "전환비용;규모·원가",
+      "why": "2026년 3분기 이더넷 스위치 매출 점유율이 27.6%로 1위다. 고객별 재구매율은 공개되지 않고, 네트워크와 보안을 묶은 효과는 회사 주장뿐이다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "2027 회계연도 1분기 네트워킹 매출이 43% 늘었다. 다만 전체 주문 증가율은 한 분기 만에 35%에서 21%로 낮아졌다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "AI 데이터센터와 기업 장비 교체는 매출과 주문으로 확인됐다. 지금 병목은 광부품과 메모리 납기이고, 약한 고리는 AI 보안의 별도 과금이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "전체 스위치는 1위지만 데이터센터만 보면 17.6%로 3위다. 몫이 느는지 주는지 보여주는 자료가 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "제품 총이익률은 61.75%로 1년 전 64.49%보다 낮다. 경쟁사와의 비교가 없다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "가격 인상이 제품 총이익률을 2.6%p 받쳤지만 제품 구성 변화가 4.2%p를 깎았다."
+     }
+    },
+    "crossroads": "앞당겨진 장비 교체가 유료 갱신과 보안 구독으로 이어지는가.",
+    "changed": null,
+    "checks": [
+     {
+      "name": "보안 회복이 반복되는가",
+      "metric": "2027 회계연도 2·3분기 보안 매출 전년 대비, Splunk 매출 인식 시점 효과 제외 포함",
+      "up": "두 분기 모두 +10% 이상이고, Splunk 효과를 빼도 +10% 이상이라고 회사가 확인",
+      "date": "2027-05-31"
+     },
+     {
+      "name": "네트워크 주문이 이익으로 남는가",
+      "metric": "2027 회계연도 2·3분기 초대형 고객 제외 제품 주문, 연말 제품 총이익률",
+      "up": "주문 두 분기 모두 +14% 이상, 총이익률의 전년 대비 하락 멈춤",
+      "date": "2027-08-31"
+     },
+     {
+      "name": "AI 보안이 따로 돈을 받는가",
+      "metric": "2028 회계연도 상반기까지 단독 유료 금액 또는 유료 갱신 공시",
+      "up": "별도 유료 금액 또는 유료 갱신 확인",
+      "down": "고객 수와 제휴 발표만 추가",
+      "date": "2028-02-29"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "FIGR",
+   "name": "Figure Technology Solutions",
+   "industries": [
+    "ITC-08"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "집을 담보로 한 추가 대출(HELOC)을 빠르게 만들고, 금융회사가 만든 대출을 기관투자자에게 파는 온라인 시장을 운영한다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-16",
+    "edition": "LIMITED",
+    "thesis_oneline": "대출을 직접 보유하는 사업에서 거래 수수료를 받는 시장으로 바뀌며 거래량과 이익이 함께 늘었다. 거래당 수익은 내려가고 이익 일부는 아직 현금이 아니다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "네트워크;실행 속도",
+      "why": "파트너가 직접 파는 거래의 비중이 1년 새 46%에서 72%로 늘고 기존 파트너 거래도 40% 이상 늘었다. 매수자 집중도와 파트너 이탈률은 공개되지 않아 일부만 입증됐다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "낮은 고정금리 대출을 유지한 채 집값 상승분만 담보로 빌리는 수요가 커지고 있다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 거래량은 58억 달러이고 인수분을 빼도 107% 늘었다. 가장 약한 고리는 대출을 사 줄 기관이다. 자본시장이 닫히면 수수료가 멈추고 대출이 회사 장부에 쌓인다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "은행이 보유한 HELOC까지 넣은 점유율은 산정할 수 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 조정 EBITDA 이익률은 57.7%다. 경쟁사가 같은 기준의 원가를 공개하지 않아 비교하지 못했다."
+     },
+     "pricing": {
+      "state": "안 됨",
+      "why": "거래액 대비 총수익률이 1년 새 5.2%에서 3.9%로 내려갔다. 파트너 직접 거래 자체의 요율도 4.3%에서 3.4%로 낮아졌다."
+     }
+    },
+    "crossroads": "거래당 수익이 내려가는 것은 저위험 거래가 늘어난 결과인가, 대형 파트너에게 협상력이 넘어간 결과인가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "거래당 수익",
+      "metric": "파트너 직접 거래 요율(3분기 3.4%)과 제품별 공헌이익률",
+      "up": "공헌이익률 58% 이상",
+      "down": "요율 2.9% 미만",
+      "date": "2027-02-28"
+     },
+     {
+      "name": "주주 몫의 현금",
+      "metric": "현금 15억9,000만 달러 중 고객에게 넘길 수납금",
+      "up": "수납금이 공시돼 초과현금 확인",
+      "down": "관계사 차입이나 회전신용 의존 증가",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "독립 거래량 성장",
+      "metric": "2027년 상반기 인수분 제외 거래량 증가율",
+      "up": "24.5% 이상",
+      "down": "20% 미만",
+      "date": "2027-06-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "FLY",
+   "name": "Firefly Aerospace",
+   "industries": [
+    "IND-02"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "NASA의 달 배송용 착륙선과 군의 위성·레이더 데이터 처리 시스템을 주로 팔고 소형 로켓 발사도 한다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-22",
+    "edition": "FINAL",
+    "thesis_oneline": "달 배송과 정부 시스템은 실제 발주를 받았다. 새 주문이 반복되고 납품 뒤 현금이 남는지는 아직 입증되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "임무 실적",
+      "why": "2025년 3월 달 착륙과 장비 전달을 NASA가 확인했고 이후 $144.2M의 배송을 다시 맡겼다. 고객이 못 바꾸거나 더 비싸게 받는다는 증거는 부족하다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "NASA의 달 배송과 군의 데이터·레이더 현대화 발주가 이어지고 있다. 다만 발주는 여러 회사로 나뉜다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "9개월 매출은 인수한 SciTec을 작년에도 포함해 비교하면 24.3% 늘었다. 약한 고리는 납품 뒤 현금으로 9개월 잉여현금흐름이 −$270.5M이다. 병목은 준비된 발사체와 통합 일정, 검수다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "회사가 입찰할 수 있는 예산과 프로그램별 수금이 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 총이익률은 22.9%로 Rocket Lab 33.6%보다 낮다. 사업 구성이 달라 업계 순위로 보지는 않는다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "같은 임무의 실제 가격과 이익을 시간순으로 비교할 자료가 없다."
+     }
+    },
+    "crossroads": "큰 수주잔고를 제때 납품해 현금을 남기는가, 고정가격 계약의 손실과 투자가 계속 앞서는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "Alpha 8호기",
+      "metric": "유료 발사와 다음 고객 발사 일정 공시",
+      "up": "둘 다 확인",
+      "down": null,
+      "date": "2027-03-31"
+     },
+     {
+      "name": "AST를 뺀 주문과 매출",
+      "metric": "2026년 10월~2027년 6월 신규 수주/매출, 2027년 상반기 매출(AST를 나눌 수 없으면 판정하지 않음)",
+      "up": "1.0배 이상이고 상반기 매출 $238.3M 이상",
+      "down": null,
+      "date": "2027-06-30"
+     },
+     {
+      "name": "현금 유출 축소",
+      "metric": "AST 일회성 대금을 뺀 2027년 잉여현금흐름 유출의 전년 대비 감소율(나눌 수 없으면 판정하지 않음)",
+      "up": "25% 이상 감소",
+      "down": null,
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "GENB",
+   "name": "Generate Biomedicines",
+   "industries": [
+    "HLT-02"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "단백질 설계 플랫폼으로 만든 6개월 간격 천식 항체 GB-0895를 직접 3상 시험하고, 제약사의 후보 발굴을 도와 대가를 받는다. 제품 매출은 없다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-13",
+    "edition": "LIMITED",
+    "thesis_oneline": "AI 플랫폼이라는 이름과 달리 성패는 GB-0895 3상에 달렸다. 약이 6개월 동안 작용한다는 점은 1상에서 보였지만 중증 환자의 악화를 줄이는지는 아직 모른다.",
+    "six": {
+     "moat": {
+      "state": "미확인",
+      "why": "미국 조성물 특허 1건이 2043년 만료 예정이다. 6개월 간격 투여는 GSK 약이 이미 승인받아 독점이 아니다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "회사가 인용한 업계 자료로 중증 천식 생물학제 시장은 2024년 약 $9B에서 2034년 $13B로 커진다."
+     },
+     "demand": {
+      "state": "기대 단계",
+      "why": "제품 매출이 없고 상반기 협력 매출은 $13.5M이다. 약한 고리는 아직 나오지 않은 중증 환자의 악화율 결과다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": ""
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": ""
+     }
+    },
+    "crossroads": "용량탐색 없이 고른 단일 용량·6개월 간격이 중증 환자의 악화를 실제로 줄이는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "현금 버티기",
+      "metric": "분기 현금·유가증권 감소액",
+      "up": "$60M 이하 유지",
+      "down": "$75M 이상 또는 운영 가능 기간 단축",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "3상 모집 일정",
+      "metric": "SOLAIRIA 3상 환자 모집 완료 시점(목표 2028년 상반기)",
+      "up": "유지 또는 앞당김",
+      "down": "연기 또는 설계 변경",
+      "date": "2028-06-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "GKOS",
+   "name": "Glaukos",
+   "industries": [
+    "HLT-03"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "녹내장의 안압을 낮추고 원추각막을 안정시키는 약물과 시술 기구를 안과 수술센터·병원·전문약국에 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-22",
+    "edition": "FINAL",
+    "thesis_oneline": "안약과 저가 각막 시술을 고가 약물 시술로 바꾸며 성장한다. 다음 성장은 보험사가 그 값을 인정하는 환자 범위에 달렸다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "규제·허가",
+      "why": "iDose 허가 라벨은 조건부 재투여를 허용하고 Epioxa의 신제품 독점은 2028-10-17까지다. 자체 임상을 갖춘 경쟁사까지 막는다는 보장은 없다."
+     },
+     "industry": {
+      "state": "미확인",
+      "why": ""
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2026년 3분기 매출은 iDose 약 $76M(+90%), Epioxa 약 $53M(직전 분기 $11M)이다. 병목은 보험 적격성과 사전 승인이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 총이익률은 85.2%지만 같은 사슬의 다른 회사와 비교한 자료가 없다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "메디케어 지급 한도로 환산한 iDose 값은 $13,884에서 $13,925로 안정적이다. Epioxa의 회사 예상 순가격 $65~70K는 정가 $78,500보다 낮고 장기 유지 여부는 확인되지 않았다."
+     }
+    },
+    "crossroads": "보험사가 고가 약물 시술의 값을 인정하는 환자 범위가 충분히 넓은가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "iDose 성장 지속",
+      "metric": "2027년 2분기 iDose 순매출",
+      "up": "$85M 이상",
+      "down": "$65M 미만",
+      "date": "2027-06-30"
+     },
+     {
+      "name": "Epioxa 보험 정착",
+      "metric": "2027년 상반기 Epioxa 분기 평균 순매출",
+      "up": "$85M 이상",
+      "down": "$65M 미만",
+      "date": "2027-06-30"
+     },
+     {
+      "name": "실질 현금 전환",
+      "metric": "2027년 상반기 영업현금−통상 설비투자−주식보상(확인된 신규 시설 지출 제외)",
+      "up": "$0 이상",
+      "down": "−$50M 미만",
+      "date": "2027-06-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "INTT",
+   "name": "inTEST",
+   "industries": [
+    "ITC-03"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "반도체 검사장비의 머리 부분을 고정·연결하는 장치와 검사 온도를 맞추는 장비를 판다. 방산·산업용 가열 장비와 전자기판 검사기도 있다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-04",
+    "edition": "FINAL",
+    "thesis_oneline": "아날로그·전력칩 후공정 검사 설비 주문은 실제로 급증했다. 하지만 AI 전용 수요라는 증거는 없고, 이 주문이 2027년 매출과 현금으로 바뀌는지가 남은 질문이다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "전환비용",
+      "why": "10년 만에 돌아온 고객과 기존 고객의 새 검사 라인을 회사가 사례로 들었다. 경쟁사 대비 불량률, 교체 시간, 독점 여부는 공개되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "Texas Instruments의 2026년 7~9월 아날로그 매출이 32% 늘었다."
+     },
+     "demand": {
+      "state": "주문 확인",
+      "why": "2026년 7~9월 반도체 주문은 2510만 달러로 1년 전 803만 달러보다 크게 늘었지만 반도체 매출 증가는 169만 달러에 그쳤다. 가장 약한 고리는 납품과 수금이고, 고객이 미리 당겨 주문했을 가능성도 남아 있다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "검사 라인당 판매액과 고객별 배분이 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "2026년 7~9월 총이익률 47.7%, 영업이익률 7.8%다. 동종사와의 순위 비교는 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "총이익률 개선은 저마진 자동차 물량 종료와 제품 구성 영향이 컸고, 가격 인상 효과는 공개되지 않았다."
+     }
+    },
+    "crossroads": "3분기 주문 급증이 새 생산라인 증설의 시작인가, 검사장비 납기가 길어져 미리 당겨진 주문인가",
+    "changed": null,
+    "checks": [
+     {
+      "name": "주문의 지속",
+      "metric": "2026년 4분기와 2027년 1분기 신규 주문 합계",
+      "up": "약 7600만 달러 이상",
+      "down": "약 6600만 달러 이하로 돌아가고 납기 연기·취소도 관찰",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "주문의 현금 전환",
+      "metric": "2027년 상반기 영업현금에서 설비투자를 뺀 값과 매출채권",
+      "up": "현금이 개선되고 채권·선수금이 납기와 함께 움직임",
+      "down": "영업현금 부진과 채권 증가가 지속",
+      "date": "2027-06-30"
+     },
+     {
+      "name": "2027년 이익 체력",
+      "metric": "2027년 매출과 영업이익률",
+      "up": "매출 1억5800만 달러와 영업이익률 7.2% 이상",
+      "down": "분기 총이익률이 40%대 초반으로 약화",
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "KEYS",
+   "name": "Keysight Technologies",
+   "industries": [
+    "ITC-06"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "통신·반도체·방산 고객이 새 제품이 제대로 작동하는지 설계부터 양산까지 확인하는 계측 장비와 소프트웨어를 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-07",
+    "edition": "FINAL",
+    "thesis_oneline": "기존 검증 사업의 성장과 AI 네트워크 관련 수주는 실적으로 확인된다. AI 보안 검증에서 따로 들어오는 돈은 아직 보이지 않는다.",
+    "six": {
+     "moat": {
+      "state": "미확인",
+      "type": "전환비용",
+      "why": "고객의 승인된 시험 절차, 보정, 양산 검사 방법에 들어가 있어 바꾸기 번거롭다. 다만 Anritsu와 VIAVI라는 대안이 있고 가격 프리미엄과 갱신율은 공개되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "데이터센터 연결 속도가 800G에서 1.6T로 넘어가며 확인할 채널과 조합이 늘고 있다. 회사의 유선 주문은 회계 4분기에 사상 최대였다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "FY26 매출이 $7.157B로 33%, 인수와 환율을 빼면 26% 늘었다. 약한 고리는 양산 검사 장비의 재주문이다. AI 관련 수주 금액과 반복 발주는 공개되지 않았다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "FY26 영업이익률은 23.8%로 전년 16.3%에서 올랐다. 경쟁사와 같은 기준으로 비교한 자료는 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": ""
+     }
+    },
+    "crossroads": "고속 네트워크와 광통신 검증 수요가 연구실을 넘어 양산 라인의 반복 발주로 이어지는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "1분기 매출과 수주",
+      "metric": "FY27 1분기 매출과 인수·환율을 뺀 수주 증가",
+      "up": "매출 $2.04~2.06B를 채우고 수주 증가가 이어짐",
+      "down": "수주 둔화, 납기 지연과 재고 부담",
+      "date": "2027-01-31"
+     },
+     {
+      "name": "연간 20% 성장과 고객 저변",
+      "metric": "FY27 매출 성장률과 방산·무선·산업의 반복 주문",
+      "up": "20% 성장 경로를 지키고 여러 고객에서 양산 검증이 반복됨",
+      "down": "AI 유선 한 축에 더 의존하거나 경쟁사 도구로 교체됨",
+      "date": "2027-10-31"
+     },
+     {
+      "name": "보안 검증의 유료화",
+      "metric": "보안 검증의 유료 옵션, 재구매, 별도 청구",
+      "up": "유료 재구매와 별도 청구가 확인됨",
+      "down": "시연과 인증 발표에 그침",
+      "date": "2027-12-07"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "LSCC",
+   "name": "Lattice Semiconductor",
+   "industries": [
+    "ITC-01"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "서버가 안전하게 켜지고 제어되도록 돕는 작은 저전력 프로그래머블 칩(FPGA)과, 인수한 AMI의 서버 부팅·관리 펌웨어를 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-05",
+    "edition": "FINAL",
+    "thesis_oneline": "AI 서버 증설의 수혜는 인수 효과를 뺀 매출에서도 확인됐다. 다만 다음 세대 서버에서도 같은 자리와 단가를 지킨다는 증거는 아직 없다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "전환비용",
+      "why": "Lenovo 구성표에서 AMI 펌웨어가 엔비디아 두 세대 서버에 이어서 쓰였다. 이미 쓰는 보드는 재인증 비용 때문에 바꾸기 어렵지만 다음 설계는 다시 경쟁하며, Lattice 칩의 공급 여부는 그 표에서 확인되지 않는다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "엔비디아 데이터센터 매출이 1076억 달러, Dell의 AI 서버 매출이 220억 달러로 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "컴퓨팅·통신 매출이 1억7190만 달러로 132.2% 늘었다. 가장 약한 고리는 귀속으로, 일반 서버와 유선 네트워크가 섞여 있고 고객별 계약과 서버당 탑재량은 공개되지 않았다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "서버·랙당 탑재 개수와 단가가 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "2026년 7~9월 회계기준 영업이익률은 8.2%다. 회사는 4분기 조정 총이익률을 72% 안팎으로 안내했지만 동종사 순위 비교는 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "칩당 판매가격과 단가 인하 여부가 공개되지 않았다."
+     }
+    },
+    "crossroads": "AI 서버가 복잡해질수록 제어 칩과 펌웨어가 따로 돈을 받는가, 아니면 관리 칩 하나로 합쳐져 자리가 줄어드는가",
+    "changed": null,
+    "checks": [
+     {
+      "name": "4분기 매출의 내용",
+      "metric": "2026년 4분기 매출과 소프트웨어·IP 투자를 뺀 현금",
+      "up": "3억2500만~3억4500만 달러 안내의 상단을 기존 칩 매출로 넘고 현금도 개선",
+      "down": "재고와 매입채무로만 버팀",
+      "date": "2027-02-28"
+     },
+     {
+      "name": "다음 세대 서버에서의 자리",
+      "metric": "고객·플랫폼별 유상 출하, 반복 발주, 탑재 수와 단가",
+      "up": "여러 플랫폼에서 반복 발주되고 단가 유지",
+      "down": "경쟁 제품으로 대체되거나 차세대 모델에서 자리 감소",
+      "date": "2027-12-31"
+     },
+     {
+      "name": "AMI 결합 판매",
+      "metric": "AMI 순매출·갱신과 로열티 수금",
+      "up": "중립성을 지키면서 유상 결합 판매와 수금 확인",
+      "down": "묶음 할인, 고객 이탈, 대금 회수 지연",
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "MDA.TO",
+   "name": "MDA Space",
+   "industries": [
+    "IND-02"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "통신사와 정부가 주문한 위성과 안테나, 우주 로봇팔을 만들고 레이더 위성 관측 데이터를 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-21",
+    "edition": "FINAL",
+    "thesis_oneline": "2028년까지의 일감은 보이고 특정 캐나다 프로그램과 기존 고객의 재주문도 확인된다. 그 뒤는 위성을 직접 만들지 않는 새 고객의 확정 주문에 달려 있다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "전환비용",
+      "why": "캐나다 우주 로봇 사업의 재선정, Airbus의 안테나 재주문, Telesat의 증액이 확인된다. 제작이 시작되면 공급사를 바꾸기 어렵다. 가격을 더 받는다는 증거는 없다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "저궤도 통신망과 방산 위성 발주가 늘고 있다. 다만 SpaceX와 Amazon처럼 직접 만드는 회사의 물량은 외주 시장에 나오지 않는다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 매출은 21.5% 늘었지만 9개월 신규 수주는 매출의 0.96배였다. 약한 고리는 2028년 이후의 새 확정 주문이고, 지금 병목은 설계 검수, 양산, 납기가 긴 부품이다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 조정 EBITDA율은 19.3%로 전년 20.2%보다 낮다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "반복 주문은 보이지만 개별 계약의 가격 유지나 프리미엄은 확인되지 않았다."
+     }
+    },
+    "crossroads": "2028년 이후 몬트리올 공장을 채울 새 위성 주문이 기존 대형 고객 밖에서 나오는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "수주 보충",
+      "metric": "인수로 편입한 잔고를 뺀 최근 12개월 신규 확정 수주/매출, 기존 대형 고객 밖 위성 수주",
+      "up": "1.0배 이상이고 새 고객 확정 수주 1건 이상",
+      "down": null,
+      "date": "2027-12-31"
+     },
+     {
+      "name": "수익에서 현금으로",
+      "metric": "2027년 연간 영업현금에서 설비투자를 뺀 금액(인수 결제와 일시적 대형 선금 제외)",
+      "up": "C$0 초과",
+      "down": null,
+      "date": "2027-12-31"
+     },
+     {
+      "name": "관측 데이터 반복 거래",
+      "metric": "새 레이더 위성(CHORUS) 데이터의 별도 청구·수금 또는 같은 고객의 유료 재구매",
+      "up": "1건 이상",
+      "down": null,
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "QLYS",
+   "name": "Qualys",
+   "industries": [
+    "ITC-07"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "기업과 정부의 IT 자산에서 약점을 찾고, 먼저 고칠 것을 골라 고치도록 돕는 클라우드 보안 구독을 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-07",
+    "edition": "LIMITED",
+    "thesis_oneline": "높은 현금창출력과 위험 관리 제품의 확장은 확인됐다. 자동 복구가 경쟁사를 막는 힘이 되는지, AI 보안이 유료 매출이 되는지는 입증되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "전환비용",
+      "why": "기존 고객 매출 유지율 105%가 일부 뒷받침한다. 독점 데이터나 높은 확장률은 입증되지 않았다."
+     },
+     "industry": {
+      "state": "미확인",
+      "why": "공개 취약점은 급증했지만 Qualys와 Tenable의 매출 성장률은 10% 안팎이다. 위험 관리 시장이 고성장으로 바뀌었다는 근거는 없다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2026년 3분기 매출은 10.7% 늘었고 연방기관의 신규·증액 계약이 있었다. 약한 고리는 AI 보안의 유료 매출이다. 고치는 권한과 예산은 고객의 IT 운영팀이 쥐고 있다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "제품별 점유율과 방향을 보여주는 자료가 없다."
+     },
+     "margin": {
+      "state": "상위",
+      "why": "최근 12개월 영업이익률이 34.4%로 Tenable 5.7%, Rapid7 3.1%보다 높다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "제품별 단가가 공개되지 않는다. 새 복구 기능은 기존 고객에게 무료 업그레이드로 준다."
+     }
+    },
+    "crossroads": "자동 패치 사용량이 고객이 추가로 내는 돈으로 바뀌는가.",
+    "changed": null,
+    "checks": [
+     {
+      "name": "매출이 다시 빨라지는가",
+      "metric": "분기 매출 전년 대비, 2개 분기 연속",
+      "up": "13% 이상",
+      "down": "8% 미만",
+      "date": "2027-08-31"
+     },
+     {
+      "name": "기존 고객이 더 쓰는가",
+      "metric": "전사 기존 고객 매출 유지율(현재 105%)",
+      "up": "110% 이상",
+      "down": "2개 분기 연속 103% 미만",
+      "date": "2027-05-31"
+     },
+     {
+      "name": "청구액이 정부 밖에서도 느는가",
+      "metric": "계산 청구액 전년 대비, 2개 분기",
+      "up": "15% 이상이고 정부 외 고객의 증가가 확인됨",
+      "down": "8% 미만",
+      "date": "2027-08-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "QMCO",
+   "name": "Quantum Corporation",
+   "industries": [
+    "ITC-06"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "오래 보관할 데이터를 담는 테이프 자동 서고와 대용량 저장 장비를 팔고 유지보수료를 받는다. 양자컴퓨터 회사가 아니다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-22",
+    "edition": "FINAL",
+    "thesis_oneline": "테이프와 장기 보관 장비의 수요는 매출과 두 분기 영업흑자로 확인됐다. 하지만 최대 고객이 주문을 끊은 전례가 있고, 부품 구매약정이 고객의 취소 불가 계약보다 빠르게 늘었다.",
+    "six": {
+     "moat": {
+      "state": "일부 확인",
+      "type": "전환비용",
+      "why": "한 대형 클라우드 고객이 3년 넘게 시험한 뒤 신형을 골랐다고 회사가 밝혔다. 테이프는 개방형 규격이라 다른 회사 장비를 쓸 수 있고, 가격을 지키는 힘은 입증되지 않았다."
+     },
+     "industry": {
+      "state": "회복",
+      "why": "테이프 출하 용량은 2025년 160.3EB로 약 9% 줄었다가 2026년 1분기에 57% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "장기 보관 장비 매출이 2026년 7~9월 4474만 달러로 126.2% 늘었다. 가장 약한 고리는 재발주로, 과거 최대 고객이 주문을 끊었다. 병목은 테이프 드라이브를 만드는 IBM이 쥐고 있다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "고객의 저장 예산 가운데 이 회사가 받는 몫과 장비 단가가 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "제품 총이익률이 2026 회계연도 21.0%에서 2026년 7~9월 32.7%로 올랐다. 동종사와의 순위 비교는 없다."
+     },
+     "pricing": {
+      "state": "일부",
+      "why": "회사는 제품 총이익률 개선의 이유로 물량·구성과 함께 평균 판매가 상승을 들었다. 가격이 기여한 금액은 분리되지 않는다."
+     }
+    },
+    "crossroads": "미리 확보한 부품이 대형 클라우드의 반복 주문으로 팔려 나가는가, 아니면 주문이 끊긴 뒤 재고로 남는가",
+    "changed": null,
+    "checks": [
+     {
+      "name": "공급이 출하로 전환",
+      "metric": "2027 회계연도 3분기 매출과 제품 총이익률",
+      "up": "매출 8900만 달러 이상, 제품 총이익률 30% 이상",
+      "down": null,
+      "date": "2026-12-31"
+     },
+     {
+      "name": "구매약정 부담 완화와 현금",
+      "metric": "구매약정 ÷ 청구 예정 비취소 고객 계약, 하반기 단순 잉여현금",
+      "up": "2.8배 이하이고 잉여현금 0달러 초과. 재고 평가손으로 배수가 내려간 경우는 인정하지 않음",
+      "down": null,
+      "date": "2027-03-31"
+     },
+     {
+      "name": "장기 보관 장비 수요 지속",
+      "metric": "2027년 6월과 9월에 끝나는 두 분기의 2차 스토리지 매출",
+      "up": "두 분기 모두 4470만 달러 이상",
+      "down": null,
+      "date": "2027-09-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "RAL",
+   "name": "Ralliant",
+   "industries": [
+    "ITC-06",
+    "IND-03"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "Tektronix 등 전자 계측기와 고전력 시험 장비, 전력회사용 변압기 감시 장치, 방산용 센서를 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-05",
+    "edition": "FINAL",
+    "thesis_oneline": "전자 시험과 전력망 양쪽에서 주문과 매출이 늘고 있다. 다만 AI 인프라 수요가 마진 높은 반복 매출로 이어진다는 숫자는 아직 없고 현금은 오히려 줄었다.",
+    "six": {
+     "moat": {
+      "state": "미확인",
+      "type": "전환비용",
+      "why": "시험 절차, 교정, 변압기 제조사 승인이 전환비용을 만든다. Keysight, Chroma, Hitachi 등 대체 제품이 있고 점유율과 갱신율은 공개되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "데이터센터 증설, 노후 설비 교체, 전기화가 함께 진행돼 3분기 유틸리티 매출이 15.7% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 매출이 $620.1M으로 17.2% 늘었고 두 사업부 모두 주문이 매출의 1.1배를 넘었다. 약한 고리는 800V 생산라인용 반복 발주다. 증가분의 47%는 AI 외 업종도 섞인 다각화 전자에서 나왔다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 조정 EBITDA율은 23.5%이고 관세 환급을 빼면 약 22.4%다. 경쟁사와 같은 기준으로 비교한 판정은 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": ""
+     }
+    },
+    "crossroads": "800V 전원과 고속 신호 시험이 연구실 장비 한 대로 끝나는가, 여러 공장 라인의 반복 발주로 퍼지는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "4분기 회사 전망",
+      "metric": "매출과 조정 EBITDA율(관세 환급 $5M은 따로 뺀다)",
+      "up": "매출 $620~640M, 이익률 23.5~24.5%",
+      "down": null,
+      "date": "2026-12-31"
+     },
+     {
+      "name": "매출을 따라오는 현금",
+      "metric": "앞으로 두 차례 실적의 영업현금, 재고와 매출채권",
+      "up": "영업현금이 매출과 함께 늘고 재고·채권에 묶이는 돈이 줄어듦",
+      "down": "영업현금이 다시 전년보다 줄어듦",
+      "date": "2027-03-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "RSKD",
+   "name": "Riskified",
+   "industries": [
+    "ITC-08"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "온라인 판매자의 주문이 사기인지 판별하고, 승인한 주문에서 사기 피해가 나면 계약 범위 안에서 대신 물어준다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-15",
+    "edition": "FINAL",
+    "thesis_oneline": "본업 성장은 빨라졌지만 새 디지털 금융 고객에게서 남는 이익률이 낮아 늘어난 매출 1달러 중 25센트만 총이익으로 남았다. AI 에이전트 주문에서 따로 돈을 받는다는 증거는 아직 없다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "데이터;손실 보증",
+      "why": "누적 검토 거래액 1.5조 달러 초과를 내세우지만 정확도 우위는 확인되지 않았다. 순유지율은 FY24 96%, FY25 105%로 흔들렸고 OpenAI는 경쟁사 세 곳을 같은 협력사 명단에 올렸다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "미국 3분기 소매 전자상거래가 3,473억 달러로 10.4% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 매출이 40.7% 늘어 본업 수요는 확인됐다. 가장 약한 고리는 AI 에이전트 주문의 유료화다. 신원과 위임 규칙은 카드망·지갑·플랫폼이 쥔다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "검토 거래액이 17.9% 늘었지만 글로벌 고객 기준이라 시장 성장률과의 차이를 점유율로 볼 수 없다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 GAAP 총이익률은 50.16%에서 42.78%로 내려갔다. 직접 경쟁사 Forter와 Signifyd는 비상장이라 비교하지 못했다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "거래액 대비 매출은 21.65bp에서 25.85bp로 올랐지만 고객 구성이 바뀐 결과라 가격 인상으로 볼 수 없다."
+     }
+    },
+    "crossroads": "새 디지털 금융 고객이 자리 잡은 뒤에도 보증료를 지키면서 손실률이 내려가는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "거래당 이익 회복",
+      "metric": "FY26 4분기 조정 총이익과 조정 총이익률",
+      "up": "6,770만 달러 이상이면서 52% 이상",
+      "down": "6,410만 달러 미만 또는 49% 미만",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "계절 효과를 뺀 총이익률",
+      "metric": "2027년 1분기 GAAP 총이익률",
+      "up": "1년 전의 약 52%에 근접하고 거래액 대비 총이익 유지",
+      "down": "전년 대비 하락폭이 줄지 않고 거래당 이익도 약화",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "에이전트 매출의 첫 단서",
+      "metric": "실명 유료 도입 또는 같은 고객의 유료 갱신",
+      "up": "복수의 실명 유료 도입, 또는 유료 갱신과 가격·거래·총이익 공개",
+      "down": "발표만 늘고 위험관리 수입이 결제사로 귀속",
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "RUN",
+   "name": "Sunrun",
+   "industries": [
+    "UTL-03",
+    "DIS-05"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "미국 가정에 태양광과 배터리를 설치해 주고 장기간 구독료를 받으며, 모은 배터리로 전력망의 피크 때 전기를 공급한다.",
+   "deep_dive_ref": {
+    "as_of": "2026-11-19",
+    "edition": "FINAL",
+    "thesis_oneline": "배터리를 함께 다는 고객은 늘지만 신규 가입자와 고객 한 명이 남기는 순가치가 줄어, 산업의 전력 수요가 주주의 현금으로 넘어오지 않고 있다. 자산의 값도 조달금리에 크게 흔들린다.",
+    "six": {
+     "moat": {
+      "state": "미확인",
+      "why": "전국 영업, 프로젝트 금융, 배터리 집합 운영이 강점 후보지만 같은 조건에서 비교한 견적과 고객 서비스 자료가 없다."
+     },
+     "industry": {
+      "state": "둔화",
+      "why": "2026년 2분기 미국 주택용 태양광 설치는 995MWdc로 전년보다 12% 줄었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 고객계약·인센티브 매출은 5억 5,350만 달러로 13% 늘었지만 신규 가입자는 22,957명으로 24% 줄었다. 약한 고리는 조달금리와 세액공제다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": ""
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": ""
+     }
+    },
+    "crossroads": "배터리와 전력망 보상이 늘어난 자금조달 비용을 넘어 고객 한 명당 순가치를 다시 끌어올릴 수 있는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "고객당 순가치 회복",
+      "metric": "계약 기준 신규 가입자 순가치(2026년 3분기 6,645달러)",
+      "up": "두 분기 연속 7,000달러 이상",
+      "down": "두 분기 연속 4,000달러 미만",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "신규 가입자 회복",
+      "metric": "분기 신규 가입자(2026년 3분기 22,957명)",
+      "up": "두 분기 평균 2만 3천 명 이상",
+      "down": "두 분기 연속 1만 8천 명 미만",
+      "date": "2027-03-31"
+     },
+     {
+      "name": "전력망 보상의 현금화",
+      "metric": "배터리 집합방전의 프로젝트 순현금 공개(2026년 10월 최대 434MW)",
+      "up": "순현금과 고객 배분 조건 공개",
+      "down": "출력 기록만 늘고 수익은 미미",
+      "date": "2027-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "SILC",
+   "name": "Silicom",
+   "industries": [
+    "ITC-06"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "보안·네트워크 회사에 맞춤형 네트워크 카드, 스위치, 지점용 통신 장비를 설계해 납품한다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-06",
+    "edition": "FINAL",
+    "thesis_oneline": "매출 회복은 확실하고 기존 고객이 여러 제품을 맡긴다. 다만 이익과 현금은 아직 따라오지 않았고 AI·양자내성암호 매출도 입증되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "회사 주장뿐",
+      "type": "전환비용",
+      "why": "같은 고객이 범용 카드에서 맞춤 카드로 주문을 넓혔다고 회사가 발표했지만 고객 이름과 금액은 비공개다. 연간 보고서는 고객에게 구매 의무가 없고 경쟁 제품을 고를 수 있다고 밝힌다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "Palo Alto Networks의 지점·원격 보안 구독 매출이 연간 환산 기준 30% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "2026년 7~9월 매출은 2672만 달러로 71.1% 늘었다. 가장 약한 고리는 AI로, 첫 양산 주문 한 건만 있고 금액·고객·공급 비중이 비공개다. 소프트웨어와 구매 명세는 고객이 통제한다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "고객별 공급 비중과 장비 단가가 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "2026년 7~9월 총이익률은 30.0%, 영업이익률은 −3.17%다. 동종사와의 순위 비교는 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "총이익률이 1년 전 31.4%에서 30.0%로 내려왔고 장비 단가는 공개되지 않았다."
+     }
+    },
+    "crossroads": "한 번 채택된 맞춤 장비가 다음 세대에도 다시 채택되고 현금으로 남는가, 아니면 고객이 다른 제조사나 통합 칩으로 옮겨 가는가",
+    "changed": null,
+    "checks": [
+     {
+      "name": "AI 추론 카드의 두 번째 주문",
+      "metric": "첫 양산 주문의 인도와 후속 발주",
+      "up": "인도·매출 인식에 더해 반복 발주 또는 두 번째 고객 양산",
+      "down": "개발 발표만 늘고 일정·물량은 계속 비공개",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "4분기 매출과 손익",
+      "metric": "2026년 4분기 매출과 회계기준 영업손실",
+      "up": "2700만~2800만 달러 충족과 영업손실 축소",
+      "down": "안내 미달 또는 발주가 2027년으로 밀림",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "재고의 현금화",
+      "metric": "2026년 말 재고와 증권 포함 현금",
+      "up": "하반기 잉여현금 흑자, 재고가 매출보다 느리게 증가",
+      "down": "재고 8000만 달러 이상 또는 현금 3400만 달러 미만",
+      "date": "2026-12-31"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "TWST",
+   "name": "Twist Bioscience",
+   "industries": [
+    "HLT-04"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "고객이 설계한 DNA와 단백질을 만들어 연구 소재와 검증 데이터로 팔고, 진단사에는 유전자 분석용 맞춤 시약을 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-09",
+    "edition": "FINAL",
+    "thesis_oneline": "AI 신약 탐색 고객의 실물 검증 수요는 매출로 확인됐다. 재주문이 수금으로 이어지고 증설 뒤에도 현금이 남는지는 아직 확인되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "원문 확인",
+      "type": "전환비용;규모·원가",
+      "why": "GRAIL 연차보고서가 DNA 패널의 단독 공급사로 명시했다. 다만 GeneDx의 9개월 구매액은 $5.2M으로 14.8% 줄었고 장기 최소 물량은 확인되지 않았다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "FY26 매출이 22.0% 늘었고, 경쟁사 GenScript의 상반기 생명과학 매출도 28.8% 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "AI 고객군 매출이 $21.5M에서 $59.1M으로 늘었다. 약한 고리는 공개되지 않는 고객별 재주문과 수금이다. 경영진은 병목이 DNA 장비보다 뒤쪽의 단백질·데이터 생산이라고 설명한다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": ""
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "FY26 매출총이익률은 52.4%다. 사슬 안의 다른 회사와 비교한 자료가 없다."
+     },
+     "pricing": {
+      "state": "미확인",
+      "why": "실험의 장기 단가와 건당 마진이 공개되지 않는다. 범용 DNA에 웃돈을 받는다는 증거는 없다."
+     }
+    },
+    "crossroads": "AI로 늘어난 실험 의뢰가 모델 개선에 따른 실험 건수 감소와 단가 하락보다 큰가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "다음 분기 매출",
+      "metric": "FY27 1분기 매출(회사 안내 $130~132M)",
+      "up": "$130M 이상",
+      "down": "$130M 미만",
+      "date": "2026-12-31"
+     },
+     {
+      "name": "증설 후 수익성",
+      "metric": "FY27 매출총이익률과 재고 증가율",
+      "up": "52.5~53% 유지와 투자 후 현금 개선",
+      "down": "두 분기 연속 52.5% 미만이고 재고가 매출보다 빨리 증가",
+      "date": "2027-09-30"
+     },
+     {
+      "name": "AI 고객 재주문",
+      "metric": "새 표적에 대한 반복 주문과 실제 수금",
+      "up": "두 고객군 이상에서 확인",
+      "down": null,
+      "date": "2027-09-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
+  },
+  {
+   "ticker": "VPG",
+   "name": "Vishay Precision Group",
+   "industries": [
+    "ITC-06"
+   ],
+   "verification": "DEEP_DIVED",
+   "role_ko": "온도가 변해도 값이 안정적인 정밀 저항기와 힘·무게를 재는 센서, 산업용 계측 시스템을 만들어 시험 장비와 산업 장비 제작사에 판다.",
+   "deep_dive_ref": {
+    "as_of": "2026-12-20",
+    "edition": "FINAL",
+    "thesis_oneline": "반도체 시험과 정밀 계측의 물량은 실적으로 확인됐다. 늘어난 주문을 단가 인상과 현금으로 바꾸는 힘은 아직 입증되지 않았다.",
+    "six": {
+     "moat": {
+      "state": "미확인",
+      "type": "전환비용",
+      "why": "부품을 바꾸면 재검증 비용이 든다는 논리는 있지만 실제 교체 비용과 재구매율이 공개되지 않았고 KOA, Bourns, Susumu 등 경쟁사가 많다."
+     },
+     "industry": {
+      "state": "성장",
+      "why": "반도체와 광부품을 더 많이 검사하려는 시험 장비 투자가 늘고 있다. Teradyne의 2026년 3분기 반도체 시험 매출은 약 $1.07B로 전년 약 $606M보다 크게 늘었다."
+     },
+     "demand": {
+      "state": "매출 확인",
+      "why": "3분기 센서 물량이 전년보다 29.0% 늘고 전사 잔고는 $151.17M으로 40.5% 늘었다. 약한 고리는 로봇이다. 3분기 휴머노이드 매출은 약 $0.30M이고 양산 반복 주문은 확인되지 않았다."
+     },
+     "wallet": {
+      "state": "미확인",
+      "why": "시험 장비 한 대에서 VPG가 가져가는 몫이 공개되지 않았다."
+     },
+     "margin": {
+      "state": "미확인",
+      "why": "3분기 총이익률은 32.4%다. 같은 용도 경쟁사와 맞춰 비교한 자료는 없다."
+     },
+     "pricing": {
+      "state": "안 됨",
+      "why": "센서 평균 판매가격의 매출 기여가 2분기 −2.5%, 3분기 −2.4%로 두 분기 연속 마이너스다. 제품 구성 변화인지 가격 인하인지는 공시로 나눌 수 없다."
+     }
+    },
+    "crossroads": "센서 주문이 늘 때 단가와 이익률도 함께 오르는가, 아니면 본사 비용과 설비투자가 늘어난 몫을 가져가는가?",
+    "changed": null,
+    "checks": [
+     {
+      "name": "센서 가격과 총이익률",
+      "metric": "분기별 센서 가격 기여와 총이익률",
+      "up": "두 분기 연속 가격 기여 0% 초과, 총이익률 35% 이상",
+      "down": null,
+      "date": "2027-03-31"
+     },
+     {
+      "name": "관세 환급을 뺀 현금",
+      "metric": "2026년 연간 영업현금에서 설비투자와 고객에게 돌려줄 관세를 뺀 금액",
+      "up": "$10M 이상",
+      "down": null,
+      "date": "2026-12-31"
+     },
+     {
+      "name": "이익률과 매출 성장",
+      "metric": "2027년 상반기 주식보상을 비용에 넣은 조정 영업이익률과 전년 대비 매출 성장률",
+      "up": "이익률 6.5% 이상, 매출 성장 8% 이상",
+      "down": null,
+      "date": "2027-06-30"
+     }
+    ],
+    "atlas_stance": {
+     "contract": "v1",
+     "contract_source": "ATLAS_DERIVED",
+     "label": "UNKNOWN",
+     "label_basis": "NONE",
+     "ladder": [],
+     "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
+    }
+   }
   }
  ],
  "candidates": [

@@ -26,14 +26,14 @@ export const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document)
 export const dirOf = v => v == null ? 'na' : v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
 export const pct = (v, d = 1) => v == null ? '–' : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toLocaleString('en', { maximumFractionDigits: Math.abs(v) >= 100 ? 0 : d, minimumFractionDigits: Math.abs(v) >= 100 ? 0 : d })}%`;
 export const chg = (v, u) => `<span class="chg ${dirOf(v)}">${u === 'bp' ? (v == null ? '–' : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v)}bp`) : pct(v)}</span>`;
-export const CUR = { USD: '$', KRW: '₩', JPY: '¥', TWD: 'NT$', HKD: 'HK$', EUR: '€', CNY: '¥', DKK: 'kr ', ILS: '₪' };
+export const CUR = { USD: '$', KRW: '₩', JPY: '¥', TWD: 'NT$', HKD: 'HK$', EUR: '€', CNY: '¥', DKK: 'kr ', ILS: '₪', CAD: 'C$' };
 export const price = q => q ? `${CUR[q.cur] ?? ''}${q.p.toLocaleString('en', { maximumFractionDigits: q.p > 2000 ? 0 : 2, minimumFractionDigits: q.p > 2000 ? 0 : 2 })}` : '–';
 export const money = v => v == null ? '–' : v >= 1e9 ? `$${(v / 1e9).toLocaleString('en', { maximumFractionDigits: v >= 1e11 ? 0 : 1 })}B` : `$${Math.round(v / 1e6).toLocaleString('en')}M`;
 export const day = (s, y) => { const [a, b, c] = String(s || '').slice(0, 10).split('-'); return !b ? esc(s) : `${y ? a + '년 ' : ''}${+b}월${c ? ` ${+c}일` : ''}`; };
 export const pulse = p => `<i class="pulse" data-p="${p || 'FLAT'}" role="img" aria-label="${PULSE[p] || '유지'}">${{ UP: '▲', DOWN: '▼' }[p] || '–'}</i>`;
 export const tier = t => `<span class="tier" data-tier="${t}">${TIER[t]}</span>`;
 export const indLink = (id, cls = 'chip') => { const i = S.ind[id]; return i ? `<button type="button" class="${cls}" data-ind="${id}" data-tier="${i.tier}">${esc(i.short)}</button>` : ''; };
-export const src = (u, name, d) => url(u) ? `<a class="src" href="${url(u)}" target="_blank" rel="noopener">${esc(name || host(u))}${d ? ` · ${day(d)}` : ''}</a>` : '';
+export const src = (u, name, d) => url(u) ? `<a class="src" href="${url(u)}" target="_blank" rel="noopener">${esc(name || host(u))}${d ? ` · ${day(d)}` : ''}</a>` : !u && name ? `<span class="src">${esc(name)}${d ? ` · ${day(d)}` : ''}</span>` : '';
 export const q = t => S.market?.quotes?.[t];
 export const fund = t => S.filings?.fundamentals?.[t];
 export const name = t => S.co[t]?.name || t;
@@ -45,7 +45,7 @@ export function spark(s, w = 96, h = 28, cls = '') {
   return `<svg class="spark ${cls}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="최근 1년 주가 흐름"><path class="a" d="${d}L${X(s.length - 1)} ${h}L2 ${h}Z"/><path class="l" d="${d}"/><circle cx="${X(s.length - 1)}" cy="${Y(s.at(-1))}" r="2.6"/></svg>`;
 }
 
-/** 딥다이브 당시 밴드와 현재가를 기계적으로 대조한다. 새 판단이 아니다. */
+/** 옛 딥다이브 당시 밴드와 현재가를 기계적으로 대조한다. 새 판단이 아니다. */
 export function band(c) {
   const d = c.deep_dive_ref, st = d?.atlas_stance, p = q(c.ticker), L = (st?.ladder || []).filter(l => l.lo != null || l.hi != null);
   if (!L.length || !p || (st.price_asof && !st.ref_price)) return null;
@@ -57,6 +57,13 @@ export function band(c) {
   const old = (Date.now() - new Date(d.as_of)) / 864e5 > 365;
   return { zone, L, lo: Math.min(cuts[0], p.p) * .94, hi: Math.max(cuts.at(-1), p.p) * 1.06, p: p.p, old, move: st.ref_price ? (jump - 1) * 100 : null };
 }
+/** 기업 리서치의 여섯 질문. good/bad는 색이 아니라 기호로 구분한다 */
+export const SIX = { moat: '해자', industry: '전방 산업', demand: '수요 연결', wallet: '돈 유입', margin: '마진 위치', pricing: '가격 전가' };
+const GOOD = ['원문 확인', '숫자로 확인', '성장', '회복', '매출 확인', '주문 확인', '상승', '상위', '전가됨'], BAD = ['없음', '둔화', '끊김', '하락', '하위', '안 됨'];
+export const sixDir = s => GOOD.includes(s) ? 'up' : BAD.includes(s) ? 'down' : 'flat';
+export const sixTag = (six, k) => `<span class="six ${sixDir(six[k]?.state)}"><small>${SIX[k]}</small>${esc(six[k]?.state || '미확인')}</span>`;
+/** 완료된 기업 리서치, 최신순 */
+export const studies = () => S.pack.company_nodes.filter(c => c.deep_dive_ref?.six).sort((a, b) => a.deep_dive_ref.as_of < b.deep_dive_ref.as_of ? 1 : -1);
 export const ZONE = { AGGRESSIVE: '적극 관심', ATTRACTIVE: '관심', WATCH: '관찰', AVOID: '회피·축소', UNKNOWN: '밴드 없음' };
 
 const get = async (p, must) => { try { const r = await fetch(p, { cache: 'no-cache' }); if (!r.ok) throw Error(r.status); return await r.json(); } catch (e) { if (must) throw e; return null; } };

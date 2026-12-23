@@ -1,0 +1,102 @@
+{
+ "ticker": "CRTO",
+ "name": "Criteo",
+ "study": null,
+ "as_of": "2026-11-30",
+ "edition": "FINAL",
+ "industries": [
+  "COM-03"
+ ],
+ "business": "브랜드의 온라인 광고를 대신 집행하고, 유통사 쇼핑몰 안의 상품 광고를 운영하는 기술을 판다.",
+ "thesis": "AI 광고를 실제로 집행한 인프라 후보지만 지금 본체는 매출 회복을 입증해야 하는 기존 광고 사업이다. 광고 집행액은 늘었는데 회사가 가져가는 몫은 줄었다.",
+ "six": {
+  "moat": {
+   "state": "회사 주장뿐",
+   "type": "데이터;전환 비용",
+   "why": "대형 유통사 네 곳의 다년 갱신은 전환 비용의 증거지만 금액이 공개되지 않았다. 두 고객이 맡기는 일을 줄여 FY26에 약 7,500만 달러가 빠진다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "미국 커머스 광고비는 2026년 13.6% 늘 전망이다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "3분기 유통사 광고 집행액이 22% 늘었다. 가장 약한 고리는 ChatGPT 광고의 반복 집행으로, 누적 약 3,600개 고객이 시험했지만 반복률이 공개되지 않았다. 광고 지면과 측정 규칙은 OpenAI·아마존·유통사가 쥔다."
+  },
+  "wallet": {
+   "state": "하락",
+   "why": "3분기 광고 집행액은 환율 일정 기준 9% 늘었지만 매체비를 뺀 회사 몫은 15% 줄었다."
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "광고 기술 경쟁사와 이익률 정의가 달라 순위를 매기지 않았다."
+  },
+  "pricing": {
+   "state": "안 됨",
+   "why": "노출당 매입 단가가 17% 오른 분기에 매체비를 뺀 몫이 17% 줄었다(보고 기준). 대형 유통사 두 곳은 맡기던 서비스 범위를 줄였다."
+  }
+ },
+ "crossroads": "AI 광고가 커질 때 이익은 지면을 가진 플랫폼과 유통사가 갖는가, 여러 지면을 잇는 중개사도 나눠 갖는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "연말 현금 회수",
+   "metric": "FY26 잉여현금/조정 EBITDA, 설비투자",
+   "up": "회사 전망 약 35% 달성 후 설비투자 정상화",
+   "down": "4분기 회수 실패 또는 주식보상 재증가",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "본업 바닥 다지기",
+   "metric": "성과형 광고의 매체비 차감 매출(3분기 환율 일정 -13%)",
+   "up": "신규 고객의 반복 집행과 대형 고객 개선을 함께 확인",
+   "down": "고객 손실 또는 가이던스 추가 하향",
+   "date": "2027-06-30"
+  },
+  {
+   "name": "유통사 AI 지면의 순증",
+   "metric": "같은 광고주의 AI 지면과 전체 쇼핑몰 광고 집행액",
+   "up": "둘이 함께 늘고 대조군보다 회사 몫도 증가",
+   "down": "지면만 옮겨 가고 전체 예산은 정체",
+   "date": "2027-12-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "COM-03",
+   "kind": "수요",
+   "text": "미국 광고비 2026년 성장률 전망이 9.5%에서 12.3%로, 유통사 데이터를 쓰는 커머스 광고는 12.1%에서 13.6%로 올라갔다.",
+   "date": "2026-09-10",
+   "source": "IAB",
+   "url": "https://www.iab.com/news/iab-raises-2026-u-s-ad-spend-forecast/",
+   "grade": "2차"
+  },
+  {
+   "industry": "COM-03",
+   "kind": "경쟁",
+   "text": "광고 지면을 직접 가진 유통사가 광고 성장을 가져간다. 월마트 커넥트 매출은 인수 효과(VIZIO·Vibe)를 빼고 36% 늘었다.",
+   "date": "2026-11-19",
+   "source": "월마트",
+   "url": "https://corporate.walmart.com/content/corporate/en_us/news/2026/11/walmart-releases-q3-fy27-earnings.html",
+   "grade": "회사"
+  },
+  {
+   "industry": "COM-03",
+   "kind": "경쟁",
+   "text": "아마존 광고 도구로도 ChatGPT 광고를 집행할 수 있게 됐다. 미국 일부 광고주가 시험 중이며, ChatGPT 광고를 사는 길이 여러 중개사로 열리고 있다.",
+   "date": "2026-09-10",
+   "source": "Amazon Ads",
+   "url": "https://advertising.amazon.com/library/news/amazon-ads-chat-gpt-advertising-integration",
+   "grade": "회사"
+  },
+  {
+   "industry": "DIS-04",
+   "kind": "수요",
+   "text": "AI를 거친 쇼핑이 빠르게 는다. Shopify 매장의 직전 분기 AI 유입은 1년 전의 2.6배, 그 주문은 3.3배였다. 전체 유입에서 차지하는 비중은 아니다.",
+   "date": "2026-11-13",
+   "source": "Shopify",
+   "url": "https://www.shopify.com/news/a-stronger-network",
+   "grade": "회사"
+  }
+ ]
+}

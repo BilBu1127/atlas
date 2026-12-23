@@ -1,0 +1,102 @@
+{
+ "ticker": "VPG",
+ "name": "Vishay Precision Group",
+ "study": null,
+ "as_of": "2026-12-20",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-06"
+ ],
+ "business": "온도가 변해도 값이 안정적인 정밀 저항기와 힘·무게를 재는 센서, 산업용 계측 시스템을 만들어 시험 장비와 산업 장비 제작사에 판다.",
+ "thesis": "반도체 시험과 정밀 계측의 물량은 실적으로 확인됐다. 늘어난 주문을 단가 인상과 현금으로 바꾸는 힘은 아직 입증되지 않았다.",
+ "six": {
+  "moat": {
+   "state": "미확인",
+   "type": "전환비용",
+   "why": "부품을 바꾸면 재검증 비용이 든다는 논리는 있지만 실제 교체 비용과 재구매율이 공개되지 않았고 KOA, Bourns, Susumu 등 경쟁사가 많다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "반도체와 광부품을 더 많이 검사하려는 시험 장비 투자가 늘고 있다. Teradyne의 2026년 3분기 반도체 시험 매출은 약 $1.07B로 전년 약 $606M보다 크게 늘었다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "3분기 센서 물량이 전년보다 29.0% 늘고 전사 잔고는 $151.17M으로 40.5% 늘었다. 약한 고리는 로봇이다. 3분기 휴머노이드 매출은 약 $0.30M이고 양산 반복 주문은 확인되지 않았다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "시험 장비 한 대에서 VPG가 가져가는 몫이 공개되지 않았다."
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "3분기 총이익률은 32.4%다. 같은 용도 경쟁사와 맞춰 비교한 자료는 없다."
+  },
+  "pricing": {
+   "state": "안 됨",
+   "why": "센서 평균 판매가격의 매출 기여가 2분기 −2.5%, 3분기 −2.4%로 두 분기 연속 마이너스다. 제품 구성 변화인지 가격 인하인지는 공시로 나눌 수 없다."
+  }
+ },
+ "crossroads": "센서 주문이 늘 때 단가와 이익률도 함께 오르는가, 아니면 본사 비용과 설비투자가 늘어난 몫을 가져가는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "센서 가격과 총이익률",
+   "metric": "분기별 센서 가격 기여와 총이익률",
+   "up": "두 분기 연속 가격 기여 0% 초과, 총이익률 35% 이상",
+   "down": null,
+   "date": "2027-03-31"
+  },
+  {
+   "name": "관세 환급을 뺀 현금",
+   "metric": "2026년 연간 영업현금에서 설비투자와 고객에게 돌려줄 관세를 뺀 금액",
+   "up": "$10M 이상",
+   "down": null,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "이익률과 매출 성장",
+   "metric": "2027년 상반기 주식보상을 비용에 넣은 조정 영업이익률과 전년 대비 매출 성장률",
+   "up": "이익률 6.5% 이상, 매출 성장 8% 이상",
+   "down": null,
+   "date": "2027-06-30"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "ITC-03",
+   "kind": "수요",
+   "text": "Teradyne의 2026년 3분기 반도체 시험 매출은 약 $1.07B로 전년 약 $606M에서 크게 늘었다. 칩 시험 장비에 돈이 몰리고 있다.",
+   "date": "2026-10-27",
+   "source": "Teradyne",
+   "url": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "가격",
+   "text": "시험 장비용 정밀 저항기 등 VPG 센서 부문의 3분기 물량은 29.0% 늘었지만 평균 판매가격은 매출을 2.4% 깎았다. 수요가 강해도 부품 단가는 오르지 않았다.",
+   "date": "2026-11-04",
+   "source": "Vishay Precision Group",
+   "url": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926034772/vpg20260805_10q.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "IND-04",
+   "kind": "병목",
+   "text": "센서 공급사 VPG의 첫 휴머노이드 고객은 양산 시점이 4분기 쪽으로 밀렸고 두 번째 고객은 손을 다시 설계하고 있다. 지금 병목은 손과 관절의 설계 확정이다.",
+   "date": "2026-12-10",
+   "source": "Vishay Precision Group",
+   "url": "https://stockanalysis.com/stocks/vpg/transcripts/808398-sidoti-company-year-end-investor-conference/",
+   "grade": "회사"
+  },
+  {
+   "industry": "IND-04",
+   "kind": "수요",
+   "text": "VPG 최고경영자는 휴머노이드가 대량 생산되면 한 대에 자사 센서 부품이 $150~250어치 들어갈 것으로 예상했다. 확정된 거래 가격은 아니다.",
+   "date": "2026-05-12",
+   "source": "Vishay Precision Group",
+   "url": "https://stockanalysis.com/stocks/vpg/transcripts/555213-q1-2026/",
+   "grade": "회사"
+  }
+ ]
+}

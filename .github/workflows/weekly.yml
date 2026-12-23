@@ -1,13 +1,13 @@
 name: weekly
 # refresh: 매주 토요일 07:23(한국) 시세·공시를 모아 main에 반영
-# publish: 조사 세션이 올린 "weekly: ..." 커밋을 검사하고 main에 반영
+# publish: 조사 세션이 올린 "weekly: ..." 또는 "research: ..." 커밋을 검사하고 main에 반영
 on:
   schedule:
     - cron: "23 22 * * 5"
   workflow_dispatch:
   push:
     branches: ["claude/**"]
-    paths: ["data/weekly/**"]
+    paths: ["data/weekly/**", "data/research/**"]
 
 permissions:
   contents: write
@@ -34,7 +34,7 @@ jobs:
           python3 tools/market.py --only filings & b=$!
           ok=0; wait $a && ok=1; wait $b && ok=1
           [ $ok = 1 ]
-      - run: python3 tools/publish_week.py --check
+      - run: python3 tools/publish_week.py --check && python3 tools/intake.py --check
       - name: main에 반영
         run: |
           git config user.name "github-actions[bot]"
@@ -46,7 +46,7 @@ jobs:
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
 
   publish:
-    if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'weekly:')
+    if: github.event_name == 'push' && (startsWith(github.event.head_commit.message, 'weekly:') || startsWith(github.event.head_commit.message, 'research:'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -57,8 +57,8 @@ jobs:
           git fetch origin main
           base=$(git merge-base origin/main "$GITHUB_SHA")
           if git diff --name-only "$base" "$GITHUB_SHA" | grep -v '^data/'; then echo "::error::data/ 밖의 변경"; exit 1; fi
-          git diff --quiet "$base" origin/main -- data/ATLAS_PACK.json data/weekly || { echo "::error::main의 지도가 먼저 바뀜"; exit 1; }
-      - run: python3 tools/publish_week.py --check
+          git diff --quiet "$base" origin/main -- data/ATLAS_PACK.json data/weekly data/research || { echo "::error::main의 지도가 먼저 바뀜"; exit 1; }
+      - run: python3 tools/publish_week.py --check && python3 tools/intake.py --check
       - name: main에 반영
         env:
           TITLE: ${{ github.event.head_commit.message }}

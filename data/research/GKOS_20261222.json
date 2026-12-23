@@ -1,0 +1,93 @@
+{
+ "ticker": "GKOS",
+ "name": "Glaukos",
+ "study": null,
+ "as_of": "2026-12-22",
+ "edition": "FINAL",
+ "industries": [
+  "HLT-03"
+ ],
+ "business": "녹내장의 안압을 낮추고 원추각막을 안정시키는 약물과 시술 기구를 안과 수술센터·병원·전문약국에 판다.",
+ "thesis": "안약과 저가 각막 시술을 고가 약물 시술로 바꾸며 성장한다. 다음 성장은 보험사가 그 값을 인정하는 환자 범위에 달렸다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "규제·허가",
+   "why": "iDose 허가 라벨은 조건부 재투여를 허용하고 Epioxa의 신제품 독점은 2028-10-17까지다. 자체 임상을 갖춘 경쟁사까지 막는다는 보장은 없다."
+  },
+  "industry": {
+   "state": "미확인",
+   "why": ""
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "2026년 3분기 매출은 iDose 약 $76M(+90%), Epioxa 약 $53M(직전 분기 $11M)이다. 병목은 보험 적격성과 사전 승인이다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "3분기 총이익률은 85.2%지만 같은 사슬의 다른 회사와 비교한 자료가 없다."
+  },
+  "pricing": {
+   "state": "일부",
+   "why": "메디케어 지급 한도로 환산한 iDose 값은 $13,884에서 $13,925로 안정적이다. Epioxa의 회사 예상 순가격 $65~70K는 정가 $78,500보다 낮고 장기 유지 여부는 확인되지 않았다."
+  }
+ },
+ "crossroads": "보험사가 고가 약물 시술의 값을 인정하는 환자 범위가 충분히 넓은가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "iDose 성장 지속",
+   "metric": "2027년 2분기 iDose 순매출",
+   "up": "$85M 이상",
+   "down": "$65M 미만",
+   "date": "2027-06-30"
+  },
+  {
+   "name": "Epioxa 보험 정착",
+   "metric": "2027년 상반기 Epioxa 분기 평균 순매출",
+   "up": "$85M 이상",
+   "down": "$65M 미만",
+   "date": "2027-06-30"
+  },
+  {
+   "name": "실질 현금 전환",
+   "metric": "2027년 상반기 영업현금−통상 설비투자−주식보상(확인된 신규 시설 지출 제외)",
+   "up": "$0 이상",
+   "down": "−$50M 미만",
+   "date": "2027-06-30"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "HLT-03",
+   "kind": "정책",
+   "text": "메디케어 지역 심사기관 7곳 중 5곳이 2027-01-24 진료부터 눈 속 녹내장 약물 임플란트에 안약 2종과 레이저 치료를 먼저 요구하고, 같은 눈에 2년 안에 다시 넣는 것을 인정하지 않는다.",
+   "date": "2026-12-10",
+   "source": "미국 CMS",
+   "url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=40363",
+   "grade": "공시"
+  },
+  {
+   "industry": "HLT-03",
+   "kind": "병목",
+   "text": "고가 시술약은 허가보다 보험 청구 절차가 매출 시점을 정한다. 전용 청구 코드가 시행된 뒤 첫 분기에 Epioxa 매출이 $11M에서 $53M으로 뛰었다.",
+   "date": "2026-10-28",
+   "source": "Glaukos",
+   "url": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526436147/gkos-ex99_2.htm",
+   "grade": "회사"
+  },
+  {
+   "industry": "HLT-03",
+   "kind": "경쟁",
+   "text": "백내장 수술용 렌즈에 녹내장 약을 붙인 SpyGlass의 장치가 3상 중이다. 환자 등록 완료는 2027년, 성공하면 허가 신청은 2028년 예정이다.",
+   "date": "2026-11-11",
+   "source": "SpyGlass Pharma",
+   "url": "https://www.sec.gov/Archives/edgar/data/1778922/000177892226000055/exhibit991-8kprx111126.htm",
+   "grade": "공시"
+  }
+ ]
+}

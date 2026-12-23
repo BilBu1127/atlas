@@ -1,0 +1,102 @@
+{
+ "ticker": "IQV",
+ "name": "IQVIA",
+ "study": null,
+ "as_of": "2026-11-24",
+ "edition": "FINAL",
+ "industries": [
+  "HLT-04"
+ ],
+ "business": "처방·의료 데이터를 팔고 제약사의 임상시험을 대신 운영한다. 매출의 약 60%가 임상 위탁이다.",
+ "thesis": "임상 수주의 회복은 숫자로 확인됐다. AI의 별도 유료 수입, 현금 전환, 인수의 수익률은 아직 증명되지 않았다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "데이터;전환비용;규모·원가",
+   "why": "연차보고서 기준 데이터 공급원 약 15만 개, 비식별 환자기록 12억 건 이상이다. 갱신율과 단가가 비공개라 가격까지 지키는지는 확인되지 않았다."
+  },
+  "industry": {
+   "state": "회복",
+   "why": "2026년 3분기 순수주는 IQVIA +15%, Medpace +10.6%다. 매출은 ICON −2.9%, Fortrea −1.4%로 회사마다 갈린다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "3분기 임상 순수주 $3.2B, 임상 매출 $2.64B(+8.7%)다. 약한 고리는 현금이다. 9개월 조정 EBITDA는 7.9%, 잉여현금은 1.9% 늘었다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "조정 이익률은 임상 21.6%, 상업 22.9%다. 같은 정의로 비교할 경쟁사 자료가 부족하다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "단가와 갱신율이 비공개다. 대형 제약사 단가는 이미 재협상됐다고 경영진이 설명했다."
+  }
+ },
+ "crossroads": "고객이 데이터와 AI에 따로 돈을 내는가, 아니면 줄어든 임상 비용을 고객이 가져가는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "수주의 매출 전환",
+   "metric": "12개월 매출 전환 예상액($9.4B)과 상환비 제외 임상 매출 성장률",
+   "up": "전환 예상 증가와 6%대 성장 유지",
+   "down": "정체, 추가 잔고 정리, 성장 둔화",
+   "date": "2027-02-28"
+  },
+  {
+   "name": "현금 전환",
+   "metric": "잉여현금 증가율과 조정 EBITDA 증가율",
+   "up": "두 증가율이 가까워짐",
+   "down": "격차가 두 분기 더 이어짐",
+   "date": "2027-02-28"
+  },
+  {
+   "name": "유기 성장",
+   "metric": "2027년 회사 안내의 유기 성장률",
+   "up": "5% 이상",
+   "down": "4% 이하이고 인수에 의존",
+   "date": "2027-02-28"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "HLT-04",
+   "kind": "수요",
+   "text": "임상 위탁사의 총잔고에는 오래 멈춘 시험이 섞여 있을 수 있다. IQVIA는 휴면 시험 $2.1B를 잔고에서 뺐다. 12개월 매출 전환 예상이 더 쓸모 있다.",
+   "date": "2026-10-27",
+   "source": "IQVIA",
+   "url": "https://www.sec.gov/Archives/edgar/data/1478242/000162828026067406/iqv-q3x2026earningspressre.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "HLT-04",
+   "kind": "가격",
+   "text": "임상 위탁에서 AI는 별도 가격 항목이 아니다. 대형 제약사 단가는 제휴 과정에서 이미 재협상됐다고 IQVIA 경영진이 설명했다.",
+   "date": "2026-10-27",
+   "source": "IQVIA 3분기 실적 콜",
+   "url": "https://stockanalysis.com/stocks/iqv/transcripts/717128-q3-2026/",
+   "grade": "2차"
+  },
+  {
+   "industry": "HLT-04",
+   "kind": "경쟁",
+   "text": "IQVIA가 Veeva의 임상 운영 소프트웨어를 전사 표준으로 골랐다. 임상 업무 화면을 소프트웨어 회사가 가져가고 있다.",
+   "date": "2026-10-13",
+   "source": "IQVIA",
+   "url": "https://ir.iqvia.com/press-releases/press-release-details/2026/IQVIA-Selects-Veeva-Clinical-Operations-Applications/default.aspx",
+   "grade": "회사"
+  },
+  {
+   "industry": "HLT-04",
+   "kind": "수요",
+   "text": "2025년 신약 자금과 대형 제약사 연구비가 둔화했고 여러 치료 영역에서 임상 착수가 소폭 줄었다. 종양 착수는 4% 줄었지만 2상은 3%, 3상은 4% 늘었다.",
+   "date": "2026-03-25",
+   "source": "IQVIA Institute",
+   "url": "https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/global-r-and-d-trends-2026",
+   "grade": "2차"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "ticker": "FLY",
+ "name": "Firefly Aerospace",
+ "study": null,
+ "as_of": "2026-12-22",
+ "edition": "FINAL",
+ "industries": [
+  "IND-02"
+ ],
+ "business": "NASA의 달 배송용 착륙선과 군의 위성·레이더 데이터 처리 시스템을 주로 팔고 소형 로켓 발사도 한다.",
+ "thesis": "달 배송과 정부 시스템은 실제 발주를 받았다. 새 주문이 반복되고 납품 뒤 현금이 남는지는 아직 입증되지 않았다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "임무 실적",
+   "why": "2025년 3월 달 착륙과 장비 전달을 NASA가 확인했고 이후 $144.2M의 배송을 다시 맡겼다. 고객이 못 바꾸거나 더 비싸게 받는다는 증거는 부족하다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "NASA의 달 배송과 군의 데이터·레이더 현대화 발주가 이어지고 있다. 다만 발주는 여러 회사로 나뉜다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "9개월 매출은 인수한 SciTec을 작년에도 포함해 비교하면 24.3% 늘었다. 약한 고리는 납품 뒤 현금으로 9개월 잉여현금흐름이 −$270.5M이다. 병목은 준비된 발사체와 통합 일정, 검수다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "회사가 입찰할 수 있는 예산과 프로그램별 수금이 공개되지 않았다."
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "3분기 총이익률은 22.9%로 Rocket Lab 33.6%보다 낮다. 사업 구성이 달라 업계 순위로 보지는 않는다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "같은 임무의 실제 가격과 이익을 시간순으로 비교할 자료가 없다."
+  }
+ },
+ "crossroads": "큰 수주잔고를 제때 납품해 현금을 남기는가, 고정가격 계약의 손실과 투자가 계속 앞서는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "Alpha 8호기",
+   "metric": "유료 발사와 다음 고객 발사 일정 공시",
+   "up": "둘 다 확인",
+   "down": null,
+   "date": "2027-03-31"
+  },
+  {
+   "name": "AST를 뺀 주문과 매출",
+   "metric": "2026년 10월~2027년 6월 신규 수주/매출, 2027년 상반기 매출(AST를 나눌 수 없으면 판정하지 않음)",
+   "up": "1.0배 이상이고 상반기 매출 $238.3M 이상",
+   "down": null,
+   "date": "2027-06-30"
+  },
+  {
+   "name": "현금 유출 축소",
+   "metric": "AST 일회성 대금을 뺀 2027년 잉여현금흐름 유출의 전년 대비 감소율(나눌 수 없으면 판정하지 않음)",
+   "up": "25% 이상 감소",
+   "down": null,
+   "date": "2027-12-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "IND-02",
+   "kind": "수요",
+   "text": "NASA가 달 배송 네 건을 세 회사에 나눠 맡겼다. Astrobotic 두 건 $297.9M, Intuitive Machines $148.3M, Firefly $144.2M이다.",
+   "date": "2026-06-30",
+   "source": "NASA",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/",
+   "grade": "공시"
+  },
+  {
+   "industry": "IND-02",
+   "kind": "수요",
+   "text": "미군이 지상 레이더 현대화를 세 회사에 나눠 발주했다. Raytheon $309.5M, SciTec $93.7M, WildStar $20.2M이다.",
+   "date": "2026-07-17",
+   "source": "미국 국방부",
+   "url": "https://www.war.gov/News/Contracts/Contract/Article/4549225/contracts-for-july-17-2026/",
+   "grade": "공시"
+  },
+  {
+   "industry": "IND-02",
+   "kind": "경쟁",
+   "text": "AST SpaceMobile이 발사 일정을 직접 통제하려고 자체 로켓을 개발하며 Firefly에서 엔진 제조 사용권과 첫 세 발사체용 엔진을 산다. 큰 위성 고객이 발사를 내부로 가져가고 있다.",
+   "date": "2026-11-06",
+   "source": "Firefly Aerospace",
+   "url": "https://investors.fireflyspace.com/news-releases/news-release-details/firefly-aerospace-signs-rocket-engine-deal-valued-more-13",
+   "grade": "회사"
+  },
+  {
+   "industry": "COM-01",
+   "kind": "수요",
+   "text": "AT&T, Verizon, T-Mobile의 합작사가 위성과 휴대폰을 직접 잇는 서비스의 첫 파트너로 AST SpaceMobile을 골랐다. 최종 계약은 아직 맺지 않았다.",
+   "date": "2026-12-21",
+   "source": "AST SpaceMobile",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+   "grade": "회사"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "ticker": "TWST",
+ "name": "Twist Bioscience",
+ "study": null,
+ "as_of": "2026-12-09",
+ "edition": "FINAL",
+ "industries": [
+  "HLT-04"
+ ],
+ "business": "고객이 설계한 DNA와 단백질을 만들어 연구 소재와 검증 데이터로 팔고, 진단사에는 유전자 분석용 맞춤 시약을 판다.",
+ "thesis": "AI 신약 탐색 고객의 실물 검증 수요는 매출로 확인됐다. 재주문이 수금으로 이어지고 증설 뒤에도 현금이 남는지는 아직 확인되지 않았다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "전환비용;규모·원가",
+   "why": "GRAIL 연차보고서가 DNA 패널의 단독 공급사로 명시했다. 다만 GeneDx의 9개월 구매액은 $5.2M으로 14.8% 줄었고 장기 최소 물량은 확인되지 않았다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "FY26 매출이 22.0% 늘었고, 경쟁사 GenScript의 상반기 생명과학 매출도 28.8% 늘었다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "AI 고객군 매출이 $21.5M에서 $59.1M으로 늘었다. 약한 고리는 공개되지 않는 고객별 재주문과 수금이다. 경영진은 병목이 DNA 장비보다 뒤쪽의 단백질·데이터 생산이라고 설명한다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "FY26 매출총이익률은 52.4%다. 사슬 안의 다른 회사와 비교한 자료가 없다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "실험의 장기 단가와 건당 마진이 공개되지 않는다. 범용 DNA에 웃돈을 받는다는 증거는 없다."
+  }
+ },
+ "crossroads": "AI로 늘어난 실험 의뢰가 모델 개선에 따른 실험 건수 감소와 단가 하락보다 큰가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "다음 분기 매출",
+   "metric": "FY27 1분기 매출(회사 안내 $130~132M)",
+   "up": "$130M 이상",
+   "down": "$130M 미만",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "증설 후 수익성",
+   "metric": "FY27 매출총이익률과 재고 증가율",
+   "up": "52.5~53% 유지와 투자 후 현금 개선",
+   "down": "두 분기 연속 52.5% 미만이고 재고가 매출보다 빨리 증가",
+   "date": "2027-09-30"
+  },
+  {
+   "name": "AI 고객 재주문",
+   "metric": "새 표적에 대한 반복 주문과 실제 수금",
+   "up": "두 고객군 이상에서 확인",
+   "down": null,
+   "date": "2027-09-30"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "HLT-04",
+   "kind": "수요",
+   "text": "혈액으로 암 재발을 찾는 검사가 빠르게 늘고 있다. Natera의 3분기 종양 검사는 339,500건으로 60.9% 늘었다.",
+   "date": "2026-11-05",
+   "source": "Natera",
+   "url": "https://www.natera.com/company/news/natera-reports-third-quarter-2026-financial-results/",
+   "grade": "회사"
+  },
+  {
+   "industry": "HLT-04",
+   "kind": "병목",
+   "text": "AI 신약 탐색 실험의 병목은 DNA 합성보다 뒤쪽의 단백질·데이터 생산이라고 Twist 경영진이 설명했다.",
+   "date": "2026-12-01",
+   "source": "Twist Bioscience 투자자 행사",
+   "url": "https://www.investing.com/news/transcripts/twist-bioscience-at-evercore-healthconx-ai-growth-drives-scaleup-93CH-5058593",
+   "grade": "2차"
+  },
+  {
+   "industry": "HLT-04",
+   "kind": "경쟁",
+   "text": "AI 신약용 실험 공급이 늘고 있다. GenScript의 상반기 생명과학 매출은 $319M(+28.8%)이고 자체 정의 AI 사업은 두 배가 됐다.",
+   "date": "2026-08-18",
+   "source": "GenScript",
+   "url": "https://www.genscript.com/genscript-biotech-announces-2026-interim-results.html",
+   "grade": "회사"
+  },
+  {
+   "industry": "HLT-04",
+   "kind": "경쟁",
+   "text": "대형 제약사는 외주 대신 자체 자율실험실을 둘 수 있다. Novo가 Ginkgo와 자율실험실 계약을 맺었다.",
+   "date": "2026-11-05",
+   "source": "Ginkgo Bioworks",
+   "url": "https://www.sec.gov/Archives/edgar/data/1830214/000162828026071022/ex991earningspr.htm",
+   "grade": "공시"
+  }
+ ]
+}

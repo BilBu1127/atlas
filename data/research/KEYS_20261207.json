@@ -1,0 +1,102 @@
+{
+ "ticker": "KEYS",
+ "name": "Keysight Technologies",
+ "study": null,
+ "as_of": "2026-12-07",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-06"
+ ],
+ "business": "통신·반도체·방산 고객이 새 제품이 제대로 작동하는지 설계부터 양산까지 확인하는 계측 장비와 소프트웨어를 판다.",
+ "thesis": "기존 검증 사업의 성장과 AI 네트워크 관련 수주는 실적으로 확인된다. AI 보안 검증에서 따로 들어오는 돈은 아직 보이지 않는다.",
+ "six": {
+  "moat": {
+   "state": "미확인",
+   "type": "전환비용",
+   "why": "고객의 승인된 시험 절차, 보정, 양산 검사 방법에 들어가 있어 바꾸기 번거롭다. 다만 Anritsu와 VIAVI라는 대안이 있고 가격 프리미엄과 갱신율은 공개되지 않았다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "데이터센터 연결 속도가 800G에서 1.6T로 넘어가며 확인할 채널과 조합이 늘고 있다. 회사의 유선 주문은 회계 4분기에 사상 최대였다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "FY26 매출이 $7.157B로 33%, 인수와 환율을 빼면 26% 늘었다. 약한 고리는 양산 검사 장비의 재주문이다. AI 관련 수주 금액과 반복 발주는 공개되지 않았다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "FY26 영업이익률은 23.8%로 전년 16.3%에서 올랐다. 경쟁사와 같은 기준으로 비교한 자료는 없다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": ""
+  }
+ },
+ "crossroads": "고속 네트워크와 광통신 검증 수요가 연구실을 넘어 양산 라인의 반복 발주로 이어지는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "1분기 매출과 수주",
+   "metric": "FY27 1분기 매출과 인수·환율을 뺀 수주 증가",
+   "up": "매출 $2.04~2.06B를 채우고 수주 증가가 이어짐",
+   "down": "수주 둔화, 납기 지연과 재고 부담",
+   "date": "2027-01-31"
+  },
+  {
+   "name": "연간 20% 성장과 고객 저변",
+   "metric": "FY27 매출 성장률과 방산·무선·산업의 반복 주문",
+   "up": "20% 성장 경로를 지키고 여러 고객에서 양산 검증이 반복됨",
+   "down": "AI 유선 한 축에 더 의존하거나 경쟁사 도구로 교체됨",
+   "date": "2027-10-31"
+  },
+  {
+   "name": "보안 검증의 유료화",
+   "metric": "보안 검증의 유료 옵션, 재구매, 별도 청구",
+   "up": "유료 재구매와 별도 청구가 확인됨",
+   "down": "시연과 인증 발표에 그침",
+   "date": "2027-12-07"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "ITC-03",
+   "kind": "수요",
+   "text": "2026년 3분기 세계 반도체 장비 청구액은 $48.84B로 전년보다 45% 늘었다.",
+   "date": "2026-12-03",
+   "source": "SEMI",
+   "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-billings-increased-45-percent-year-over-year-in-q3-2026-semi-reports",
+   "grade": "2차"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "수요",
+   "text": "Alphabet의 3분기 설비투자는 $51.4B였고 2026년 전체로 $195~205B를 예상했다.",
+   "date": "2026-10-28",
+   "source": "Alphabet",
+   "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "기술",
+   "text": "800G와 1.6T 광통신 부품이 양산 검사 단계에 들어갔고, 광소자를 칩 가까이 붙이는 차세대 방식(CPO·NPO)에서도 검사 장비 매출이 나오기 시작했다.",
+   "date": "2026-11-19",
+   "source": "Keysight Technologies",
+   "url": "https://s22.q4cdn.com/444849635/files/doc_earnings/2026/q4/transcript/Q4-FY2026-Prepared-Remarks.pdf",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "수요",
+   "text": "계측 장비 업체 Anritsu의 7~9월 수주는 전년보다 37.5% 늘었지만 직전 분기보다는 26.7% 줄었다.",
+   "date": "2026-10-29",
+   "source": "Anritsu",
+   "url": "https://fs2.magicalir.net/tdnet/2026/6754/20261029559468.pdf",
+   "grade": "공시"
+  }
+ ]
+}

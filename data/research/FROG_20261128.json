@@ -1,0 +1,102 @@
+{
+ "ticker": "FROG",
+ "name": "JFrog",
+ "study": null,
+ "as_of": "2026-11-28",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-07"
+ ],
+ "business": "기업이 배포할 소프트웨어 파일과 AI 모델을 한곳에 보관하고 검사·승인하는 플랫폼을 구독으로 판다.",
+ "thesis": "기업용 배포 인프라로 더 단단해지고 있다. 최근 성장은 AI 보안 신제품보다 클라우드 사용량이 큰 약정으로 바뀐 덕이다.",
+ "six": {
+  "moat": {
+   "state": "숫자로 확인",
+   "type": "전환 비용",
+   "why": "총유지율 97%, 기존 고객 순유지율 124%다(회사 지표). 요금을 올려도 같은 유지율이 나올지는 확인되지 않았다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "GitHub 자동화 작업이 1년 새 140억 건에서 454억 건으로 늘었다. 다만 작업량이 곧 배포량이나 보안 지출은 아니다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "3분기 클라우드 매출이 60% 늘어 1억150만 달러다. 가장 약한 고리는 AI 보안의 별도 매출로 아직 공개되지 않았다. 보안 예산은 코드 화면을 쥔 GitHub나 Sonatype으로 갈 수 있다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "점유율과 경쟁 승률이 공개되지 않는다."
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "3분기 GAAP 영업이익률 -1.0%, 조정 영업이익률 22.7%다. 같은 사업만 하는 상장 비교 대상이 없다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "고객이 약정을 늘리면서 할인을 받는 구조라 물량 증가를 단가 인상으로 볼 수 없다."
+  }
+ },
+ "crossroads": "저장소를 떠나지 않는 고객이 보안 예산까지 JFrog에 줄 것인가, 보안은 따로 살 것인가?",
+ "changed": "3분기 클라우드 매출 증가율 60%와 순유지율 124%가 이전 판의 합격선(40%, 120%)을 넘었다. AI 보안의 별도 매출은 여전히 공개되지 않았다.",
+ "checks": [
+  {
+   "name": "유료 보안 확대",
+   "metric": "FY26 보안 핵심 제품 비중(FY25 매출 7%, ARR 10%)",
+   "up": "같은 정의로 ARR 비중과 갱신 증가",
+   "down": "비중 정체 또는 재공시 없음",
+   "date": "2027-02-28"
+  },
+  {
+   "name": "기존 고객 확장",
+   "metric": "연말 순유지율(3분기 124%)",
+   "up": "소수 대형 계약 밖에서도 유지·확장",
+   "down": "회사 하한 122% 미달",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "약정의 매출 전환",
+   "metric": "12개월 안에 인식할 계약 잔고(9월 약 4억8,700만 달러)",
+   "up": "실제 인식과 매출이 함께 증가",
+   "down": "총잔고만 늘고 12개월분은 정체",
+   "date": "2027-05-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "ITC-07",
+   "kind": "수요",
+   "text": "AI가 코드를 쓰면서 개발 자동화 작업이 급증했다. GitHub Actions 작업은 1년 새 140억 건에서 454억 건으로 늘었고, 9월 코드 변경 요청의 40% 이상을 에이전트가 시작했다.",
+   "date": "2026-10-28",
+   "source": "GitHub",
+   "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "경쟁",
+   "text": "개발 플랫폼이 보안 기능을 기본으로 묶기 시작했다. GitHub가 기업 고객에게 패키지 방화벽을 무료 시험판으로 열었고 정식 출시 뒤에는 사용량만큼 과금할 계획이다. 지금은 npm만 지원한다.",
+   "date": "2026-10-20",
+   "source": "GitHub",
+   "url": "https://github.blog/changelog/2026-10-20-github-package-firewall-in-public-preview/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "정책",
+   "text": "EU 사이버복원력법 대상 제조사는 9월 11일부터 악용된 취약점과 중대 사고를 신고해야 한다. 나머지 의무는 2027년 12월 11일부터 적용된다.",
+   "date": "2026-09-11",
+   "source": "유럽연합 집행위원회",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "수요",
+   "text": "3분기에 악성 오픈소스 패키지 149,329개가 발견됐다. 보안 업체의 자체 표본이라 실제 피해 건수는 아니다.",
+   "date": "2026-10-08",
+   "source": "Sonatype",
+   "url": "https://www.sonatype.com/blog/q3-2026-open-source-malware-index-when-compromise-compounds",
+   "grade": "회사"
+  }
+ ]
+}

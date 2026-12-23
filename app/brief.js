@@ -1,8 +1,8 @@
-import { S, $, $$, esc, url, tier, pulse, chg, pct, price, money, day, q, fund, spark, indLink, src, palette, edition, KIND, PULSE, TIER, BAL, CYC, CHAINS, dirOf } from './core.js';
+import { S, $, $$, esc, url, tier, pulse, chg, pct, price, money, day, q, fund, spark, indLink, src, palette, edition, KIND, PULSE, TIER, BAL, CYC, CHAINS, SIX, sixTag, studies, dirOf } from './core.js';
 import { Terrain, layout } from './terrain.js';
 
 const KO = ['', '1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'];
-const tk = t => esc(t.replace(/\.(KS|TW|SZ|T|HK|PA|CO)$/, ''));
+const tk = t => esc(t.replace(/\.(KS|KQ|TW|SZ|T|TO|HK|PA|CO)$/, ''));
 
 const big = s => { const f = fund(s.ticker), x = q(s.ticker); return `<article class="star">
   <div class="top"><span class="kind" data-k="${s.kind}">${KIND[s.kind]}</span><span class="tk">${tk(s.ticker)}</span>${x ? `<span class="px">${price(x)} ${chg(x.w1)}</span>` : ''}</div>
@@ -23,6 +23,21 @@ function sectors(filter) {
   const ord = { HEAT: 0, WARM: 1, NEUTRAL: 2, COLD: 3, FROZEN: 4 };
   return Object.entries(by).map(([s, L]) => { L = L.filter(i => filter === 'ALL' || S.week[i.id]?.pulse === filter || (filter === 'MOVE' && S.edition.moves.some(m => m.id === i.id && m.field === 'tier'))).sort((a, b) => ord[a.tier] - ord[b.tier]);
     return L.length ? `<section class="sector"><h3>${esc(s)}</h3>${L.map(i => { const w = S.week[i.id] || {}, m = S.market?.industries?.[i.id]; return `<button type="button" class="irow" data-ind="${i.id}" data-tier="${i.tier}">${pulse(w.pulse)}<span class="t"><b>${esc(i.short)}</b>${tier(i.tier)}</span><span class="h">${esc(w.headline)}</span>${chg(m?.w1)}</button>`; }).join('')}</section>` : ''; }).join('') || '<p class="mute">해당하는 산업이 없습니다.</p>';
+}
+
+/** 아래에서 위로: 완료된 기업 리서치가 산업 카드에 올린 사실 */
+function rise(e) {
+  const L = studies(); if (!L.length) return '';
+  const I = S.pack.industries.filter(i => i.bottom_up?.length).map(i => ({ i, who: [...new Set(i.bottom_up.map(f => f.by || f.study))] })).sort((a, b) => b.who.length - a.who.length || (a.i.bottom_up[0].as_of < b.i.bottom_up[0].as_of ? 1 : -1));
+  const today = new Date().toISOString().slice(0, 10), prev = S.editions[1]?.as_of, fresh = prev ? L.filter(c => c.deep_dive_ref.as_of > prev).length : 0, one = new Set();
+  const due = L.flatMap(c => c.deep_dive_ref.checks.map(k => ({ ...k, c }))).filter(k => k.date >= today).sort((a, b) => a.date < b.date ? -1 : 1).filter(k => !one.has(k.c.ticker) && one.add(k.c.ticker)).slice(0, 8);
+  const who = f => f.by && S.co[f.by] ? `<button type="button" class="by" data-co="${esc(f.by)}">${esc(S.co[f.by].name)}</button>` : `<span class="by">${esc(f.study)}</span>`;
+  const pickF = i => { const seen = new Set(); return i.bottom_up.filter(f => !seen.has(f.by || f.study) && seen.add(f.by || f.study)).slice(0, 2); };
+  const co = c => { const d = c.deep_dive_ref; return `<button type="button" class="study" data-co="${esc(c.ticker)}"><time>${day(d.as_of)}</time><span class="who"><b>${esc(c.name)}</b><small>${tk(c.ticker)}${d.edition === 'LIMITED' ? ', 근거 제한' : ''}</small></span><span class="th">${esc(d.thesis_oneline)}</span><span class="sixes">${['moat', 'demand', 'pricing'].map(k => sixTag(d.six, k)).join('')}</span></button>`; };
+  return `<section class="band rise"><div class="head"><h2>기업 리서치가 올린 산업의 사실</h2><p>끝난 기업 리서치 ${L.length}건과 산업 연구에서, 한 회사 밖에도 통하는 사실만 산업 ${I.length}개로 올렸습니다.${fresh ? ` 지난 주간판 뒤에 끝난 리서치는 ${fresh}건입니다.` : ''}</p></div>
+    <div class="ups">${I.slice(0, 6).map(({ i, who: w }) => `<article><h3><button type="button" data-ind="${i.id}">${esc(i.short)}</button>${tier(i.tier)}</h3><ul>${pickF(i).map(f => `<li>${who(f)}<p>${esc(f.text)}</p>${src(f.url, f.source, f.date)}</li>`).join('')}</ul>${i.bottom_up.length > 2 ? `<button type="button" class="more" data-ind="${i.id}">사실 ${i.bottom_up.length}건, 출처 ${w.length}곳 모두 보기</button>` : ''}</article>`).join('')}</div>
+    <h3 class="sub">최근 끝난 기업 리서치</h3><div class="list">${L.slice(0, 6).map(co).join('')}</div>${L.length > 6 ? `<details class="rest"><summary class="ghost">나머지 ${L.length - 6}건</summary><div class="list">${L.slice(6).map(co).join('')}</div></details>` : ''}
+    ${due.length ? `<h3 class="sub">리서치가 정해 둔 다음 확인</h3><p class="mute">분기 말로 적힌 날은 그 기간의 실적이 나올 때 확인합니다.</p><ul class="dues">${due.map(k => `<li><time>${day(k.date, 1)}</time><button type="button" class="by" data-co="${esc(k.c.ticker)}">${esc(k.c.name)}</button><p>${esc(k.metric)}</p><small>${[k.up && `좋아지면 ${esc(k.up)}`, k.down && `나빠지면 ${esc(k.down)}`].filter(Boolean).join('<br>')}</small></li>`).join('')}</ul>` : ''}</section>`;
 }
 
 export function mount(view) {
@@ -48,6 +63,7 @@ export function mount(view) {
     <div class="filters" role="group" aria-label="유형">${['ALL', ...new Set(e.radar.slice(3).map(s => s.kind))].map((k, i) => `<button type="button" data-f="${k}" aria-pressed="${!i}">${k === 'ALL' ? '전체' : KIND[k]}</button>`).join('')}</div>
     <div class="list" id="plist">${e.radar.slice(3).map(row).join('')}</div>
     <h3 class="sub">논리가 흔들린 곳</h3><div class="list">${e.risks.map(row).join('')}</div></section>
+  ${latest ? rise(e) : ''}
   ${S.filings ? `<section class="band orders"><div class="head"><h2>주문이 밀려오는 곳</h2><p>SEC 공시에서 매주 자동으로 뽑은 최근 분기 전년 대비 증가율입니다. 끊긴 막대는 500%를 넘은 곳으로, 합병이나 낮은 기저가 섞여 있습니다.</p><div class="filters" role="group" aria-label="지표"><button type="button" data-b="rpo" aria-pressed="true">확정 수주잔고</button><button type="button" data-b="rev" aria-pressed="false">분기 매출</button></div></div><div class="bars" id="bars">${backlog('rpo')}</div></section>` : ''}
   <section class="band moves"><h2>온도가 바뀐 산업 ${mv.length}</h2><div class="mv">${mv.sort((a, b) => up(b) - up(a)).map(m => `<article data-ind="${m.id}" data-up="${up(m)}" tabindex="0" role="button"><h3>${esc(S.ind[m.id].short)}</h3><p class="shift">${tier(m.from)}<i aria-hidden="true">→</i>${tier(m.to)}</p><p>${esc(m.reason)}</p><ul>${m.evidence.slice(0, 3).map(v => `<li>${esc(v)}</li>`).join('')}</ul></article>`).join('')}</div></section>
   <section class="band inds"><div class="head"><h2>산업별 주간 동향</h2><p>오른쪽 숫자는 소속 기업 주가의 1주 중앙값입니다. 줄을 누르면 근거와 기업이 열립니다.</p><div class="filters" role="group" aria-label="변화 방향">${[['ALL', '전체 56'], ['UP', `개선 ${n.UP}`], ['DOWN', `악화 ${n.DOWN}`], ['FLAT', `유지 ${n.FLAT}`], ['MOVE', `온도 변경 ${mv.length}`]].map(([k, l], i) => `<button type="button" data-s="${k}" aria-pressed="${!i}">${l}</button>`).join('')}</div></div><div class="sectors" id="secs">${sectors('ALL')}</div></section>

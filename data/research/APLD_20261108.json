@@ -1,0 +1,102 @@
+{
+ "ticker": "APLD",
+ "name": "Applied Digital",
+ "study": null,
+ "as_of": "2026-11-08",
+ "edition": "LIMITED",
+ "industries": [
+  "RLE-02"
+ ],
+ "business": "전력을 확보한 땅에 액체냉각 고밀도 데이터센터를 지어 AI 클라우드 회사와 대형 기술기업에 약 15년씩 빌려주고 MW 단위로 임대료를 받는다.",
+ "thesis": "1,410MW 장기 계약과 250MW 가동으로 사업은 실재한다. 다만 임대료는 프로젝트 채권과 우선지분이 먼저 가져가고 약 800MW의 건설 자금이 아직 없어, 보통주 몫은 조달 조건에 달려 있다.",
+ "six": {
+  "moat": {
+   "state": "일부 확인",
+   "type": "규제·허가;전환비용",
+   "why": "전력이 연결된 부지를 실제로 250MW 가동했고 같은 고객이 세 캠퍼스를 이어서 계약했다. 다만 Core Scientific, TeraWulf, Cipher도 같은 길을 가고 있어 독점은 아니다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "국제에너지기구는 데이터센터 전력 소비가 2025년 485TWh에서 2030년 950TWh로 늘 것으로 본다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "분기 기본임대료가 1년 전에는 없다가 6,580만 달러가 됐다. 병목은 수요가 아니라 송전 연결, 공사, 건설 자금이며 임차인은 세 곳뿐이다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": ""
+  },
+  "pricing": {
+   "state": "일부",
+   "why": "운영비는 고객에게 따로 받지만 임대료가 15년 고정이라 공사비와 금리 상승은 개발사가 떠안는다."
+  }
+ },
+ "crossroads": "남은 약 800MW를 보통주 발행과 비싼 우선지분에 기대지 않고 지을 수 있는가?",
+ "changed": "가동 용량이 8월판의 175MW에서 10월 250MW로 늘었고 5개 캠퍼스 1,410MW 계약은 그대로다. 핵심 질문은 인도 일정에서 약 800MW의 미조달 자금과 우선지분 부담으로 옮겨 갔다.",
+ "checks": [
+  {
+   "name": "노스다코타 300MW 인도",
+   "metric": "노스다코타 가동 용량(2026-10-01 기준 250MW)",
+   "up": "연말까지 300MW",
+   "down": "연말 미달 또는 추가 분할 인도",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "반복 임대료",
+   "metric": "분기 기본임대료(2026년 6~8월 6,580만 달러)",
+   "up": "약 1억 달러",
+   "down": "1억 달러에 크게 미달",
+   "date": "2027-01-31"
+  },
+  {
+   "name": "800MW 조달 조건",
+   "metric": "미조달 약 800MW의 차입 비율, 금리, 주식 비중",
+   "up": "차입 비율 75% 이상, 금리 7%대 이하, 보통주 비중 낮음",
+   "down": "보통주와 전환우선주 위주, 금리 8% 이상",
+   "date": "2027-11-02"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "RLE-02",
+   "kind": "병목",
+   "text": "장기 임대계약이 있어도 건설 자금이 병목이다. Applied Digital은 계약한 1,410MW 가운데 약 800MW의 자금을 아직 구하지 못했고, 최고경영자는 국채금리와 가산금리가 모두 올랐다고 말했다.",
+   "date": "2026-11-02",
+   "source": "Stocktwits(CNBC 인터뷰 보도)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-hits-1-year-low-ceo-says-not-a-neocloud-800-mw-capacity-still-needs-financing/cNGaPUQR9Pl",
+   "grade": "2차"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "가격",
+   "text": "AI 데이터센터 개발사의 자본비용은 층마다 크게 다르다. Applied Digital의 프로젝트 담보채 금리는 9.25%에서 6.75~7.0%로 내려왔지만, 그 뒤에 서는 우선지분은 해마다 12.75%씩 쌓인다.",
+   "date": "2026-10-07",
+   "source": "Applied Digital 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "UTL-01",
+   "kind": "병목",
+   "text": "데이터센터 접속 대기열에는 중복되거나 투기성인 계획이 섞여 있어 그대로 더하면 수요가 부풀려진다. 최근 12개월 사이 여러 나라가 데이터센터 전력 정책을 잇달아 내놓았다.",
+   "date": "2026-10-14",
+   "source": "국제에너지기구(IEA)",
+   "url": "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+   "grade": "2차"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "경쟁",
+   "text": "채굴용 전력 부지를 AI 데이터센터로 바꾸는 회사가 늘고 있다. Core Scientific은 2026년 9월 말 485MW에서 임대료를 받고 있다.",
+   "date": "2026-11-05",
+   "source": "Core Scientific",
+   "url": "https://investors.corescientific.com/news-events/press-releases/detail/146/core-scientific-announces-third-quarter-2026-results",
+   "grade": "회사"
+  }
+ ]
+}

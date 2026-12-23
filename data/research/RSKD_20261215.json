@@ -1,0 +1,102 @@
+{
+ "ticker": "RSKD",
+ "name": "Riskified",
+ "study": null,
+ "as_of": "2026-12-15",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-08"
+ ],
+ "business": "온라인 판매자의 주문이 사기인지 판별하고, 승인한 주문에서 사기 피해가 나면 계약 범위 안에서 대신 물어준다.",
+ "thesis": "본업 성장은 빨라졌지만 새 디지털 금융 고객에게서 남는 이익률이 낮아 늘어난 매출 1달러 중 25센트만 총이익으로 남았다. AI 에이전트 주문에서 따로 돈을 받는다는 증거는 아직 없다.",
+ "six": {
+  "moat": {
+   "state": "회사 주장뿐",
+   "type": "데이터;손실 보증",
+   "why": "누적 검토 거래액 1.5조 달러 초과를 내세우지만 정확도 우위는 확인되지 않았다. 순유지율은 FY24 96%, FY25 105%로 흔들렸고 OpenAI는 경쟁사 세 곳을 같은 협력사 명단에 올렸다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "미국 3분기 소매 전자상거래가 3,473억 달러로 10.4% 늘었다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "3분기 매출이 40.7% 늘어 본업 수요는 확인됐다. 가장 약한 고리는 AI 에이전트 주문의 유료화다. 신원과 위임 규칙은 카드망·지갑·플랫폼이 쥔다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "검토 거래액이 17.9% 늘었지만 글로벌 고객 기준이라 시장 성장률과의 차이를 점유율로 볼 수 없다."
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "3분기 GAAP 총이익률은 50.16%에서 42.78%로 내려갔다. 직접 경쟁사 Forter와 Signifyd는 비상장이라 비교하지 못했다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "거래액 대비 매출은 21.65bp에서 25.85bp로 올랐지만 고객 구성이 바뀐 결과라 가격 인상으로 볼 수 없다."
+  }
+ },
+ "crossroads": "새 디지털 금융 고객이 자리 잡은 뒤에도 보증료를 지키면서 손실률이 내려가는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "거래당 이익 회복",
+   "metric": "FY26 4분기 조정 총이익과 조정 총이익률",
+   "up": "6,770만 달러 이상이면서 52% 이상",
+   "down": "6,410만 달러 미만 또는 49% 미만",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "계절 효과를 뺀 총이익률",
+   "metric": "2027년 1분기 GAAP 총이익률",
+   "up": "1년 전의 약 52%에 근접하고 거래액 대비 총이익 유지",
+   "down": "전년 대비 하락폭이 줄지 않고 거래당 이익도 약화",
+   "date": "2027-03-31"
+  },
+  {
+   "name": "에이전트 매출의 첫 단서",
+   "metric": "실명 유료 도입 또는 같은 고객의 유료 갱신",
+   "up": "복수의 실명 유료 도입, 또는 유료 갱신과 가격·거래·총이익 공개",
+   "down": "발표만 늘고 위험관리 수입이 결제사로 귀속",
+   "date": "2027-12-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "DIS-04",
+   "kind": "수요",
+   "text": "미국 3분기 소매 전자상거래는 3,473억 달러로 1년 전보다 10.4% 늘었고 전체 소매의 17.9%를 차지했다.",
+   "date": "2026-11-19",
+   "source": "미국 인구조사국",
+   "url": "https://www.census.gov/retail/ecommerce.html",
+   "grade": "공시"
+  },
+  {
+   "industry": "DIS-04",
+   "kind": "수요",
+   "text": "블랙프라이데이에 AI 에이전트가 넣은 실제 주문이 나왔지만 전체 주문에서 차지하는 비중은 아직 작다.",
+   "date": "2026-12-03",
+   "source": "Riskified",
+   "url": "https://www.riskified.com/blog/holiday-ai-agent-orders/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-08",
+   "kind": "경쟁",
+   "text": "ChatGPT 지갑은 위험관리 회사 네 곳(Forter, Riskified, Sardine, Signifyd)과 결제대행사 세 곳(Adyen, Checkout.com, Stripe)을 함께 골랐다. AI 쇼핑 결제에서 한 회사가 길목을 독점하지 못했다.",
+   "date": "2026-11-13",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-08",
+   "kind": "기술",
+   "text": "AI 에이전트 결제가 기업 간 송장에서 실거래 시범 단계에 들어갔다. Visa가 BILL, Billtrust와 구매자·공급자 플랫폼을 잇는 첫 실거래 시범을 시작했다.",
+   "date": "2026-10-20",
+   "source": "Visa",
+   "url": "https://investor.visa.com/news/news-details/2026/Visa-BILL-and-Billtrust-Launch-First-Live-Pilot-for-Trusted-AI-Agent-Payments-Between-Buyer-and-Supplier-Platforms/default.aspx",
+   "grade": "회사"
+  }
+ ]
+}

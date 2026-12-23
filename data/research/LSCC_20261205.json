@@ -1,0 +1,93 @@
+{
+ "ticker": "LSCC",
+ "name": "Lattice Semiconductor",
+ "study": null,
+ "as_of": "2026-12-05",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-01"
+ ],
+ "business": "서버가 안전하게 켜지고 제어되도록 돕는 작은 저전력 프로그래머블 칩(FPGA)과, 인수한 AMI의 서버 부팅·관리 펌웨어를 판다.",
+ "thesis": "AI 서버 증설의 수혜는 인수 효과를 뺀 매출에서도 확인됐다. 다만 다음 세대 서버에서도 같은 자리와 단가를 지킨다는 증거는 아직 없다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "전환비용",
+   "why": "Lenovo 구성표에서 AMI 펌웨어가 엔비디아 두 세대 서버에 이어서 쓰였다. 이미 쓰는 보드는 재인증 비용 때문에 바꾸기 어렵지만 다음 설계는 다시 경쟁하며, Lattice 칩의 공급 여부는 그 표에서 확인되지 않는다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "엔비디아 데이터센터 매출이 1076억 달러, Dell의 AI 서버 매출이 220억 달러로 늘었다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "컴퓨팅·통신 매출이 1억7190만 달러로 132.2% 늘었다. 가장 약한 고리는 귀속으로, 일반 서버와 유선 네트워크가 섞여 있고 고객별 계약과 서버당 탑재량은 공개되지 않았다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "서버·랙당 탑재 개수와 단가가 공개되지 않았다."
+  },
+  "margin": {
+   "state": "미확인",
+   "why": "2026년 7~9월 회계기준 영업이익률은 8.2%다. 회사는 4분기 조정 총이익률을 72% 안팎으로 안내했지만 동종사 순위 비교는 없다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "칩당 판매가격과 단가 인하 여부가 공개되지 않았다."
+  }
+ },
+ "crossroads": "AI 서버가 복잡해질수록 제어 칩과 펌웨어가 따로 돈을 받는가, 아니면 관리 칩 하나로 합쳐져 자리가 줄어드는가",
+ "changed": null,
+ "checks": [
+  {
+   "name": "4분기 매출의 내용",
+   "metric": "2026년 4분기 매출과 소프트웨어·IP 투자를 뺀 현금",
+   "up": "3억2500만~3억4500만 달러 안내의 상단을 기존 칩 매출로 넘고 현금도 개선",
+   "down": "재고와 매입채무로만 버팀",
+   "date": "2027-02-28"
+  },
+  {
+   "name": "다음 세대 서버에서의 자리",
+   "metric": "고객·플랫폼별 유상 출하, 반복 발주, 탑재 수와 단가",
+   "up": "여러 플랫폼에서 반복 발주되고 단가 유지",
+   "down": "경쟁 제품으로 대체되거나 차세대 모델에서 자리 감소",
+   "date": "2027-12-31"
+  },
+  {
+   "name": "AMI 결합 판매",
+   "metric": "AMI 순매출·갱신과 로열티 수금",
+   "up": "중립성을 지키면서 유상 결합 판매와 수금 확인",
+   "down": "묶음 할인, 고객 이탈, 대금 회수 지연",
+   "date": "2027-12-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "ITC-01",
+   "kind": "수요",
+   "text": "서버의 전원·보안을 제어하는 칩 수요는 AI 서버뿐 아니라 일반 서버와 유선 네트워크에서도 함께 늘고 있다.",
+   "date": "2026-11-03",
+   "source": "Lattice Semiconductor",
+   "url": "https://www.sec.gov/Archives/edgar/data/855658/000119312526445613/d34154d10q.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "경쟁",
+   "text": "엔비디아 GB300과 Vera Rubin 서버 랙의 Lenovo 구성표에는 관리 펌웨어로 AMI, 관리 칩으로 ASPEED, 외부 보안 칩으로 Microchip이 올라 있다.",
+   "date": "2026-12-02",
+   "source": "Lenovo",
+   "url": "https://lenovopress.lenovo.com/lp2527-lenovo-nvidia-vera-rubin-nvl72#system-management",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "수요",
+   "text": "Dell의 분기 AI 서버 매출이 56억 달러에서 220억 달러로 늘었고, 분기 주문 602억 달러에 기말 주문잔고는 1323억 달러다.",
+   "date": "2026-11-24",
+   "source": "Dell Technologies",
+   "url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm",
+   "grade": "공시"
+  }
+ ]
+}

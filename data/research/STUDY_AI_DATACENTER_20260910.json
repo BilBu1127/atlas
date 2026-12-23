@@ -1,0 +1,91 @@
+{
+ "ticker": null,
+ "name": null,
+ "study": "AI 데이터센터 산업 구조",
+ "as_of": "2026-09-10",
+ "edition": "FINAL",
+ "industries": [
+  "RLE-02",
+  "UTL-01",
+  "IND-03",
+  "ITC-02",
+  "ITC-05",
+  "ITC-06",
+  "ITC-01"
+ ],
+ "thesis": "AI 데이터센터는 한 부품이 풀리면 다음 부품이 막히는 구조다. 병목은 GPU와 HBM에서 전력과 냉각, 네트워크와 광통신, 계통과 자금조달로 옮겨 간다. 이익은 병목을 오래 쥐고 현금으로 바꾸는 쪽에 남는다.",
+ "facts": [
+  {
+   "industry": "UTL-01",
+   "kind": "수요",
+   "text": "미국 데이터센터의 2030년 전력 사용량은 기준 649TWh로 미국 전체의 11.8%로 추정된다. 추정 범위는 521~843TWh로 넓다.",
+   "date": "2026-06-30",
+   "source": "미국 로런스버클리 국립연구소",
+   "url": "https://bies.lbl.gov/publications/united-states-data-center-energy-2025",
+   "grade": "2차"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "공급",
+   "text": "2025년 말 미국에서 가동 중인 데이터센터 용량은 50GW를 넘은 것으로 추정된다.",
+   "date": "2026-03-19",
+   "source": "미국 연방에너지규제위원회(FERC)",
+   "url": "https://www.ferc.gov/sites/default/files/2026-03/26_State-of-the-Market_0324_1430.pdf",
+   "grade": "2차"
+  },
+  {
+   "industry": "UTL-01",
+   "kind": "정책",
+   "text": "미국 규제 당국이 6개 전력시장 운영기관에 대형 전력 수요의 접속 규칙을 다시 검토하게 했다. 데이터센터의 개시 시점을 전력 접속이 정하는 단계에 들어섰다.",
+   "date": "2026-06-18",
+   "source": "미국 연방에너지규제위원회(FERC)",
+   "url": "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration",
+   "grade": "2차"
+  },
+  {
+   "industry": "IND-03",
+   "kind": "병목",
+   "text": "가스터빈은 만들 자리를 미리 예약해야 산다. GE Vernova의 수주와 예약은 2026년 2분기 말 116GW인데 연간 생산능력은 2026년 3분기 20GW, 2028년 24GW, 2030년 30GW로 늘릴 계획이다.",
+   "date": "2026-07-22",
+   "source": "GE Vernova",
+   "url": "https://www.gevernova.com/news/articles/ge-vernova-releases-second-quarter-2026-financial-results",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-02",
+   "kind": "기술",
+   "text": "칩을 묶는 패키지가 계속 커진다. TSMC는 대형 연산 칩과 HBM 약 20개를 한 패키지에 담는 CoWoS(노광 한 번 크기의 14배)를 2028년에 내놓을 계획이다.",
+   "date": "2026-04-22",
+   "source": "TSMC",
+   "url": "https://pr.tsmc.com/english/news/3302",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-05",
+   "kind": "기술",
+   "text": "HBM 경쟁은 물량에서 속도와 전력 효율로 옮겨 간다. SK하이닉스는 핀당 16Gbps인 HBM4E 12단 견본을 고객에게 보냈다.",
+   "date": "2026-06-18",
+   "source": "SK하이닉스",
+   "url": "https://news.skhynix.com/en/sk-hynix-ships-samples-of-12-layer-next-gen-hbm4e-2/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-06",
+   "kind": "경쟁",
+   "text": "가속기끼리 잇는 연결망에서 NVIDIA의 독자 규격 NVLink에 맞서는 개방형 규격 UALink가 나왔다. 최대 1,024개 가속기를 묶고, 짧은 거리에서는 여전히 구리선을 쓴다.",
+   "date": "2025-04-08",
+   "source": "UALink 컨소시엄",
+   "url": "https://ualinkconsortium.org/faq/",
+   "grade": "2차"
+  },
+  {
+   "industry": "ITC-01",
+   "kind": "경쟁",
+   "text": "큰 고객이 AI 칩을 직접 설계한다. Meta의 MTIA 300은 216GB HBM3E에 네트워크 기능까지 넣었다. 설계를 돕는 회사에는 기회지만 고객이 기술을 내재화하면 이익률이 눌릴 수 있다.",
+   "date": "2026-08-24",
+   "source": "Meta",
+   "url": "https://engineering.fb.com/2026/08/24/networking-traffic/mtia-300-meta-training-chip-built-in-nics/",
+   "grade": "회사"
+  }
+ ]
+}

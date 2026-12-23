@@ -1,0 +1,60 @@
+{
+ "ticker": null,
+ "name": null,
+ "study": "메모리 후공정 테스트 가치사슬",
+ "as_of": "2026-09-05",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-03",
+  "ITC-04",
+  "ITC-05"
+ ],
+ "thesis": "HBM4에서는 메모리 출하량보다 한 개를 제대로 검사하는 비용이 더 중요해진다. 병목은 고성능 메모리 검사장비와 웨이퍼에 닿는 프로브카드에 있다. 다만 한 번에 여러 개를 검사하는 능력도 함께 늘어 장비 대수가 난이도만큼 늘지는 않으며, 증설과 공급사 이원화가 병목을 푸는 힘이다.",
+ "facts": [
+  {
+   "industry": "ITC-05",
+   "kind": "기술",
+   "text": "Micron이 HBM4 12단 제품의 대량 생산에 들어갔다. 대역폭은 HBM3E의 2.3배이고, 견본을 낸 16단은 12단보다 용량이 33% 크다. 쌓는 칩이 늘고 속도가 빨라질수록 검사가 어려워진다.",
+   "date": "2026-03-16",
+   "source": "Micron",
+   "url": "https://investors.micron.com/news/press-release/2026/Micron-in-High-Volume-Production-of-HBM4-Designed-for-NVIDIA-Vera-Rubin-PCIe-Gen6-SSD-and-SOCAMM2-03-16-2026/default.aspx",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-05",
+   "kind": "공급",
+   "text": "삼성전자가 1c D램과 4나노 베이스 다이를 쓴 HBM4를 양산 출하했다.",
+   "date": "2026-02-12",
+   "source": "삼성전자",
+   "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%84%B8%EA%B3%84-%EC%B5%9C%EC%B4%88-%EC%97%85%EA%B3%84-%EC%B5%9C%EA%B3%A0-%EC%84%B1%EB%8A%A5%EC%9D%98-hbm4-%EC%96%91%EC%82%B0-%EC%B6%9C%ED%95%98",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-03",
+   "kind": "병목",
+   "text": "메모리 검사장비 수요가 HBM과 D램에서 나온다. Teradyne의 메모리 매출은 세 분기 연속 2억 달러를 넘었고, 회사는 HBM과 D램 검사 수요가 강하다고 밝혔다.",
+   "date": "2026-07-31",
+   "source": "Teradyne 2026년 2분기 10-Q",
+   "url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-327715/ter-20260628.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-03",
+   "kind": "공급",
+   "text": "SK하이닉스는 HBM4 웨이퍼 검사장비를 국내 업체에 반복해서 발주한다. 디아이 자회사 디지털프론티어는 2026년 1월 997.5억원, 3월 962.5억원에 이어 8월 361억원어치를 받았다.",
+   "date": "2026-08-06",
+   "source": "디아이 공시",
+   "url": "https://kind.krx.co.kr/external/2026/08/07/000067/20260806000773/91805.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-03",
+   "kind": "경쟁",
+   "text": "SK하이닉스는 HBM4 웨이퍼 검사장비를 한 곳에만 맡기지 않는다. 유니테스트도 226.8억원 계약을 따냈다. 대금은 장비를 들일 때 90%, 설치를 마친 뒤 10%를 받아 수주와 현금 사이에 시차가 있다.",
+   "date": "2026-07-23",
+   "source": "유니테스트 공시",
+   "url": "https://kind.krx.co.kr/external/2026/07/23/000301/20260723000686/70370.htm",
+   "grade": "공시"
+  }
+ ]
+}

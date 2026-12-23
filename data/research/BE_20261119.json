@@ -1,0 +1,103 @@
+{
+ "ticker": "BE",
+ "name": "Bloom Energy",
+ "study": null,
+ "as_of": "2026-11-19",
+ "edition": "LIMITED",
+ "industries": [
+  "IND-03",
+  "RLE-02"
+ ],
+ "business": "천연가스 등을 태우지 않고 전기로 바꾸는 고체산화물 연료전지를 만들어 데이터센터와 기업 부지에 현장 전원으로 팔고, 설치와 유지보수를 맡는다.",
+ "thesis": "빠른 전원을 찾는 데이터센터 수요가 실제 매출로 바뀌었다. 우위는 기술 독점보다 생산·설치·금융을 묶은 실행력에 있어, 고객 두 곳에 몰린 매출이 현금으로 회수되는지와 2028년 이후 엔진·터빈 공급이 늘어도 버티는지가 남은 질문이다.",
+ "six": {
+  "moat": {
+   "state": "일부 확인",
+   "type": "규모·원가",
+   "why": "2026년 3분기 제품 매출총이익률이 약 37.9%이고 서로 다른 대형 고객이 반복해 골랐다. 다만 유지보수 계약은 해마다 갱신하고 경쟁사와의 원가 비교 자료가 없어 우위의 지속성은 확인되지 않았다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "미국 데이터센터 전력 사용은 2024년 177~192TWh에서 2030년 380~790TWh로 늘 것으로 추정되고, 계통 접속이 늦어 현장 전원 수요가 생긴다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "3분기 제품 매출은 10억 7,360만 달러로 전년보다 179% 늘었다. 약한 고리는 대기 허가와 가스관이며, 매출의 69%가 고객 두 곳에서 나온다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": ""
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": ""
+  }
+ },
+ "crossroads": "계통과 가스터빈 공급이 따라잡은 뒤에도 고객이 빠른 현장 전원에 지금 같은 값을 계속 낼 것인가?",
+ "changed": "8월에는 Oracle 1.2GW와 AEP 100MW가 중심이었지만, Nebius 328MW와 NTT DATA 900MW가 더해져 구매자가 넓어졌다. 최대 고객 비중은 2분기 약 73%에서 3분기 43%로 낮아졌으나 상위 두 곳이 69%다.",
+ "checks": [
+  {
+   "name": "4분기 납품과 현금 회수",
+   "metric": "2026년 연간 매출과 유동 계약자산(9월 말 7억 9,280만 달러)",
+   "up": "연간 매출 44억~46억 달러 달성과 계약자산 회전 개선",
+   "down": "매출과 계약자산이 함께 늘거나 지급이 늦어짐",
+   "date": "2027-03-31"
+  },
+  {
+   "name": "제품 이익률 유지",
+   "metric": "제품 매출총이익률(2026년 3분기 약 37.9%)",
+   "up": "출하가 늘어도 35% 이상",
+   "down": "30% 미만",
+   "date": "2027-03-31"
+  },
+  {
+   "name": "고객 분산",
+   "metric": "최대 고객의 매출 비중(2026년 3분기 43%)",
+   "up": "여러 분기 연속 40% 미만",
+   "down": "70% 이상 지속",
+   "date": "2027-03-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "IND-03",
+   "kind": "공급",
+   "text": "데이터센터 현장 발전 장비는 종류마다 기다리는 시간이 다르다. 왕복동 가스엔진은 발주에서 가동까지 12~24개월, 항공기 엔진 기반 가스터빈은 약 40개월, 대형 복합화력은 최대 6년이 걸린다.",
+   "date": "2025-12-30",
+   "source": "SemiAnalysis",
+   "url": "https://newsletter.semianalysis.com/p/how-ai-labs-are-solving-the-power",
+   "grade": "2차"
+  },
+  {
+   "industry": "IND-03",
+   "kind": "공급",
+   "text": "Caterpillar의 2026년 2분기 발전 장비 소매판매가 전년보다 72% 늘었고, 회사는 대형 엔진 생산능력을 2024년의 약 3배로 키우고 있다. 2027~2029년 현장 전원 공급 부족이 풀릴 수 있는 경로다.",
+   "date": "2026-08-31",
+   "source": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/caterpillar-sales-surpass-20b-growing-data-center-demand-q2-2026/827569/",
+   "grade": "2차"
+  },
+  {
+   "industry": "UTL-01",
+   "kind": "가격",
+   "text": "미국 동부 전력시장 PJM의 2027/28년 용량 경매가 상한가인 MW·일당 333.44달러에 낙찰됐고, 신뢰도 기준보다 6,623MW가 모자랐다.",
+   "date": "2025-12-31",
+   "source": "Jones Day",
+   "url": "https://www.jonesday.com/en/insights/2025/12/ferc-issues-anticipated-order-on-data-center-colocation-in-pjm-region",
+   "grade": "2차"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "병목",
+   "text": "자체 발전을 갖춘 데이터센터도 허가에서 막힌다. 뉴멕시코의 Oracle 대형 부지는 가스관 허가가 거부된 이력이 있고, 대기 허가 청문이 2026년 12월 7일로 미뤄졌다.",
+   "date": "2026-10-17",
+   "source": "Microgrid Knowledge",
+   "url": "https://mgrid.org/2026/10/17/oracle-says-fuel-cell-redesign-cuts-project-jupiter-emissions-35-as-new-mexico-moves-permit-hearing-to-dec-7/",
+   "grade": "2차"
+  }
+ ]
+}

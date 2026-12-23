@@ -1,0 +1,86 @@
+{
+ "ticker": "BRUN",
+ "name": "Boost Run",
+ "study": null,
+ "as_of": "2026-11-11",
+ "edition": "LIMITED",
+ "industries": [
+  "RLE-02"
+ ],
+ "business": "엔비디아 GPU를 금융과 리스로 들여와 남의 데이터센터에 설치하고 AI 기업에 전용으로 빌려준다.",
+ "thesis": "큰 다년 계약과 선수금을 따내는 능력은 확인됐다. 장비에 들인 돈이 자본비용 이상을 버는지는 아직 입증되지 않았다.",
+ "six": {
+  "moat": {
+   "state": "없음",
+   "type": "",
+   "why": "규모가 작고 시설을 소유하지 않아 비용 우위가 없다. 강점은 빠른 실행이지만 고객 Cohere는 Nebius도 쓴다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "CoreWeave의 계약 잔고가 약 $132.5B에 이를 만큼 AI 연산 수요가 강하다. 매출 시점은 수요보다 장비, 전력, 설치 일정이 정한다."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "2분기 매출이 $31.1M으로 270% 늘었고 97.7%가 임대에서 나왔다. 약한 고리는 고객의 장비 인수와 가동이다. Cohere 계약은 인수가 끝나야 요금을 청구할 수 있다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "하위",
+   "why": "2분기 영업이익률이 −41.4%로 CoreWeave −1.9%, Nebius −30.2%보다 낮다. 매출의 33.9%가 데이터센터 임차 비용으로 나갔다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "계약이 끝난 뒤의 재계약 단가와 갱신율이 공개되지 않았다."
+  }
+ },
+ "crossroads": "서명한 계약이 제때 가동돼 매출이 되고, 장비가 낡기 전에 투자비를 회수하는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "하반기 매출",
+   "metric": "2026년 3분기와 4분기 매출 합계",
+   "up": "$128~138M에 근접",
+   "down": "약 $118M(3분기 약 $47M)보다 뚜렷이 낮음",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "Cohere 장비 인수",
+   "metric": "계약상 최소 물량의 인수 여부",
+   "up": "최종 기한 안에 인수",
+   "down": "지연 통지 또는 부분 해지",
+   "date": "2027-07-15"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "RLE-02",
+   "kind": "수요",
+   "text": "CoreWeave의 가동 전력이 9월 말 1.7GW를 넘었고 계약 잔고는 약 $132.5B다.",
+   "date": "2026-11-10",
+   "source": "CoreWeave",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/coreweave3q26earningspress.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "병목",
+   "text": "IREN이 AI 클라우드 연환산 매출 $4B 달성 시점을 연말에서 1월, 늦으면 2월 말로 미뤘다. 고객의 설계 변경과 공급 일정 때문이다.",
+   "date": "2026-11-05",
+   "source": "IREN",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "가격",
+   "text": "엔비디아 B300 GPU 5,000개를 36개월 빌리는 계약이 약 $471.7M에 맺어졌다. 저장장치 등을 포함해 GPU 한 개당 시간당 약 $3.59다.",
+   "date": "2026-05-28",
+   "source": "Boost Run",
+   "url": "https://www.sec.gov/Archives/edgar/data/2090646/000149315226025672/form8-k.htm",
+   "grade": "공시"
+  }
+ ]
+}

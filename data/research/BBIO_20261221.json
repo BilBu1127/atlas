@@ -1,0 +1,102 @@
+{
+ "ticker": "BBIO",
+ "name": "BridgeBio Pharma",
+ "study": null,
+ "as_of": "2026-12-21",
+ "edition": "FINAL",
+ "industries": [
+  "HLT-02"
+ ],
+ "business": "희귀질환 치료제를 판다. 미국에서 심장약 Attruby를 직접 팔고 해외에서는 같은 성분의 판매액 일부를 로열티로 받는다.",
+ "thesis": "약의 효능과 판매는 확인됐다. 가격결정력과 신약의 현금화는 검증이 덜 됐다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "규제·허가",
+   "why": "미국 희귀의약품 독점이 2031-11-22까지다. 경쟁약과의 무작위 직접 비교는 없고 2038~39년 특허의 방어 범위는 불확실하다."
+  },
+  "industry": {
+   "state": "미확인",
+   "why": ""
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "2026년 3분기 미국 Attruby 순제품매출은 $253.2M(+134%)이다. 약한 고리는 공개되지 않는 재구매와 실수령 단가이고, 병목은 환자 발견과 보험 급여다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": ""
+  },
+  "margin": {
+   "state": "미확인",
+   "why": ""
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": "출시 정가는 기존 약보다 낮고, 값을 더 받을 힘은 입증되지 않았다."
+  }
+ },
+ "crossroads": "보험사가 더 싼 대안을 먼저 권해도 처방 증가가 로열티 지급 뒤 남는 현금으로 이어지는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "Attruby 성장",
+   "metric": "2027년 미국 Attruby 연간 순제품매출",
+   "up": "$1.42B 이상",
+   "down": "$1.36B 미만",
+   "date": "2027-12-31"
+  },
+  {
+   "name": "반복 현금",
+   "metric": "2027년 상·하반기별 영업현금−설비투자−로열티 지급−대형 마일스톤 수금",
+   "up": "각 반기 $0 초과",
+   "down": null,
+   "date": "2027-12-31"
+  },
+  {
+   "name": "두 번째 현금원",
+   "metric": "후보 2종의 미국 승인과 Welgemda 포함 추가 제품의 연 순매출",
+   "up": "2027-05-08까지 1종 이상 승인, 2027년 말 연 $200M 이상",
+   "down": null,
+   "date": "2027-12-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "HLT-02",
+   "kind": "경쟁",
+   "text": "Pfizer의 특허 합의로 미국에서 심장 아밀로이드증 약 tafamidis의 복제약은 조건부로 2031-06-01부터 나올 수 있다.",
+   "date": "2026-04-28",
+   "source": "Pfizer",
+   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaches-three-settlement-agreements-vyndamax",
+   "grade": "회사"
+  },
+  {
+   "industry": "HLT-02",
+   "kind": "수요",
+   "text": "알닐람이 2026년 TTR 치료제 매출 전망을 $4.4~4.7B에서 $4.2~4.5B로 낮췄다. 갈아타려고 기다리던 환자 수요가 정상 수준으로 돌아왔다.",
+   "date": "2026-07-30",
+   "source": "Alnylam",
+   "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000060/alny2026q2earningsrelease.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "HLT-02",
+   "kind": "경쟁",
+   "text": "유럽에서 tafamidis 복제약(Tafamidis Accord)이 성인 유전형 심장 아밀로이드증 대상으로 허가됐다.",
+   "date": "2026-09-18",
+   "source": "유럽의약품청(EMA)",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tafamidis-accord",
+   "grade": "공시"
+  },
+  {
+   "industry": "HLT-02",
+   "kind": "경쟁",
+   "text": "Ionis와 AstraZeneca의 Wainua가 심장 아밀로이드증 3상에서 주요 평가를 충족하지 못했다.",
+   "date": "2026-07-09",
+   "source": "Ionis",
+   "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126028092/ef20077664_ex99-1.htm",
+   "grade": "공시"
+  }
+ ]
+}

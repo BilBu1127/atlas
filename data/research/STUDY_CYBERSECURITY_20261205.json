@@ -1,0 +1,78 @@
+{
+ "ticker": null,
+ "name": null,
+ "study": "AI 사이버보안 산업 지도",
+ "as_of": "2026-12-05",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-07",
+  "FIN-01",
+  "FIN-03"
+ ],
+ "thesis": "AI 에이전트가 일을 더 많이 해도 보안 업체 매출이 저절로 늘지는 않는다. 고객은 약정한 유료 단위를 넘길 때, 사고로 잃을 업무가 커질 때, 변경과 복구 책임을 공급자에게 맡길 때 예산을 늘린다.",
+ "facts": [
+  {
+   "industry": "ITC-07",
+   "kind": "병목",
+   "text": "실제로 악용된 취약점 하나를 기업 안의 모든 해당 자산에서 고치는 데 걸린 중앙값이 2024년 32일에서 2025년 43일로 늘었고, 끝까지 조치한 비율은 38%에서 26%로 떨어졌다. 병목은 발견보다 수정과 배포에 있다.",
+   "date": "2026-05-19",
+   "source": "Verizon 2026 침해조사 보고서",
+   "url": "https://www.verizon.com/business/resources/T380/reports/2026-dbir-data-breach-investigations-report.pdf",
+   "grade": "2차"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "가격",
+   "text": "Cloudflare 망에서 브라우저 연결의 약 73%가 이미 양자내성 방식으로 암호화됐지만 회사는 전환에 추가 요금을 받지 않는다. 기술이 빨리 퍼져도 추가 매출은 0일 수 있다.",
+   "date": "2026-12-03",
+   "source": "Cloudflare",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "가격",
+   "text": "메모리 값 상승이 보안 장비 원가를 누른다. Fortinet의 3분기 제품 매출총이익률은 메모리 원가와 재고 충당 비용 영향으로 67.7%에서 64.4%로 내려갔고, 구독과 지원 서비스는 87.0%에서 87.4%로 올랐다.",
+   "date": "2026-10-28",
+   "source": "Fortinet 2026년 3분기 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "수요",
+   "text": "영국에서 AI 시스템 보호를 파는 회사는 66곳에서 111곳으로 늘었지만, 전문 업체 32곳의 연매출은 약 6,940만 파운드로 영국 사이버보안 전체 147억 파운드에 비해 아직 작다.",
+   "date": "2026-05-12",
+   "source": "영국 과학혁신기술부",
+   "url": "https://www.gov.uk/government/publications/cyber-security-sectoral-analysis-2026/cyber-security-sectoral-analysis-2026",
+   "grade": "2차"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "수요",
+   "text": "한국 정보보안 기업의 2024년 매출은 7조 1,244억원으로 15.9% 늘었지만 수출은 약 1,242억원으로 15.9% 줄었다. 매출이 늘었다고 해외 경쟁력까지 커졌다고 볼 수는 없다.",
+   "date": "2025-11-06",
+   "source": "과학기술정보통신부",
+   "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=273123",
+   "grade": "2차"
+  },
+  {
+   "industry": "FIN-01",
+   "kind": "정책",
+   "text": "영국은 2024년 10월 7일부터 고객이 속아서 직접 보낸 이체의 환급 비용을 보낸 금융사와 받은 금융사가 절반씩 부담하게 했다. 사칭 사기가 은행 손익으로 들어오면서 양쪽 모두 막을 이유가 생겼다.",
+   "date": "2024-10-07",
+   "source": "영국 지급결제감독기관",
+   "url": "https://www.psr.org.uk/publications/policy-statements/ps233-fighting-authorised-push-payment-fraud-a-new-reimbursement-requirement/",
+   "grade": "2차"
+  },
+  {
+   "industry": "FIN-03",
+   "kind": "수요",
+   "text": "2025년 미국 사이버보험의 원수보험료는 약 94.6억 달러로 집계됐다. 보안 제품 지출과는 따로 남은 위험을 보험사에 넘기는 데 쓰는 돈이다.",
+   "date": "2026-10-21",
+   "source": "미국보험감독관협의회(NAIC)",
+   "url": "https://content.naic.org/article/naic-report-finds-cyber-insurance-market-has-nearly-tripled-2020-cyber-risk-grows",
+   "grade": "2차"
+  }
+ ]
+}

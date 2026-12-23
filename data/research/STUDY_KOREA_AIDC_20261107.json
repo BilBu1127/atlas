@@ -1,0 +1,98 @@
+{
+ "ticker": null,
+ "name": null,
+ "study": "한국 AI 데이터센터",
+ "as_of": "2026-11-07",
+ "edition": "FINAL",
+ "industries": [
+  "RLE-02",
+  "ITC-07",
+  "IND-03",
+  "COM-01",
+  "UTL-01"
+ ],
+ "thesis": "미국 데이터센터 지연이 한국 기업의 이익으로 넘어온다는 직접 증거는 아직 부족하다. 확인된 것은 국내 시설의 가동과 구축, 장비 납품, 일부 클라우드 성장이다. 구축과 운영을 맡는 회사는 수수료를 먼저 벌고 GPU를 직접 사는 회사는 투자비와 감가상각을 먼저 진다.",
+ "facts": [
+  {
+   "industry": "RLE-02",
+   "kind": "병목",
+   "text": "Microsoft는 외부 데이터센터의 인도가 늦어지고 있다고 설명했다. 다만 그 주문이 한국으로 옮겨 왔다는 계약은 확인되지 않았다.",
+   "date": "2026-10-28",
+   "source": "Microsoft 2027 회계연도 1분기 실적발표",
+   "url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+   "grade": "회사"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "공급",
+   "text": "삼성SDS가 구미에 AI 데이터센터를 착공했다. 처음 60MW로 시작해 최대 120MW까지 늘리며 준공 목표는 2028년 말이다.",
+   "date": "2026-11-02",
+   "source": "삼성SDS",
+   "url": "https://www.samsungsds.com/kr/news/gmdc-261102.html",
+   "grade": "회사"
+  },
+  {
+   "industry": "RLE-02",
+   "kind": "공급",
+   "text": "군산에서는 SGC에너지의 전력 연계 부지에 KT cloud가 참여해 1단계 60MW를 2028년 1분기 상용화 목표로 개발한다. 전체 300MW는 아직 후속 계획이다.",
+   "date": "2026-09-28",
+   "source": "KT cloud",
+   "url": "https://www.ktcloud.com/media/press/20260929084129950?lan=kor",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "공급",
+   "text": "NHN 양평 센터에서 GPU(B200) 7,656개가 가동 중이고 이 가운데 6,120개는 국가 주도 AI 사업에 쓰일 자원이다. 이 시설의 GPU는 정부가 배분하는 몫이 크다.",
+   "date": "2026-05-13",
+   "source": "NHN",
+   "url": "https://inside.nhn.com/news/939",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "경쟁",
+   "text": "시스템 구축과 운영으로 버는 회사도 GPU에 직접 투자한다. LG CNS의 신규 GPU 투자는 약 3,800억원이며 고객과 가동률, 회수 기간은 공개되지 않았다.",
+   "date": "2026-10-30",
+   "source": "LG CNS",
+   "url": "https://www.lgcns.com/kr/newsroom/press/detail.ax-2610-6",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "공급",
+   "text": "GPU를 직접 보유하는 사업은 현금이 먼저 나간다. GPU 클라우드 회사 엘리스는 2026년 상반기에 영업으로 66억원을 벌고 유형자산에 413억원을 썼다.",
+   "date": "2026-10-06",
+   "source": "엘리스 공시 재무를 옮긴 언론 보도",
+   "url": "https://prestocknews.com/news/articleView.html?idxno=25287",
+   "grade": "2차"
+  },
+  {
+   "industry": "IND-03",
+   "kind": "수요",
+   "text": "포항 AI 데이터센터 한 곳이 비상발전기 20대, 정격 합계 61.5MW를 463.57억원에 주문했다. 납품은 2027년 5월부터다. 비상발전은 정전 대비용이며 전력망 접속을 대신하지 않는다.",
+   "date": "2026-10-21",
+   "source": "혜인",
+   "url": "https://www.haein.com/kr/company/promotion/news.php?bgu=view&idx=290",
+   "grade": "회사"
+  },
+  {
+   "industry": "IND-03",
+   "kind": "가격",
+   "text": "국내 비상발전 업체는 원화로 고정한 계약을 맺고 엔진은 달러로 산다. 엔진값과 환율이 오르면 매출이 늘어도 이익률이 눌리고 이익 일부는 해외 엔진 제조사로 간다.",
+   "date": "2026-08-19",
+   "source": "한국투자증권",
+   "url": "https://m.koreainvestment.com/main/research/research/StrategyDetail.jsp?id=158469&jkGubun=6",
+   "grade": "2차"
+  },
+  {
+   "industry": "COM-01",
+   "kind": "공급",
+   "text": "통신사가 데이터센터를 떼어내 외부 자본으로 키운다. SK텔레콤은 분할 회사에 KKR과 IMM의 투자를 받기로 했고, 모든 단계가 끝나면 지분은 SK텔레콤 51%, KKR 29%, IMM 20%가 된다.",
+   "date": "2026-08-27",
+   "source": "SK텔레콤",
+   "url": "https://news.sktelecom.com/en/3290",
+   "grade": "회사"
+  }
+ ]
+}
