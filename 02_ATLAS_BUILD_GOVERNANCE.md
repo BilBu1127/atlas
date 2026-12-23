@@ -162,7 +162,7 @@ meta:
 - [ ] 블록 간 엣지 연결 완료 — 모든 산업 노드가 최소 1개의 '다른 섹터' 엣지 보유
       (섬 해소 최종 확인)
 - [ ] 56장 전 카드 BUILT, market_read·선행지표≥2·tier_history 누적 확인
-- [ ] 첫 완성 ATLAS_MAP.html 출력(06 스펙) + 전체 정렬 반영
+- [ ] 첫 완성 지도 출력 + 전체 정렬 반영
 - [ ] `meta.integrity.prior_cards_unchanged` 최종 true
 
 > BUILD 7을 통과하기 전까지 이 지도는 '잠정'이다. 이 문서의 목적은

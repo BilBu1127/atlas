@@ -1,5 +1,31 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=./ATLAS_CONSOLE.html">
-<title>ATLAS · Global Sector Ontology</title><link rel="canonical" href="./ATLAS_CONSOLE.html">
-<style>body{background:#0B1015;color:#8A98A4;font-family:ui-monospace,monospace;display:flex;height:100vh;margin:0;align-items:center;justify-content:center;letter-spacing:.1em}a{color:#46B3AC}</style></head>
-<body>ATLAS 콘솔로 이동 중… <a href="./ATLAS_CONSOLE.html">바로가기</a></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ATLAS</title>
+<meta name="description" content="56개 산업과 400여 기업의 수급 변화를 매주 갱신하는 투자 리서치 지도">
+<meta name="theme-color" content="#0b1213">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1213'/%3E%3Cpath d='M4 25 13 9l5 8 3-5 7 13z' fill='%23ff5a36'/%3E%3C/svg%3E">
+<script>try{const t=localStorage.getItem('atlas-theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..800&display=swap">
+<link rel="stylesheet" href="app/style.css">
+<link rel="preload" href="data/ATLAS_PACK.json" as="fetch" crossorigin>
+<link rel="preload" href="data/market.json" as="fetch" crossorigin>
+</head>
+<body>
+<header id="bar">
+  <a class="mark" href="#/brief" aria-label="ATLAS 홈"><svg viewBox="0 0 32 24" aria-hidden="true"><path d="M1 23 11 4l6 10 4-6 10 15z"/></svg><b>ATLAS</b></a>
+  <nav aria-label="주요 화면"><a href="#/brief">브리프</a><a href="#/console">콘솔</a><a href="#/network">관계망</a><a href="#/flow">흐름</a></nav>
+  <button id="find" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 4 4"/></svg><span>산업·기업 검색</span><kbd>/</kbd></button>
+  <button id="theme" type="button" aria-label="밝기 바꾸기"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="M10 3.5a6.5 6.5 0 0 1 0 13z" class="f"/></svg></button>
+</header>
+<main id="view" tabindex="-1"><p class="boot">지도를 펼치는 중</p></main>
+<aside id="drawer" aria-hidden="true" inert></aside>
+<dialog id="palette" aria-label="검색"><input id="q" type="search" placeholder="산업, 회사, 티커" autocomplete="off" spellcheck="false"><div id="hits" role="listbox"></div></dialog>
+<noscript>ATLAS는 자바스크립트가 필요합니다.</noscript>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>

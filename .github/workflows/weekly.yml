@@ -1,0 +1,73 @@
+name: weekly
+# refresh: 매주 토요일 07:23(한국) 시세·공시를 모아 main에 반영
+# publish: 조사 세션이 올린 "weekly: ..." 커밋을 검사하고 main에 반영
+on:
+  schedule:
+    - cron: "23 22 * * 5"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["data/weekly/**"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: atlas-main
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  refresh:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: 시세와 공시 수집
+        run: |
+          python3 tools/market.py --only prices & a=$!
+          python3 tools/market.py --only filings & b=$!
+          ok=0; wait $a && ok=1; wait $b && ok=1
+          [ $ok = 1 ]
+      - run: python3 tools/publish_week.py --check
+      - name: main에 반영
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "refresh: 시세·공시 $(date -u +%F)"
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
+  publish:
+    if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'weekly:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: data 밖을 건드렸거나 main의 지도가 먼저 바뀌었으면 중단
+        run: |
+          git fetch origin main
+          base=$(git merge-base origin/main "$GITHUB_SHA")
+          if git diff --name-only "$base" "$GITHUB_SHA" | grep -v '^data/'; then echo "::error::data/ 밖의 변경"; exit 1; fi
+          git diff --quiet "$base" origin/main -- data/ATLAS_PACK.json data/weekly || { echo "::error::main의 지도가 먼저 바뀜"; exit 1; }
+      - run: python3 tools/publish_week.py --check
+      - name: main에 반영
+        env:
+          TITLE: ${{ github.event.head_commit.message }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B main origin/main
+          git merge --no-ff --no-commit -s ours "$GITHUB_SHA"
+          git checkout "$GITHUB_SHA" -- data
+          git commit -m "$(printf '%s\n' "$TITLE" | head -1)"
+          git push origin main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
