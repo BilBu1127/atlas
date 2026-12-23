@@ -66,12 +66,14 @@ export function mount(view) {
   view.innerHTML = `<section class="band con"><div class="head"><h1>콘솔</h1><p>산업 ${S.pack.industries.length}개와 기업 ${S.pack.company_nodes.length}개를 조건으로 걸러 봅니다.</p></div>
     <div class="wavebox"><h2>지금 사이클 어디쯤인가</h2><div id="wave"></div></div>
     <div class="ctl"><div class="seg" role="group" aria-label="보기">${[['ind', '산업'], ['co', '기업'], ['dd', '기업 리서치']].map(([k, l]) => `<button type="button" data-mode="${k}">${l}</button>`).join('')}</div>
-      <input id="ctext" type="search" placeholder="이름·티커로 거르기" value="${esc(st.text)}" aria-label="이름이나 티커로 거르기">
+      <input id="ctext" type="search" placeholder="이름·티커로 거르기" value="${esc(st.text)}" aria-label="이름이나 티커로 거르기"><button type="button" class="ghost" id="fold" aria-expanded="false">필터</button>
       <select id="f-sector" aria-label="섹터">${opt([...new Set(S.pack.industries.map(i => i.sector))].map(s => [s, s]), '모든 섹터')}</select><select id="f-tier" aria-label="온도">${opt(TIERS.slice(0, 4).map(t => [t, TIER[t]]), '모든 온도')}</select><select id="f-bal" aria-label="수급">${opt(Object.entries(BAL), '모든 수급')}</select><select id="f-pulse" aria-label="이번 주 변화">${opt(Object.entries(PULSE), '모든 변화')}</select><b id="cnt"></b></div>
     <div class="filters" id="pre" role="group" aria-label="빠른 조건"></div><div class="scroll" id="tb"></div></section>`;
   $$('[data-mode]', view).forEach(b => b.onclick = () => { Object.assign(st, { mode: b.dataset.mode, preset: '', ...(b.dataset.mode === 'dd' ? { sort: 'date', dir: -1 } : { sort: 'tier', dir: 1 }) }); lim = 60; draw(); });
   $('#ctext', view).oninput = e => { st.text = e.target.value; draw(); };
   for (const k of ['sector', 'tier', 'bal', 'pulse']) $(`#f-${k}`, view).onchange = e => { st[k] = e.target.value; draw(); };
+  const fb = $('#fold', view), ctl = $('.ctl', view), cnt = () => { const n = ['sector', 'tier', 'bal', 'pulse'].filter(k => st[k]).length; fb.textContent = n ? `필터 ${n}` : '필터'; }; cnt();
+  fb.onclick = () => fb.setAttribute('aria-expanded', ctl.classList.toggle('open')); ctl.addEventListener('change', cnt);
   const key = e => { if (e.key === 'Enter' && e.target.matches('tr,circle,.stg')) e.target.dispatchEvent(new MouseEvent('click', { bubbles: true })); }; view.addEventListener('keydown', key);
   draw(); let w = innerWidth; const rs = () => { if (innerWidth !== w) { w = innerWidth; wave($('#wave', view)); } }; addEventListener('resize', rs);
   return () => { removeEventListener('resize', rs); view.removeEventListener('keydown', key); };

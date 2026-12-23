@@ -10,7 +10,7 @@ export function mount(view, arg) {
   let sel = null, theme = null, hop = false, play = 0;
   const wide = () => innerWidth > 900;
   const T = new Terrain($('canvas', net), $('.peaks', net), { interactive: true, surface: net, fit: wide() ? 1.45 : .8, cam: { dist: wide() ? 3.35 : 3.5, pitch: .86, yaw: -.12 }, offset: () => wide() ? [.24, -.03] : [0, .24], pick: id => pick(id), hover: id => { if (!sel && !theme) arcs(id ? near(id) : null); },
-    avoid: () => { const a = net.getBoundingClientRect(), b = np.getBoundingClientRect(); return [[b.left - a.left, b.top - a.top, b.right - a.left, b.bottom - a.top], [0, 0, 9999, 62]]; } });
+    avoid: () => { const a = net.getBoundingClientRect(); return [...[np, $('.zoom', net)].map(e => { const b = e.getBoundingClientRect(); return [b.left - a.left, b.top - a.top, b.right - a.left, b.bottom - a.top]; }), [0, 0, 9999, 62]]; } });
   if (T.failed) { net.classList.add('nogl'); }
   const ie = S.pack.edges.filter(e => S.ind[e.from] && S.ind[e.to]);
   const near = id => ie.filter(e => e.from === id || e.to === id);
@@ -38,7 +38,7 @@ export function mount(view, arg) {
     np.innerHTML = `<h1>관계망</h1><p>산업 ${I.length}개를 실제 공급·수요 관계 ${ie.length}개로 이었습니다. 봉우리를 누르면 힘이 어디서 와서 어디로 가는지 보입니다.</p>
       <h3>돈의 방향을 정하는 테마</h3><div class="chips">${S.pack.themes.map(t => `<button type="button" class="chip" data-th="${t.id}">${esc(t.name)}</button>`).join('')}</div>
       <h3>가장 많이 얽힌 산업</h3><div class="corows">${deg.map(([n, i]) => irow(i, `연결 ${n}개`)).join('')}</div>
-      <p class="hint">끌면 회전, Shift를 누르고 끌면 이동, 휠은 확대</p>`;
+      <p class="hint">${matchMedia('(pointer:coarse)').matches ? '한 손가락으로 끌면 회전, 두 손가락으로 벌리면 확대' : '끌면 회전, Shift를 누르고 끌면 이동, 휠은 확대'}</p>`;
     $$('[data-th]', np).forEach(b => b.onclick = () => pickTheme(b.dataset.th)); bindRows();
   }
   function one(id, E) {
