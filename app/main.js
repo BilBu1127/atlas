@@ -49,5 +49,9 @@ const root = document.documentElement, dark = matchMedia('(prefers-color-scheme:
 $('#theme').onclick = () => { const n = (root.dataset.theme || (dark.matches ? 'dark' : 'light')) === 'dark' ? 'light' : 'dark'; root.dataset.theme = n; try { localStorage.setItem('atlas-theme', n); } catch {} dispatchEvent(new Event('atlas-theme')); };
 dark.addEventListener('change', () => dispatchEvent(new Event('atlas-theme')));
 
+// 홈 화면 앱은 며칠씩 켜져 있다. 오래된 채로 다시 열면 새 데이터를 받는다
+const born = Date.now();
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - born > 6 * 36e5) location.reload(); });
+
 try { await load(); addEventListener('hashchange', route); await route(); }
 catch (e) { console.error(e); view.innerHTML = '<div class="boot"><p>지도 데이터를 읽지 못했습니다. 연결을 확인하고 다시 열어 주세요.</p><button type="button" onclick="location.reload()">다시 열기</button></div>'; }

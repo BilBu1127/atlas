@@ -2,14 +2,16 @@
 import { S, $, $$, esc, url, tier, pulse, chg, pct, price, money, day, q, fund, name, spark, band, indLink, src, BAL, CYC, REL, KIND, ZONE, PULSE, TIER, SIX, sixDir, dirOf } from './core.js';
 const el = $('#drawer'); let back = null, trail = [];
 
-export function closeDrawer(now) { if (!el.classList.contains('on')) return; el.classList.remove('on'); el.inert = true; el.setAttribute('aria-hidden', 'true'); trail = []; document.body.classList.remove('has-drawer'); if (!now) back?.focus?.({ preventScroll: true }); dispatchEvent(new Event('atlas-closed')); }
+export function closeDrawer(now) { if (!el.classList.contains('on')) return; el.classList.remove('on'); el.inert = true; el.setAttribute('aria-hidden', 'true'); trail = []; document.body.classList.remove('has-drawer'); if (!now) { back?.focus?.({ preventScroll: true }); const n = history.state?.trail?.length; if (n) history.go(-n); } dispatchEvent(new Event('atlas-closed')); }
+const reopen = k => k[0] === 'i' ? openInd(k.slice(1)) : openCo(k.slice(1));
+addEventListener('popstate', e => { const t = e.state?.trail; if (!t?.length) return closeDrawer(true); trail = [...t]; reopen(trail.at(-1)); });
 function show(html, key) {
   if (!el.classList.contains('on')) back = document.activeElement;
-  if (trail.at(-1) !== key) trail.push(key);
+  if (trail.at(-1) !== key) { trail.push(key); history.pushState({ trail: [...trail] }, ''); }
   el.innerHTML = `<div class="dtop">${trail.length > 1 ? '<button type="button" class="ghost" id="dback">이전</button>' : '<span></span>'}<button type="button" class="ghost" id="dclose">닫기</button></div>${html}`;
   el.inert = false; el.removeAttribute('aria-hidden'); el.classList.add('on'); document.body.classList.add('has-drawer'); el.scrollTop = 0;
   $('#dclose', el).onclick = () => closeDrawer(); const b = $('#dback', el);
-  if (b) b.onclick = () => { trail.pop(); const k = trail.pop(); k[0] === 'i' ? openInd(k.slice(1)) : openCo(k.slice(1)); };
+  if (b) b.onclick = () => history.back();
 }
 const sec = (h, b, open = true) => b ? `<section><h3>${h}</h3>${b}</section>` : '';
 const more = (h, b) => b ? `<details><summary>${h}</summary>${b}</details>` : '';
