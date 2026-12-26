@@ -63,15 +63,6 @@
  ],
  "facts": [
   {
-   "industry": "RLE-02",
-   "kind": "정책",
-   "text": "텍사스 환경당국이 데이터센터를 직접 지원하는 인프라의 허가 발급을 모두 일시 중단했다. 현장 발전 설비도 대기 허가를 받아야 해 납품과 가동이 늦어질 수 있다.",
-   "date": "2026-10-19",
-   "source": "텍사스 환경품질위원회(TCEQ)",
-   "url": "https://www.tceq.texas.gov/downloads/response/tceq-response-gov-abbott-dc-directive.pdf",
-   "grade": "공시"
-  },
-  {
    "industry": "UTL-01",
    "kind": "수요",
    "text": "텍사스 전력망의 데이터센터 영향 조사에 응답한 접속 신청이 약 177GW다. 신청 용량이며 확정 주문이나 가동 용량이 아니다.",
