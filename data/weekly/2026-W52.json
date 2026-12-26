@@ -1,47 +1,47 @@
 {
  "week": "2026-W52",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-24",
  "since": "2026-10-31",
- "published_at": "2026-12-23T07:50:03+00:00",
+ "published_at": "2026-12-26T01:30:45+00:00",
  "lead": {
-  "title": "AI 병목이 칩에서 전기와 기판으로 번졌다",
-  "dek": "미국 최대 전력망은 2029년에 쓸 전기 16.3GW를 구하지 못했고, AI 칩 기판은 2035년치까지 거의 다 팔렸다. 반대편에서는 구리와 리튬, 메모리 현물이 먼저 꺾였다.",
-  "note": "10월 31일 이후 8주치를 한 번에 반영했습니다",
+  "title": "전기는 모자라고 새집은 남는다",
+  "dek": "미국 최대 전력망은 2029년에 쓸 전기 16.3GW를 구하지 못했다. 반대로 새집은 10.1개월 치가 팔리지 않고 쌓였고, 10년물 금리는 5.04%까지 올랐다.",
+  "note": "23일에 낸 52주차 판에 24일까지의 변화를 더해 마감했습니다",
   "stories": [
    {
     "figure": "16.3GW",
     "label": "PJM 2029/30년 전력 부족분",
-    "title": "돈을 내도 살 전기가 없다",
-    "text": "부족분은 직전 경매의 두 배를 넘었다. 전날 아마존은 비스트라 원전 한 곳의 출력을 20년치 통째로 샀다. GE버노바는 내년 말이면 가스터빈이 2032년치까지 매진된다고 본다.",
+    "title": "이르면 2027년 여름 정전 경고",
+    "text": "부족분은 직전 경매의 두 배를 넘었다. PJM은 이르면 2027년 여름 워싱턴 일대에서 통제 정전이 있을 수 있다고 경고했다. 23일에는 외국산 변압기 거래를 심사하는 규칙안까지 나와 장비를 구하기가 더 까다로워질 수 있다.",
     "chain": [
      "UTL-01",
-     "UTL-02",
      "IND-03",
-     "IND-05"
+     "UTL-02",
+     "RLE-02"
     ]
    },
    {
-    "figure": "2035년",
-    "label": "이비덴 AI 기판 예약이 찬 시점",
-    "title": "다음 병목은 기판과 장비다",
-    "text": "TSMC는 고객에게 더 줄 웨이퍼가 없다고 했고, ASML은 2028년까지 수요를 다 맞추지 못한다. 다만 의회를 통과한 AI 칩 수출통제법이 엔비디아의 새 변수로 떠올랐다.",
+    "figure": "7년",
+    "label": "메모리 3사 장기 공급계약의 최장 기간",
+    "title": "칩은 규제로, 메모리는 장기계약으로",
+    "text": "대통령이 AI 칩 수출통제법에 서명하겠다고 밝혔고 중국은 맞대응을 예고했다. 메모리 3사는 공급계약을 최장 7년으로 늘려 물량을 묶었다. 그래도 DDR5 현물은 49달러로 내려 11월 고정거래가 51달러보다 싸졌다.",
     "chain": [
-     "ITC-04",
+     "ITC-01",
      "ITC-03",
-     "ITC-02",
-     "ITC-01"
+     "ITC-05",
+     "ITC-06"
     ]
    },
    {
-    "figure": "−20%",
-    "label": "LME 구리, 52주 고점 대비",
-    "title": "원자재와 현물이 먼저 식었다",
-    "text": "탄산리튬은 석 달 새 30% 넘게 빠졌고 DDR5 현물은 12월에만 16% 내렸다. 연준은 금리를 4.00~4.25%로 올렸고 10년물은 다시 5%를 넘었다.",
+    "figure": "10.1개월",
+    "label": "미국 새집 재고, 11월",
+    "title": "금리 5%에 집이 먼저 멈췄다",
+    "text": "11월 신규주택 판매는 연율 56만 2천 채로 2022년 9월 이후 가장 적다. KB홈 주문은 24% 줄었고 모기지 금리는 7.21%로 다시 올랐다. 새집이 줄면 건축자재와 가전 수요도 뒤따라 식는다.",
     "chain": [
-     "MAT-02",
-     "MAT-06",
-     "ITC-05",
-     "RLE-03"
+     "RLE-03",
+     "MAT-04",
+     "DIS-05",
+     "FIN-01"
     ]
    }
   ]
@@ -57,10 +57,10 @@
   },
   {
    "label": "미 10년물 금리",
-   "value": "5.02%",
-   "prev": "12월 15일 4.84%",
-   "text": "일주일 만에 0.18%p 올라 다시 5%를 넘었다. 주택·은행·고평가 성장주에 부담이다.",
-   "date": "2026-12-22",
+   "value": "5.04%",
+   "prev": "12월 22일 5.02%",
+   "text": "이틀 연속 0.01%p씩 올라 5%대를 지켰다. 12월 15일 4.84%보다 0.20%p 높다. 주택·은행·고평가 성장주에 부담이다.",
+   "date": "2026-12-24",
    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
   },
   {
@@ -73,70 +73,78 @@
   },
   {
    "label": "국제유가(Brent)",
-   "value": "$93.90",
-   "prev": "전일 $90.61",
-   "text": "하루 3.6% 올랐다. WTI는 $84.34다. 5거래일 동안 Brent가 약 13% 뛰어 물가 부담이 되살아났다.",
-   "date": "2026-12-22",
-   "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-22"
+   "value": "$90.80",
+   "prev": "12월 22일 $93.90",
+   "text": "23일 트럼프가 이란을 당장 공격할 계획이 없다고 말해 3.5% 내린 뒤 24일 0.2% 올랐다. WTI는 $80.93다. 두 유종 모두 2월물 기준이다.",
+   "date": "2026-12-24",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/24/oil-ends-christmas-week-lower-amid"
   },
   {
    "label": "호르무즈 해협 유조선 공격",
-   "value": "하루 4척 추가 화재",
-   "prev": "12월 17일 하루 최소 8척 피격",
-   "text": "공격이 오만·UAE 인근 환적 해역과 홍해로 번졌다. 원유 운송 차질이 유가와 물가를 다시 밀어 올린다.",
-   "date": "2026-12-22",
-   "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-22"
+   "value": "하루 최소 2척 추가 피격",
+   "prev": "12월 22일 하루 4척 추가 화재",
+   "text": "오만 앞바다와 해협 출구에서 유조선이 또 공격받았다. 다만 해협 통과 물량은 하루 1,190만 배럴로 전쟁 전의 약 70%를 유지했다.",
+   "date": "2026-12-24",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
   }
  ],
  "industries": [
   {
    "id": "ENE-01",
-   "pulse": "UP",
-   "headline": "유조선 피격에 브렌트 일주일 새 10달러 반등",
-   "summary": "공급 과잉 우려로 12/15 브렌트가 배럴당 83달러까지 밀렸다가, 호르무즈 유조선 피격이 이어지며 93달러대로 되돌아왔다. 미국 시추기는 612기로 2024년 4월 이후 가장 많다. 유가가 9월보다 낮아도 시추는 늘고 있다.",
+   "pulse": "FLAT",
+   "headline": "공격은 번졌지만 브렌트 90달러대로 후퇴",
+   "summary": "12/22 93.90달러까지 뛴 브렌트가 90.80달러로 내려왔다. 미국이 당장 이란을 칠 계획은 없다고 하면서다. 유조선 공격은 이라크 바스라 앞바다까지 번졌고 호르무즈 통과 선박은 한 주 새 41% 줄었다. 시추기는 614기로 늘었지만 셰일 완결 작업팀은 4주째 줄었다.",
    "so_what": "전쟁 프리미엄과 2027년 과잉 전망이 맞선다. 유가보다 시추기 수와 2027년 서비스 매출 전망이 더 믿을 신호다.",
    "facts": [
     {
-     "text": "12/22 브렌트는 장중 배럴당 93.44달러로 일주일 전보다 10달러 넘게 올랐다. 미국 비축유(SPR)는 2억 5,940만 배럴로 줄었다.",
-     "date": "2026-12-22",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
-     "source": "OilPrice/API"
+     "text": "브렌트가 12/24 배럴당 90.80달러로 마감해 한 주 상승률이 0.9%에 그쳤다. 미국 원유 재고는 80만 배럴 늘어난 4억 2,330만 배럴이다.",
+     "date": "2026-12-24",
+     "url": "https://thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks",
+     "source": "The National"
     },
     {
-     "text": "이란이 24시간 동안 유조선 최소 8척을 공격했다. 그래도 걸프 원유 수출은 전쟁 전의 73% 수준까지 회복됐다.",
-     "date": "2026-12-17",
-     "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-g7-settles-usd-297-higher-at-usd-8091bbl-brent-g7-settles-usd-348-higher-at-usd-8966bbl",
-     "source": "Newsquawk/Kpler"
+     "text": "12/22까지 7일간 호르무즈 통과 물량은 하루 1,190만 배럴로 전쟁 전(1,710만)의 약 70%다. 카타르 LNG선도 공격받았다.",
+     "date": "2026-12-25",
+     "url": "https://thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks",
+     "source": "The National/Kpler"
     },
     {
-     "text": "미국 석유·가스 시추기가 612기로 4기 늘었다. 1년 전보다 70기(13%) 많고 2024년 4월 이후 최대다.",
-     "date": "2026-12-18",
-     "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/",
-     "source": "Baker Hughes/Reuters"
+     "text": "이라크 바스라 앞바다에서 유조선 3척이 드론 공격을 받았다. 보안 당국자는 수출이 멈췄다고 했지만 석유부는 계속된다고 밝혔다.",
+     "date": "2026-12-23",
+     "url": "https://aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+     "source": "Al Jazeera"
     },
     {
-     "text": "OPEC+는 현 생산 목표를 유지했고, 이라크의 반발로 2027년 생산 기준 결정은 6월 회의로 미뤘다.",
-     "date": "2026-11-30",
-     "url": "https://www.businesstoday.com.my/2026/11/30/iraq-dispute-derails-opec-production-review-delays-2027-decisions/",
-     "source": "Business Today"
+     "text": "미국 시추기가 614기로 1년 전보다 69기 많다. 반면 셰일 완결 작업팀은 174개로 한 주 새 7개, 4주 연속 줄었다.",
+     "date": "2026-12-23",
+     "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+     "source": "OilPrice/Baker Hughes"
     }
    ],
    "indicators": [
     {
      "name": "브렌트유",
-     "value": "배럴당 93.4달러(장중)",
-     "prev": "12/15 종가 83.17달러",
-     "dir": "up",
-     "as_of": "2026-12-22",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html"
+     "value": "배럴당 90.80달러(종가)",
+     "prev": "12/22 93.90달러, 12/15 83.17달러",
+     "dir": "down",
+     "as_of": "2026-12-24",
+     "url": "https://thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks"
     },
     {
      "name": "미국 시추기 수",
-     "value": "612기",
-     "prev": "전주 608기, 전년 542기",
+     "value": "614기",
+     "prev": "전주 612기, 전년 545기",
      "dir": "up",
-     "as_of": "2026-12-18",
-     "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/"
+     "as_of": "2026-12-23",
+     "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html"
+    },
+    {
+     "name": "호르무즈 통과 선박(지난주)",
+     "value": "126척",
+     "prev": "그 전주 215척",
+     "dir": "down",
+     "as_of": "2026-12-24",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
     }
    ],
    "next": [
@@ -155,10 +163,10 @@
     "action": "KEEP",
     "to": "NEUTRAL",
     "evidence": [
-     "시추기 612기로 증가",
-     "2027년 공급 과잉 전망 지속"
+     "시추기 614기로 증가, 완결 작업팀은 4주 연속 감소",
+     "공격 확산에도 브렌트 90달러대로 후퇴"
     ],
-    "reason": "가격 반등이 피격 뉴스에 기대고 있어 업황 개선으로 단정하기 이르다."
+    "reason": "가격이 피격 뉴스에 따라 오르내려 업황 개선으로 단정하기 이르다."
    }
   },
   {
@@ -185,6 +193,12 @@
      "date": "2026-11-03",
      "url": "https://www.ogj.com/pipelines-transportation/pipelines/news/55416439/energy-transfer-takes-fid-on-south-mississippi-pipeline-project-reports-19-earnings-jump",
      "source": "Oil & Gas Journal"
+    },
+    {
+     "text": "에너지트랜스퍼가 멈춰 둔 레이크찰스 LNG를 피닉스와 되살리기로 했다. 서텍사스에서 잇는 약 600마일 가스관을 새로 짓는 구상이다.",
+     "date": "2026-12-20",
+     "url": "https://finance.yahoo.com/energy/articles/energy-transfer-et-revives-lake-170723625.html",
+     "source": "Yahoo Finance"
     }
    ],
    "indicators": [
@@ -203,6 +217,14 @@
      "dir": "up",
      "as_of": "2026-12-17",
      "url": "https://aga.org/research-policy/resource-library/natural-gas-market-indicators-december-17-2026/"
+    },
+    {
+     "name": "미국 가스 저장량",
+     "value": "3조 6,550억 입방피트",
+     "prev": "전주 대비 -1,010억, 5년 평균보다 6.6% 많음",
+     "dir": "down",
+     "as_of": "2026-12-18",
+     "url": "https://ir.eia.gov/ngs/ngs.html"
     }
    ],
    "next": [
@@ -226,9 +248,9 @@
   {
    "id": "ENE-03",
    "pulse": "DOWN",
-   "headline": "정제마진 정점 통과, 디젤만 버틴다",
-   "summary": "정유사가 1년 내내 가동률을 한계까지 올리면서 휘발유가 남기 시작했다. 미국 정제마진은 9월 최고치 72달러에서 11월 하순 41달러로 내려왔다. 러시아 정유 설비가 절반만 돌아 디젤 마진은 여전히 높다.",
-   "so_what": "마진이 정점을 지났다. 디젤 비중이 높은 정유사와 휘발유 비중이 높은 정유사의 이익 차이가 벌어질 때다.",
+   "headline": "정유 가동률 98.2%, 디젤값도 식기 시작",
+   "summary": "미국 정제마진은 9월 최고 72달러에서 11월 하순 41달러로 내려왔다. 그런데도 정유사는 가동률을 98.2%로 다시 올렸고 휘발유와 디젤 재고가 함께 늘었다. 러시아 설비가 절반만 돌아 디젤은 여전히 빠듯하지만, 난방유값은 한 달 새 13.5% 내렸다.",
+   "so_what": "마진 정점을 지난 뒤 공급이 더 늘고 있다. 디젤 재고가 5년 평균을 회복하면 남은 버팀목도 약해진다.",
    "facts": [
     {
      "text": "미국 정제마진이 9월 사상 최고 72달러에서 약 41달러로, 디젤 마진은 118달러에서 약 80달러로 내려왔다.",
@@ -249,10 +271,10 @@
      "source": "OilPrice/Reuters"
     },
     {
-     "text": "미국 정유 가동률은 96.9%로 0.8%포인트 내렸고, 휘발유 재고는 310만 배럴 늘어 예상(210만)을 웃돌았다.",
-     "date": "2026-12-16",
-     "url": "https://boereport.com/2026/12/16/us-crude-stocks-fall-gasoline-and-distillate-inventories-rise-eia-says-5/",
-     "source": "EIA/Reuters"
+     "text": "한 주 새 미국 휘발유 재고는 90만 배럴, 디젤·난방유는 170만 배럴 늘었다. 디젤·난방유는 아직 5년 평균보다 3% 적다.",
+     "date": "2026-12-23",
+     "url": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
+     "source": "OilPrice/EIA"
     }
    ],
    "indicators": [
@@ -266,19 +288,19 @@
     },
     {
      "name": "미국 정유 가동률",
-     "value": "96.9%",
-     "prev": "전주 97.7%",
-     "dir": "down",
-     "as_of": "2026-12-11",
-     "url": "https://boereport.com/2026/12/16/us-crude-stocks-fall-gasoline-and-distillate-inventories-rise-eia-says-5/"
+     "value": "98.2%",
+     "prev": "전주 96.9%",
+     "dir": "up",
+     "as_of": "2026-12-18",
+     "url": "https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_nus_w.htm"
     },
     {
-     "name": "미국 디젤·난방유 재고",
-     "value": "1억 1,330만 배럴",
-     "prev": "전주 대비 +60만 배럴",
-     "dir": "up",
-     "as_of": "2026-12-11",
-     "url": "https://boereport.com/2026/12/16/us-crude-stocks-fall-gasoline-and-distillate-inventories-rise-eia-says-5/"
+     "name": "난방유 가격(디젤과 같은 계열)",
+     "value": "갤런당 3.16달러",
+     "prev": "한 달 전 대비 -13.5%, 전년 대비 +50%",
+     "dir": "down",
+     "as_of": "2026-12-24",
+     "url": "https://tradingeconomics.com/commodity/heating-oil"
     }
    ],
    "next": [
@@ -294,50 +316,51 @@
     "to": "WARM",
     "evidence": [
      "정제마진 9월 대비 약 43% 하락",
-     "러시아 정유 설비 절반 가동 중단"
+     "러시아 정유 설비 절반 가동 중단",
+     "미국 가동률 98.2%로 상승"
     ],
-    "reason": "마진은 꺾였지만 디젤 공급 부족이 남아 한 단계 내리기는 이르다."
+    "reason": "마진은 꺾였지만 디젤 재고가 아직 평균보다 적어 한 단계 내리기는 이르다."
    }
   },
   {
    "id": "ENE-04",
    "pulse": "UP",
-   "headline": "미국 LNG 증설 재개, 유럽 가스값은 하락",
-   "summary": "미국 LNG가 기록적으로 유럽에 몰리며 유럽 가스값(TTF)이 8월 말 이후 최저로 내려왔다. 그래도 카타르 물량이 막혀 1년 전의 두 배가 넘는다. 셰니어와 넥스트디케이드는 새 증설 계약을 잡았다.",
+   "headline": "아시아는 20년 계약, 유럽 가스값은 6주째 하락",
+   "summary": "유럽 가스값(TTF)이 LNG 대량 유입과 온화한 날씨로 64.75유로까지 내려왔다. 그래도 1년 전의 두 배가 넘고 저장률은 55%를 밑돈다. 벤처글로벌은 12/15 이후 아시아 구매자 세 곳과 20년 계약을 맺었고, 호주 스카버러는 첫 물량을 실어 보냈다.",
    "so_what": "수출 터미널은 장기 계약으로 돈을 벌어 현물가 하락의 충격이 작다. 문제는 2028년 이후 공급이 한꺼번에 느는 것이다.",
    "facts": [
     {
-     "text": "셰니어가 사빈패스 1단계 증설(연 650만~700만 톤)을 최종 투자 결정하고 벡텔에 착공을 지시했다.",
-     "date": "2026-11-30",
-     "url": "https://www.ogj.com/pipelines-transportation/lng/news/55421936/cheniere-takes-fid-on-phase-1-of-sabine-pass-lng-expansion",
+     "text": "벤처글로벌이 일본 마루베니와 연 100만 톤, 20년 계약을 맺었다. 페트로차이나·태국 PTT에 이어 12/15 이후 세 번째다.",
+     "date": "2026-12-23",
+     "url": "https://mugglehead.com/venture-global-marubeni-20-year-lng-sales-purchase-agreement/",
+     "source": "Mugglehead"
+    },
+    {
+     "text": "우드사이드가 호주 스카버러의 첫 LNG를 일본으로 보냈다. 생산능력은 연 최대 800만 톤이다.",
+     "date": "2026-12-23",
+     "url": "https://www.ogj.com/pipelines-transportation/lng/news/55427022/woodside-ships-first-lng-cargo-from-scarborough-project",
      "source": "Oil & Gas Journal"
+    },
+    {
+     "text": "유럽 가스값이 한 주 약 7% 내려 6주 연속 하락했다. 2023년 6월 이후 가장 긴 하락이다. EU 저장률은 55%를 밑돈다.",
+     "date": "2026-12-25",
+     "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+     "source": "Trading Economics"
     },
     {
      "text": "토탈에너지스가 리오그란데 6호기와 2단계의 지분 25%와 물량 25%를 맡고, 넥스트디케이드 주식 1.21억 달러어치를 산다.",
      "date": "2026-12-18",
      "url": "https://www.ogj.com/pipelines-transportation/lng/news/55426118/nextdecade-totalenergies-to-jointly-develop-new-lng-trains-in-texas",
      "source": "Oil & Gas Journal"
-    },
-    {
-     "text": "유럽의 12월 LNG 수입은 1,300만 톤으로 사상 최대, 전년보다 30% 많을 전망이다.",
-     "date": "2026-12-21",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
-     "source": "OilPrice/Kpler"
-    },
-    {
-     "text": "유럽 가스값이 월요일 7% 급락한 뒤 68.88유로에 머물렀다. EU 저장률은 55.5%로 낮다.",
-     "date": "2026-12-22",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-US-LNG-Floods-In.html",
-     "source": "OilPrice"
     }
    ],
    "indicators": [
     {
      "name": "유럽 가스값(TTF)",
-     "value": "MWh당 70.3유로",
-     "prev": "한 달 전 대비 -23%",
+     "value": "MWh당 64.75유로",
+     "prev": "12/23 70.3유로, 한 달 전 대비 -26%",
      "dir": "down",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-25",
      "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
     },
     {
@@ -359,6 +382,10 @@
    ],
    "next": [
     {
+     "date": "2027-01-01",
+     "what": "EU, 남은 러시아산 LNG 수입 금지 시행"
+    },
+    {
      "date": "2027-03",
      "what": "토탈에너지스–넥스트디케이드 거래 종결 목표(1분기)"
     }
@@ -369,22 +396,22 @@
     "action": "KEEP",
     "to": "WARM",
     "evidence": [
-     "원료가스 물량 +14.3%",
-     "TTF 8월 말 이후 최저"
+     "벤처글로벌 20년 계약 3건, 연 300만 톤",
+     "TTF 6주 연속 하락"
     ],
-    "reason": "물량과 증설은 강하지만 현물 가격이 꺾여 상향 근거가 엇갈린다."
+    "reason": "장기 계약은 늘지만 현물 가격이 계속 내려 상향 근거가 엇갈린다."
    }
   },
   {
    "id": "ENE-05",
    "pulse": "UP",
-   "headline": "발전용 석탄 160달러, 3년 만의 최고권",
-   "summary": "LNG가 비싸지자 아시아가 석탄 발전을 늘렸고 중국 북부 항구 재고는 수년 만의 최저로 줄었다. 국제에너지기구(IEA)는 올해 세계 석탄 수요를 사상 최대로 봤다. 다만 미국 내 수요는 가스에 밀려 8% 줄어든다.",
+   "headline": "발전용 석탄 157달러, 3년 만의 최고권 유지",
+   "summary": "LNG가 비싸지자 아시아가 석탄 발전을 늘렸고 중국 북부 항구 재고도 줄었다. 가격은 161달러에서 157달러로 소폭 내렸다. 국제에너지기구(IEA)는 올해 세계 수요를 사상 최대로 봤지만 미국 수요는 8% 준다. 미국은 수입 무연탄에 100% 관세를 매긴다.",
    "so_what": "수출탄 비중이 큰 회사와 미국 내수 발전용 회사의 실적이 갈린다. 호르무즈가 정상화되면 가장 먼저 되돌려질 가격이다.",
    "facts": [
     {
-     "text": "발전용 석탄이 톤당 161.05달러로 1년 전보다 52% 올랐다. 중국 북부 항구 재고는 일주일 새 7.4% 줄었다.",
-     "date": "2026-12-22",
+     "text": "발전용 석탄이 톤당 157.25달러로 1년 전보다 44% 높다. 아시아 겨울 수요와 중국 항구 재고 감소가 가격을 받친다.",
+     "date": "2026-12-24",
      "url": "https://tradingeconomics.com/commodity/coal",
      "source": "Trading Economics"
     },
@@ -401,27 +428,27 @@
      "source": "미국 에너지부"
     },
     {
-     "text": "2026년 말 닫을 예정이던 테네시 컴벌랜드 1호기에도 비상 가동 명령이 내려졌다.",
-     "date": "2026-12-15",
-     "url": "https://www.energy.gov/node/4861924",
-     "source": "미국 에너지부"
+     "text": "미국이 수입 무연탄에 100% 관세를 1월 11일부터 매긴다. 한국·일본·대만·EU산은 15%, 영국산은 10%다.",
+     "date": "2026-12-21",
+     "url": "https://whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
+     "source": "백악관"
     }
    ],
    "indicators": [
     {
      "name": "발전용 석탄 가격",
-     "value": "톤당 161달러",
-     "prev": "한 달 전 대비 +9.3%",
-     "dir": "up",
-     "as_of": "2026-12-22",
+     "value": "톤당 157달러",
+     "prev": "12/22 161달러, 한 달 전 대비 +6.7%",
+     "dir": "down",
+     "as_of": "2026-12-24",
      "url": "https://tradingeconomics.com/commodity/coal"
     },
     {
      "name": "원료탄(제철용) 가격",
      "value": "톤당 255달러",
-     "prev": "전년 대비 +18%",
-     "dir": "up",
-     "as_of": "2026-12-21",
+     "prev": "전년 대비 +17%",
+     "dir": "flat",
+     "as_of": "2026-12-24",
      "url": "https://tradingeconomics.com/commodity/coking-coal"
     },
     {
@@ -435,6 +462,10 @@
    ],
    "next": [
     {
+     "date": "2027-01-11",
+     "what": "미국 수입 무연탄 100% 관세 시행"
+    },
+    {
      "date": "2027-03",
      "what": "컴벌랜드·인디애나 석탄발전소 비상 가동 명령 만료"
     }
@@ -442,14 +473,13 @@
    "balance": "BALANCED",
    "cycle_stage": "RECOVERY",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "NEUTRAL",
     "evidence": [
-     "발전용 석탄 톤당 161달러, 전년 대비 +52%",
-     "IEA, 2026년 수요 사상 최대 89억 톤",
-     "워리어 3분기 판매량 +48%"
+     "발전용 석탄 톤당 157달러, 전년 대비 +44%",
+     "IEA, 2026년 수요 사상 최대 89억 톤"
     ],
-    "reason": "가격·수요·기업 판매량이 함께 좋아져 '차가움'은 맞지 않는다. 다만 전쟁이 만든 수요라 중립까지만 올린다."
+    "reason": "가격과 수요는 좋지만 전쟁이 만든 수요라 중립을 유지한다."
    }
   },
   {
@@ -476,6 +506,12 @@
      "date": "2026-12-16",
      "url": "https://www.webull.com/news/16105449888433152",
      "source": "Steel Dynamics"
+    },
+    {
+     "text": "12/19까지 한 주 미국 조강 생산은 183.3만 쇼트톤으로 전주보다 0.7% 줄었지만 1년 전보다 6.5% 많다. 가동률은 79.4%다.",
+     "date": "2026-12-22",
+     "url": "https://www.steelorbis.com/steel-news/latest-news/us-raw-steel-production-decreases-by-07-percent-week-51-2026-1499567.htm",
+     "source": "미국철강협회/SteelOrbis"
     }
    ],
    "indicators": [
@@ -505,95 +541,95 @@
    "balance": "BALANCED",
    "cycle_stage": "EXPANSION",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "WARM",
     "evidence": [
      "뉴코 22주 연속 가격 인상",
      "뉴코 4분기 이익 전분기 대비 약 16% 증가 안내",
      "스틸다이내믹스 가공 수주잔고 +65%"
     ],
-    "reason": "가격·이익 전망·수주잔고가 서로 다른 회사에서 동시에 좋아졌다."
+    "reason": "가격·이익 전망·수주잔고가 함께 좋은 흐름이 그대로다. 온도를 바꿀 새 근거는 없다."
    }
   },
   {
    "id": "MAT-02",
-   "pulse": "DOWN",
-   "headline": "구리 고점 대비 20% 하락, 금도 약세",
-   "summary": "구리는 11월에만 약 15% 떨어져 2011년 이후 최악의 달을 보냈고 12/15 1년 최저를 찍었다. 금리 인상과 강달러, AI 투자 의구심, 미국 창고에 쌓인 재고가 겹쳤다. 다만 광석은 여전히 모자라 제련 수수료가 사상 최저다.",
-   "so_what": "광석은 부족하고 정제 금속은 미국에 쌓여 있다. 광산주는 구리값 하락이 실적에 처음 반영되는 분기를 맞는다.",
+   "pulse": "FLAT",
+   "headline": "칠레 광산 폐쇄 연장에 구리 반등, 알루미늄은 15개월 최저",
+   "summary": "구리는 칠레 로스브론세스 광산 폐쇄 연장과 중국 재고 감소로 1만 2천 달러 부근까지 올랐지만 9월 고점보다는 약 20% 낮다. 알루미늄은 공급 과잉 우려로 15개월 최저다. 미중 휴전은 7월 10일로 연장됐지만 희토류 통제 유예도 함께 늘었는지는 공고가 없다.",
+   "so_what": "중국은 구리가 모자라고 미국 창고엔 쌓여 있다. 정제구리 관세가 무산되면 미국 재고가 풀려 값을 누를 수 있다.",
    "facts": [
     {
-     "text": "LME 3개월물 구리가 11,490.5달러로 1년 최저를 찍었다. 강달러와 AI 수요 우려, 미국 재고 증가 탓이다.",
-     "date": "2026-12-15",
-     "url": "https://www.zawya.com/en/business/copper-hits-one-year-low-on-dollar-strength-ai-demand-worries-2945548",
-     "source": "Reuters/Zawya"
+     "text": "앵글로아메리칸이 칠레 로스브론세스 구리 광산 가동 중단을 12/24부터 15영업일 더 이어간다. 이 광산은 2025년 구리 16.5만 톤을 생산했다.",
+     "date": "2026-12-24",
+     "url": "https://www.angloamerican.com/media/press-releases/2026/24-12-2026",
+     "source": "Anglo American"
     },
     {
-     "text": "구리는 11월 한 달 15.7% 떨어졌다. 반면 중국 제련 수수료는 톤당 -247.2달러로 사상 최저까지 갔다.",
-     "date": "2026-12-01",
-     "url": "https://investingnews.com/copper-worst-month-since-2011/",
-     "source": "Investing News Network"
+     "text": "중국 주요 지역 구리 재고가 한 주 새 2.42만 톤 줄어 5만 톤을 밑돌았다. 1년 전에는 19만 톤이 넘었다.",
+     "date": "2026-12-25",
+     "url": "https://news.metal.com/newscontent/ZA26BAIXKVK6VQ3PUAQOL2BS7DRSPQZPIOAGYAI-weaker-us-dollar-and-low-inventory-support-copper-prices-to-consolidate-on-a-strong-note-smm-copper-morning-comment",
+     "source": "Shanghai Metals Market"
     },
     {
-     "text": "금은 온스당 3,600달러 부근으로 15개월 최저권이다. 1월 사상 최고 5,608달러에서 크게 내려왔고 추가 금리 인상 우려가 크다.",
+     "text": "미중이 1월 10일 끝날 무역 휴전을 7월 10일까지 연장했다. 직전에는 중국이 미국 AI 칩 통제법에 맞서 희토류 수출 금지까지 검토한다는 보도가 나왔다.",
+     "date": "2026-12-24",
+     "url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+     "source": "Asia Times(로이터 인용)"
+    },
+    {
+     "text": "LME 3개월물 알루미늄이 장중 톤당 2,634.5달러로 약 15개월 만에 가장 낮았다. 약한 수요와 인도네시아 증산 우려 탓이다.",
      "date": "2026-12-23",
-     "url": "https://tradingeconomics.com/commodity/gold",
-     "source": "Trading Economics"
-    },
-    {
-     "text": "중국이 희토류·배터리 수출통제 유예를 2027년 1월 10일까지 두 달만 연장했다.",
-     "date": "2026-11-09",
-     "url": "https://source.benchmarkminerals.com/article/china-extends-pause-on-rare-earth-and-battery-export-controls-until-2027",
-     "source": "Benchmark Mineral Intelligence"
+     "url": "https://zawya.com/en/business/aluminium-slumps-to-nearly-15-month-low-as-surplus-looms-3152925",
+     "source": "Zawya"
     }
    ],
    "indicators": [
     {
      "name": "LME 구리 현물",
-     "value": "톤당 11,858달러",
-     "prev": "52주 최고 14,850달러",
+     "value": "톤당 11,946달러",
+     "prev": "12/22 11,858달러",
+     "dir": "up",
+     "as_of": "2026-12-24",
+     "url": "https://meltvalue.com/lme-prices"
+    },
+    {
+     "name": "LME 알루미늄 현물",
+     "value": "톤당 2,657달러",
+     "prev": "12/22 2,780달러",
      "dir": "down",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-24",
      "url": "https://meltvalue.com/lme-prices"
     },
     {
      "name": "금 현물",
-     "value": "온스당 3,600달러",
-     "prev": "전일 대비 -0.5%",
-     "dir": "down",
-     "as_of": "2026-12-22",
-     "url": "https://metalcharts.org/market-report/2026-12-22"
-    },
-    {
-     "name": "LME 알루미늄 현물",
-     "value": "톤당 2,780달러",
-     "prev": "12/14 3,071달러",
-     "dir": "down",
-     "as_of": "2026-12-22",
-     "url": "https://meltvalue.com/lme-prices"
+     "value": "온스당 3,639달러",
+     "prev": "12/22 3,600달러",
+     "dir": "up",
+     "as_of": "2026-12-24",
+     "url": "https://tradingeconomics.com/commodity/gold"
     }
    ],
    "next": [
     {
-     "date": "2027-01-10",
-     "what": "중국 희토류·배터리 수출통제 유예 만료"
+     "date": "2027-01-01",
+     "what": "정제구리 15% 관세 권고안의 시작일. 결정은 아직 발표되지 않았다"
     },
     {
-     "date": "2027-01",
-     "what": "미국 정제구리 15% 관세안 결정 여부"
+     "date": "2027-01-10",
+     "what": "중국 희토류·배터리 수출통제 유예 만료, 추가 연장 공고 여부"
     }
    ],
    "balance": "BALANCED",
    "cycle_stage": "DOWNTURN",
    "tier_call": {
-    "action": "DOWN",
+    "action": "KEEP",
     "to": "WARM",
     "evidence": [
-     "LME 구리 52주 최고 대비 20% 하락",
-     "LME 재고가 6월 이후 최대(12/1 35.2만 톤)",
-     "금 15개월 최저권"
+     "로스브론세스 폐쇄 연장·중국 구리 재고 5만 톤 미만",
+     "LME 알루미늄 15개월 최저",
+     "구리 9월 고점 대비 약 20% 하락"
     ],
-    "reason": "가격과 재고가 함께 나빠졌다. 광석 부족과 희토류 통제가 남아 한 단계만 내린다."
+    "reason": "구리 공급은 빡빡해졌지만 알루미늄 약세와 희토류 정책 불확실성이 맞서 온도를 유지한다."
    }
   },
   {
@@ -603,6 +639,12 @@
    "summary": "중동 전쟁으로 아시아·유럽의 원료값이 뛰자 값싼 에탄을 쓰는 미국 화학사가 이득을 봤다. 다우의 3분기 영업이익은 1년 전의 약 5배다. 다만 10월부터 에탄값도 급등해 마진 일부가 깎이고 있다.",
    "so_what": "구조적 과잉이 풀린 게 아니라 원가 격차가 벌어졌다. 에탄값과 호르무즈 정상화 속도가 이익의 수명을 정한다.",
    "facts": [
+    {
+     "text": "라이온델바젤 텍사스 채널뷰 공장 화재로 에틸렌 설비 1기가 멈췄다. 미국 에틸렌 현물은 파운드당 30센트에서 33센트로 올랐다.",
+     "date": "2026-12-16",
+     "url": "https://www.chemicalprocessing.com/industrynews/news/55426365/lyondellbasell-investigates-fire-at-channelview-chemical-plant",
+     "source": "Chemical Processing"
+    },
     {
      "text": "다우의 3분기 조정 영업이익이 8.87억 달러로 1년 전보다 7.07억 달러 늘었다. 판매가격은 14% 올랐다.",
      "date": "2026-10-22",
@@ -625,10 +667,10 @@
    "indicators": [
     {
      "name": "중국 폴리에틸렌 선물",
-     "value": "톤당 8,880위안",
-     "prev": "전년 대비 +42%",
-     "dir": "up",
-     "as_of": "2026-12-22",
+     "value": "톤당 8,228위안",
+     "prev": "12/22 8,880위안, 전년 대비 +31%",
+     "dir": "down",
+     "as_of": "2026-12-25",
      "url": "https://tradingeconomics.com/commodity/polyethylene"
     },
     {
@@ -649,22 +691,34 @@
    "balance": "BALANCED",
    "cycle_stage": "RECOVERY",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "NEUTRAL",
     "evidence": [
      "다우 3분기 영업이익 1.80억→8.87억 달러",
-     "중국 폴리에틸렌 선물 전년 대비 +42%"
+     "중국 폴리에틸렌 선물 전년 대비 +31%"
     ],
-    "reason": "이익과 제품값이 함께 회복돼 '차가움'에서 벗어났다. 원료비 상승이 남아 중립까지만 올린다."
+    "reason": "이익과 제품값은 1년 전보다 높지만 원료비 상승이 남아 중립을 유지한다."
    }
   },
   {
    "id": "MAT-04",
    "pulse": "DOWN",
-   "headline": "미국 주택 허가 2020년 4월 이후 최저",
-   "summary": "모기지 금리가 7%를 넘으면서 주택 착공이 얼어붙었다. 데이터센터와 인프라가 골재 수요를 받치지만 유기적 물량은 줄고 있다. 벌컨은 가격을 5% 올렸지만 디젤 등 원가가 7% 올라 더 빨랐다.",
+   "headline": "미국 새집 판매 4년여 만에 최저, 재고 10개월 치",
+   "summary": "모기지 금리가 7%를 넘으면서 착공에 이어 새집 판매도 1년 전보다 26% 줄었다. 팔리지 않은 집이 쌓여 건설사가 새로 지을 이유가 약해졌다. 데이터센터와 인프라가 골재 수요를 받치지만, 벌컨은 가격을 5% 올리고도 원가가 7% 늘었다.",
    "so_what": "골재사의 가격 인상력은 살아 있다. 이제는 물량 감소와 연료비를 가격이 계속 이길 수 있는지가 관건이다.",
    "facts": [
+    {
+     "text": "11월 새집 판매가 연 56.2만 채로 1년 전보다 25.8% 줄었다. 재고는 10.1개월 치로 10월 8.9개월보다 늘었다.",
+     "date": "2026-12-23",
+     "url": "https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+     "source": "미국 인구조사국"
+    },
+    {
+     "text": "11월 새집 판매는 2022년 9월 이후 최저다. 10월 판매도 70.1만 채에서 63.2만 채로 크게 낮춰 잡혔다.",
+     "date": "2026-12-23",
+     "url": "https://wgtjradio.com/new-home-sales-drop-to-more-than-four-year-low/",
+     "source": "WGTJ(인구조사국 인용)"
+    },
     {
      "text": "11월 주택 착공이 연 119.1만 채로 7.1% 줄었다. 건축 허가는 2020년 4월 이후 가장 적다.",
      "date": "2026-12-17",
@@ -672,25 +726,21 @@
      "source": "미국 인구조사국/StockAnalysis"
     },
     {
-     "text": "단독주택 착공은 78.6만 채로 2020년 5월 이후 최저다. 1년 전보다 15.4% 적다.",
-     "date": "2026-12-17",
-     "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist",
-     "source": "전미주택건설협회"
-    },
-    {
      "text": "벌컨의 3분기 골재 출하가 3% 줄었다. 같은 조건 가격은 5% 올랐지만 톤당 현금원가가 7% 늘었다.",
      "date": "2026-10-29",
      "url": "https://www.morningstar.com/news/pr-newswire/20261029cl83412/vulcan-reports-third-quarter-2026-results",
      "source": "Vulcan Materials"
-    },
-    {
-     "text": "마틴마리에타의 3분기 출하는 인수 효과로 15.9% 늘었지만, 인수를 뺀 물량은 소폭 감소했다.",
-     "date": "2026-11-04",
-     "url": "https://finviz.com/news/415192/martin-marietta-reports-record-third-quarter-2026-results-and-updates-full-year-2026-guidance",
-     "source": "Martin Marietta"
     }
    ],
    "indicators": [
+    {
+     "name": "미국 새집 판매",
+     "value": "연 56.2만 채",
+     "prev": "10월 63.2만 채",
+     "dir": "down",
+     "as_of": "2026-11-30",
+     "url": "https://www.census.gov/construction/nrs/pdf/newressales.pdf"
+    },
     {
      "name": "미국 주택 착공",
      "value": "연 119.1만 채",
@@ -712,6 +762,10 @@
     {
      "date": "2027-01-20",
      "what": "미국 12월 주택 착공·허가 발표"
+    },
+    {
+     "date": "2027-01-27",
+     "what": "미국 12월 새집 판매 발표"
     }
    ],
    "balance": "BALANCED",
@@ -720,19 +774,26 @@
     "action": "KEEP",
     "to": "NEUTRAL",
     "evidence": [
+     "새집 판매 전년 대비 -25.8%",
      "건축 허가 2020년 4월 이후 최저",
      "골재 가격 인상 지속(+5%)"
     ],
-    "reason": "주택은 나빠졌지만 데이터센터·인프라와 가격 인상이 받치고 있다."
+    "reason": "주택은 더 나빠졌지만 모두 주택 지표다. 데이터센터·인프라와 가격 인상이 아직 받치고 있다."
    }
   },
   {
    "id": "MAT-05",
    "pulse": "FLAT",
    "headline": "골판지 원지값 톤당 170달러 인상 굳히기",
-   "summary": "올해 세 차례 인상이 모두 시장에서 인정됐고, 이제 상자 가격으로 옮겨 가는 단계다. 라보뱅크는 업황이 바닥을 벗어나고 있다고 봤지만 추가 인상보다는 가격 안정을 예상했다. 상자 물량은 아직 줄고 있다.",
+   "summary": "올해 세 차례 인상이 모두 시장에서 인정된 뒤 12월까지 석 달째 가격이 그대로다. 이제 상자 가격으로 옮겨 가는 단계다. 공급은 조금 느슨해졌고 멈췄던 설비 일부가 돌아온다. 2027년 추가 인상을 두고는 분석가 의견이 갈린다.",
    "so_what": "공장 폐쇄가 만든 가격 인상이라 수요가 약해도 버틴다. 2027년 1분기 상자값 반영률이 이익을 정한다.",
    "facts": [
+    {
+     "text": "분석가들은 50만~75만 톤의 공급이 새로 들어오고 있다고 본다. 2025년 폐쇄로 줄어든 북미 생산능력은 약 400만 톤이다.",
+     "date": "2026-12-22",
+     "url": "https://www.packagingdive.com/news/containerboard-producers-reset-2026-demand-capacity-recovery/886559/",
+     "source": "Packaging Dive"
+    },
     {
      "text": "라보뱅크가 미국 골판지 원지 수요 성장률 전망을 연 2.9%로 1년 전(1.5%)의 거의 두 배로 올렸다.",
      "date": "2026-12-08",
@@ -762,6 +823,14 @@
      "url": "https://www.fastmarkets.com/insights/us-linerboard-price-packaging-price-volatility/"
     },
     {
+     "name": "미국 원지 공장 주문 대기",
+     "value": "4~6주",
+     "prev": "11월과 같음",
+     "dir": "flat",
+     "as_of": "2026-12-18",
+     "url": "https://www.packagingdive.com/news/december-2026-fiber-pricing-containerboard-boxboard-fastmarkets/886324/"
+    },
+    {
      "name": "미국 골판지 상자 출하(3분기)",
      "value": "전년 대비 -1.5%",
      "prev": "전분기 대비 -0.8%",
@@ -782,8 +851,9 @@
     "action": "KEEP",
     "to": "WARM",
     "evidence": [
-     "원지값 인상분 유지",
-     "상자 출하 감소"
+     "원지값 석 달째 유지",
+     "3분기 상자 출하 감소",
+     "신규 공급 50만~75만 톤 유입"
     ],
     "reason": "가격은 지켰지만 물량 회복이 아직 숫자로 확인되지 않았다."
    }
@@ -791,21 +861,21 @@
   {
    "id": "MAT-06",
    "pulse": "DOWN",
-   "headline": "리튬 9만 위안대, 9월보다 30% 넘게 하락",
-   "summary": "호주 광산 재가동 소식에 2027년 이후 공급 과잉을 미리 반영하면서 탄산리튬이 5월 약 20만 위안에서 9만 위안대로 떨어졌다. 지난주에는 짐바브웨 정광 수출 금지가 다가오며 선물이 9.6% 반등했다. 재고는 계속 줄고 있다.",
-   "so_what": "수요는 강한데 가격은 미래 공급을 보고 내렸다. 재고 감소가 이어지는지와 짐바브웨 금지 이행이 반전의 열쇠다.",
+   "headline": "리튬 선물 하루 5% 하락, 짐바브웨는 금지 연기 검토",
+   "summary": "지난주 짐바브웨 정광 수출 금지를 앞두고 9.6% 반등했던 탄산리튬 선물이 12/25 하루 5% 떨어졌다. 짐바브웨가 1월 1일 금지를 미루고 업체별 수출 물량을 줄 수 있다는 보도도 나왔다. 현물은 9만 위안대로 9월보다 30% 넘게 낮다.",
+   "so_what": "금지가 미뤄지면 지난주 반등의 근거가 약해진다. 재고 감소가 이어지는지가 가격 바닥을 가른다.",
    "facts": [
     {
-     "text": "중국 탄산리튬 선물 정산가가 12/18까지 한 주 9.55% 올랐다. 짐바브웨 정광 수출 금지 시한이 다가온 영향이다.",
-     "date": "2026-12-22",
-     "url": "https://www.mysteel.net/analysis/5154240-a-glance-of-china-lithium-ion-battery-materials-market-20261222",
-     "source": "Mysteel"
+     "text": "광저우 탄산리튬 주력 선물이 톤당 84,640위안으로 전일 정산가보다 5.07% 내렸다. 현물 평균은 1,850위안 내린 91,400위안이다.",
+     "date": "2026-12-25",
+     "url": "https://news.metal.com/newscontent/TWXECEK45EJNMXBQ2JTOFTGM45MMG6TGMOPWC5Y-smm-lithium-carbonate-daily-review-on-dec-25-the-average-spot-price-of-lithium-carbonate-fell-by-1850-yuanmt-and-the-most-traded-futures-contract-declined-on-increased-open-interest-with-a-drop-exceeding-5",
+     "source": "Shanghai Metals Market"
     },
     {
-     "text": "현물은 톤당 9만 위안 부근에서 안정됐다. 배터리 소재사는 9만 위안 아래를 기다리며 구매를 미루고 있다.",
-     "date": "2026-12-23",
-     "url": "https://www.metal.com/lithium/201102250059",
-     "source": "Shanghai Metals Market"
+     "text": "짐바브웨가 1월 1일 예정된 리튬 정광 수출 금지를 미루고, 가공 공장을 짓는 업체에 수출 물량을 줄 수 있다고 현지 광업협회가 전했다.",
+     "date": "2026-12-25",
+     "url": "https://www.thezimbabwean.co/2026/12/zimbabwe-may-delay-lithium-concentrate-export-ban-grant-quotas/",
+     "source": "Reuters/The Zimbabwean"
     },
     {
      "text": "탄산리튬은 5월 중순 약 20만 위안에서 11월 9만 위안으로 내렸다. 재고는 20.4만 톤에서 약 10만 톤으로 줄었다.",
@@ -823,11 +893,11 @@
    "indicators": [
     {
      "name": "중국 탄산리튬 현물",
-     "value": "톤당 약 9만 위안",
-     "prev": "9/9 145,750위안",
+     "value": "톤당 91,400위안",
+     "prev": "전일 93,250위안, 9/9 145,750위안",
      "dir": "down",
-     "as_of": "2026-12-23",
-     "url": "https://www.metal.com/lithium/201102250059"
+     "as_of": "2026-12-25",
+     "url": "https://news.metal.com/newscontent/TWXECEK45EJNMXBQ2JTOFTGM45MMG6TGMOPWC5Y-smm-lithium-carbonate-daily-review-on-dec-25-the-average-spot-price-of-lithium-carbonate-fell-by-1850-yuanmt-and-the-most-traded-futures-contract-declined-on-increased-open-interest-with-a-drop-exceeding-5"
     },
     {
      "name": "중국 탄산리튬 재고(표본 207개사)",
@@ -840,27 +910,28 @@
    ],
    "next": [
     {
-     "date": "2027-01",
-     "what": "짐바브웨 리튬 정광 수출 금지 이행 여부"
+     "date": "2027-01-01",
+     "what": "짐바브웨 리튬 정광 수출 금지 예정일, 연기·물량 배정 여부"
     }
    ],
    "balance": "BALANCED",
    "cycle_stage": "DOWNTURN",
    "tier_call": {
-    "action": "DOWN",
+    "action": "KEEP",
     "to": "NEUTRAL",
     "evidence": [
      "탄산리튬 현물 9월 대비 30% 이상 하락",
-     "앨버말 4분기 매출·이익 감소 예고"
+     "앨버말 4분기 매출·이익 감소 예고",
+     "중국 재고 5월 말 이후 절반으로 감소"
     ],
-    "reason": "가격과 대표 기업의 전망이 함께 꺾였다. 재고 감소가 이어져 중립에서 멈춘다."
+    "reason": "가격 약세가 이어지지만 재고도 줄고 있어 중립을 유지한다."
    }
   },
   {
    "id": "IND-01",
    "pulse": "FLAT",
-   "headline": "LNG선 대형 수주는 터졌지만 선가는 제자리",
-   "summary": "한화오션이 12월 9일 LNG운반선 10척을 3조 2,222억 원에 따내 창사 이래 최대 상선 계약을 기록했다. 반면 11월 세계 발주는 전년보다 22% 줄었고 신조선가지수는 0.13포인트 오르는 데 그쳤다. 중국은 올해 대형 LNG선의 36%를 가져가 한국의 텃밭까지 들어왔다.",
+   "headline": "HD한국조선해양, 수주 목표 넘겼지만 선가는 제자리",
+   "summary": "HD한국조선해양이 12월 24일 올해 수주를 242억 달러로 집계했다. 목표 233.1억 달러의 103.8%다. 한화오션도 LNG선 10척을 3조 2,222억 원에 따냈다. 반면 11월 세계 발주는 전년보다 22% 줄었고 신조선가지수는 0.13포인트 오르는 데 그쳤다. 중국은 올해 대형 LNG선의 36%를 가져갔다.",
    "so_what": "일감은 2030~31년까지 찼다. 이제 볼 것은 물량이 아니라 선가다. LNG선 값이 밀리면 한국 야드의 가격결정력이 약해진다.",
    "facts": [
     {
@@ -870,10 +941,10 @@
      "source": "Korea JoongAng Daily"
     },
     {
-     "text": "한화오션은 하루 뒤 LNG 저장·재기화 설비(FSRU) 1척도 4,724억 원에 따냈다. 올해 누적 수주는 약 113.5억 달러다.",
-     "date": "2026-12-10",
-     "url": "https://www.mt.co.kr/en/industry/2026/12/10/2026121010443565726",
-     "source": "머니투데이"
+     "text": "HD한국조선해양의 올해 수주는 209척, 242억 달러다. LPG·암모니아·이산화탄소 운반선 70척, LNG선 22척, 컨테이너선 38척이 들어 있다.",
+     "date": "2026-12-24",
+     "url": "https://www.hankyung.com/article/2026122414231",
+     "source": "한국경제"
     },
     {
      "text": "올해 발주된 대형 LNG선 95척 중 한국이 61척(64%), 중국이 34척(36%)을 가져갔다. 중국은 지난해 3척이었다.",
@@ -924,21 +995,27 @@
    "cycle_stage": "EXPANSION",
    "tier_call": {
     "action": "KEEP",
-    "to": "HEAT",
+    "to": "WARM",
     "evidence": [
-     "세계 수주잔량 2억 3,507만 CGT로 증가",
-     "한화오션 LNG선 10척 수주"
+     "HD한국조선해양 연간 수주 목표 103.8% 달성",
+     "신조선가지수 187.33으로 정체"
     ],
     "reason": "잔고는 계속 쌓이지만 선가 정체와 중국의 LNG선 진입이 겹쳐 올릴 이유도 내릴 이유도 부족하다."
    }
   },
   {
    "id": "IND-02",
-   "pulse": "FLAT",
-   "headline": "잔고는 사상 최대, 예산은 3월까지 임시",
-   "summary": "미 하원이 12월 16일 1.15조 달러 국방수권법(NDAA)을 205대 216으로 부결했다. 정부는 3월 19일까지 임시예산으로 돌아가되 국방에 270억 달러를 더 얹었다. 방산 수주잔고는 사상 최대지만 새 사업의 예산 확정은 새 의회로 넘어갔다.",
-   "so_what": "주문은 이미 쌓였다. 남은 변수는 의회가 돈을 언제 푸느냐와 미사일·항공기 생산 속도다.",
+   "pulse": "UP",
+   "headline": "일본 방위비 48% 급증, 미국 예산은 3월까지 임시",
+   "summary": "일본 정부가 12월 25일 2027년도 방위비를 13조 3,891억 엔으로 정했다. 올해 약 9조 엔의 1.5배로, 10조 엔을 처음 넘었다. 반면 미국은 하원이 국방수권법을 부결해 3월 19일까지 임시예산으로 버틴다. 수요는 동맹국까지 넓어졌고 미국의 새 사업 확정은 늦어졌다.",
+   "so_what": "주문은 이미 쌓였고 일본이 새 수요를 더한다. 남은 변수는 미 의회가 돈을 언제 푸느냐와 미사일·항공기 생산 속도다.",
    "facts": [
+    {
+     "text": "일본 내각이 2027년도 방위비 13조 3,891억 엔을 의결했다. 드론·AI와 미국산 무기 구매비가 담겼고 국회 통과가 남았다.",
+     "date": "2026-12-25",
+     "url": "https://www.tokyo-np.co.jp/article/537554",
+     "source": "도쿄신문"
+    },
     {
      "text": "하원이 1.15조 달러 규모 FY27 국방수권법을 205대 216으로 부결했다. 일주일도 안 돼 세 번째 실패다.",
      "date": "2026-12-16",
@@ -956,12 +1033,6 @@
      "date": "2026-10-22",
      "url": "https://finviz.com/news/406166/lockheed-martin-reports-third-quarter-2026-financial-results",
      "source": "Lockheed Martin"
-    },
-    {
-     "text": "보잉의 11월 인도는 45대로 10월 48대보다 줄었다. 에어버스는 연간 목표까지 12월에만 161대를 넘겨야 한다.",
-     "date": "2026-12-11",
-     "url": "https://flightplan.forecastinternational.com/2026/12/11/airbus-and-boeing-report-november-2026-commercial-aircraft-orders-and-deliveries/",
-     "source": "Forecast International"
     }
    ],
    "indicators": [
@@ -982,12 +1053,12 @@
      "url": "https://flightplan.forecastinternational.com/2026/12/11/airbus-and-boeing-report-november-2026-commercial-aircraft-orders-and-deliveries/"
     },
     {
-     "name": "보잉 상용기 잔고",
-     "value": "7,010대",
-     "prev": "에어버스 9,366대",
+     "name": "일본 방위비(당초 예산)",
+     "value": "13조 3,891억 엔",
+     "prev": "2026년도 9조 353억 엔",
      "dir": "up",
-     "as_of": "2026-11-30",
-     "url": "https://flightplan.forecastinternational.com/2026/12/11/airbus-and-boeing-report-november-2026-commercial-aircraft-orders-and-deliveries/"
+     "as_of": "2026-12-25",
+     "url": "https://whiteorder.net/defense-budget-fy2027/"
     }
    ],
    "next": [
@@ -1006,18 +1077,19 @@
     "action": "KEEP",
     "to": "HEAT",
     "evidence": [
+     "일본 2027년도 방위비 48% 증가",
      "록히드마틴 잔고 2,920억 달러",
-     "국방수권법 부결과 임시예산 연장"
+     "미 국방수권법 부결과 임시예산 연장"
     ],
-    "reason": "수요와 잔고는 더 강해졌지만 예산 확정이 늦어지고 민항기 인도가 줄어 현 단계를 유지한다."
+    "reason": "동맹국 수요와 잔고는 더 강해졌지만 미국 예산 확정이 늦어지고 민항기 인도가 줄어 현 단계를 유지한다."
    }
   },
   {
    "id": "IND-03",
    "pulse": "UP",
-   "headline": "가스터빈, 내년 말이면 2032년치까지 매진",
-   "summary": "GE버노바는 12월 3일 4분기 가스터빈 신규 계약을 15~20GW로 제시했다. 10월에 말한 '최소 13GW'보다 많다. 소프트뱅크가 전력장비 계획을 바꾸며 37억 달러 손실을 냈지만 GE버노바는 영향이 없다고 밝혔다. 같은 조건의 가스터빈 가격은 작년 말보다 10~20포인트 높다.",
-   "so_what": "공급자가 6년 뒤 물량까지 선금을 받고 판다. 병목은 그대로다. 다만 예약 물량이 확정 주문으로 바뀌는지는 따로 봐야 한다.",
+   "headline": "미국, 외국산 변압기 거래 심사 규칙안 공개",
+   "summary": "미 에너지부가 12월 23일 안보 위험이 있는 외국산 전력망 장비 거래를 막을 수 있는 규칙안을 냈다. 8월 26일 이후 시작된 거래가 대상이다. 확정까지는 의견 수렴이 남았다. 공급은 여전히 빠듯해 GE버노바는 4분기 가스터빈 계약을 15~20GW로 제시했다. 10월에 말한 '최소 13GW'보다 많다.",
+   "so_what": "병목은 그대로다. 미국 안에 공장을 가진 변압기 업체가 유리해질 수 있지만, 수입 부품까지 심사하면 납기가 더 길어질 위험도 있다.",
    "facts": [
     {
      "text": "GE버노바는 2027년 말 전체 수주잔고 2,500억 달러 이상, 가스터빈 계약 150GW 이상을 예상했다. 3분기 말 잔고는 1,970억 달러다.",
@@ -1026,10 +1098,10 @@
      "source": "GE Vernova"
     },
     {
-     "text": "GE버노바의 올해 전력망 장비 주문가격 지수는 한 자릿수 후반 상승할 전망이다. 회사가 연초에 본 것보다 높다.",
-     "date": "2026-12-03",
-     "url": "https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf",
-     "source": "GE Vernova"
+     "text": "규칙안은 변압기, 보호계전기, 인버터, 배터리, 소프트웨어를 포함한다. 12월 29일 관보에 실린 뒤 60일간 의견을 받는다.",
+     "date": "2026-12-23",
+     "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+     "source": "POWER"
     },
     {
      "text": "소프트뱅크가 미국 전력장비 조달 계획을 바꾸며 약 37억 달러 손실을 냈다. 이 중 28.5억 달러는 돌려받지 못하는 선급금이다.",
@@ -1072,6 +1144,10 @@
    ],
    "next": [
     {
+     "date": "2026-12-29",
+     "what": "미 에너지부 전력망 장비 규칙안 관보 게재, 60일 의견 수렴"
+    },
+    {
      "date": "2027-01",
      "what": "GE버노바 4분기 실적: 잔고 마진 변화 공개"
     }
@@ -1090,11 +1166,17 @@
   },
   {
    "id": "IND-04",
-   "pulse": "UP",
-   "headline": "일본 공작기계 수주, 11월에도 46% 급증",
-   "summary": "일본의 11월 공작기계 수주는 2,003억 엔으로 전년보다 46.2% 늘었다. 17개월 연속 증가다. 올해 누적은 2조 739억 엔으로 연간 전망 2조 엔을 한 달 일찍 넘었다. 미국 제조업 지수도 신규주문이 56.9로 올라 회복이 넓어졌다.",
-   "so_what": "공작기계는 공장 투자의 선행 신호다. 일본 내수(+72%)까지 붙어 회복이 AI 데이터센터 밖으로 퍼지는지가 관건이다.",
+   "pulse": "FLAT",
+   "headline": "미국 기계 주문 21개월 만에 첫 감소",
+   "summary": "미국의 11월 산업기계 주문이 전월보다 2.0% 줄었다. 21개월 만에 첫 감소다. 항공기·국방을 뺀 핵심 자본재 주문도 1.5% 줄었지만 전년보다는 11.5% 많다. 일본의 11월 공작기계 수주는 2,003억 엔으로 46.2% 늘어 17개월째 증가했다. 일본은 뜨겁고 미국은 한 박자 쉬었다.",
+   "so_what": "공작기계는 공장 투자의 선행 신호다. 미국 주문 감소가 한 달짜리인지, 일본 내수(+72%) 회복이 이어지는지를 함께 봐야 한다.",
    "facts": [
+    {
+     "text": "미국 11월 산업기계 주문이 전월보다 2.0% 줄었다. 21개월 만에 첫 감소다. 운송장비를 뺀 내구재 주문도 0.2% 줄었다.",
+     "date": "2026-12-23",
+     "url": "https://www.ftportfolios.com/retail/blogs/economics/index.aspx?ID=9112&Print=Y",
+     "source": "First Trust"
+    },
     {
      "text": "일본 11월 공작기계 수주가 2,003억 엔으로 역대 네 번째였다. 해외는 38.2%, 내수는 72.4% 늘었다.",
      "date": "2026-12-09",
@@ -1132,12 +1214,12 @@
      "url": "https://www.textileworld.com/textile-world/2026/12/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report/"
     },
     {
-     "name": "ISM 제조업 생산",
-     "value": "54.8",
-     "prev": "10월 59.0",
+     "name": "미국 핵심 자본재 주문(항공기·국방 제외)",
+     "value": "전월 대비 -1.5%",
+     "prev": "10월 +1.1%, 전년 대비 +11.5%",
      "dir": "down",
      "as_of": "2026-11-30",
-     "url": "https://www.textileworld.com/textile-world/2026/12/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report/"
+     "url": "https://theedgemalaysia.com/node/830888"
     }
    ],
    "next": [
@@ -1157,17 +1239,17 @@
     "to": "WARM",
     "evidence": [
      "일본 공작기계 수주 +46.2%",
-     "북미 로봇 주문 +24.8%"
+     "미국 산업기계 주문 -2.0%"
     ],
-    "reason": "수주는 뚜렷이 좋아졌지만 로크웰의 완만한 전망과 미국 생산 둔화를 보면 공급 부족 단계는 아니다."
+    "reason": "일본 수주는 뚜렷이 좋지만 미국 주문이 한 달 꺾였고 로크웰 전망도 완만해 현 단계를 유지한다."
    }
   },
   {
    "id": "IND-05",
    "pulse": "UP",
    "headline": "데이터센터 공사 94% 급증, 시공사 잔고 폭증",
-   "summary": "미국 데이터센터 건설 지출은 10월에 전년보다 94% 늘었다. 전력 공사도 14% 증가했다. 반면 나머지 민간 비주거 공사는 8.5% 줄었다. 돈이 몰린 쪽의 시공사는 잔고가 급증해 콴타의 확정 수주는 1년 새 거의 두 배가 됐다.",
-   "so_what": "총량이 아니라 쏠림을 봐야 한다. 전기·기계 시공 인력을 가진 회사가 일감을 고르는 위치에 있다.",
+   "summary": "미국 데이터센터 건설 지출은 10월에 전년보다 94% 늘었다. 반면 나머지 민간 비주거 공사는 8.5% 줄었고, 11월 건설 고용이 는 도시권은 53%뿐이다. 돈이 몰린 쪽의 시공사는 잔고가 급증해 콴타의 확정 수주가 두 배가 됐다. 텍사스는 전력망 접속 심사에서 18개 사업을 걸러냈다.",
+   "so_what": "총량이 아니라 쏠림을 봐야 한다. 전기·기계 시공사가 일감을 고르는 위치지만, 전력 접속이 막히면 착공이 밀릴 수 있다.",
    "facts": [
     {
      "text": "10월 미국 데이터센터 건설 지출이 전월보다 8.0%, 전년보다 94% 늘었다. 전체 건설 지출은 전년보다 1.1% 적다.",
@@ -1182,16 +1264,16 @@
      "source": "Quanta Services"
     },
     {
-     "text": "엠코의 확정 수주는 185.7억 달러로 전년보다 47.2% 늘었다. 데이터센터가 속한 통신 부문이 가장 많이 늘었다.",
-     "date": "2026-10-29",
-     "url": "https://www.financialcontent.com/article/bizwire-2026-10-29-emcor-group-inc-reports-record-third-quarter-2026-results",
-     "source": "EMCOR"
+     "text": "11월 건설 고용은 미국 360개 도시권 중 190곳(53%)에서만 전년보다 늘었다. 협회는 2027년 전망도 엇갈린다고 봤다.",
+     "date": "2026-12-22",
+     "url": "https://news.agc.org/economics/construction-employment-expands-in-53-percent-of-metro-areas-association-readies-release-of-2027-outlook/",
+     "source": "미국종합건설협회(AGC)"
     },
     {
-     "text": "플루어는 LNG 캐나다 2단계를 포함해 분기 최대인 109억 달러를 수주했다. 잔고는 343억 달러로 21% 늘었다.",
-     "date": "2026-11-06",
-     "url": "https://finviz.com/news/418207/fluor-reports-third-quarter-2026-results",
-     "source": "Fluor"
+     "text": "텍사스 전력망 운영사가 대형 전력 수요 344건(180GW)을 통과시키고 18건(11.2GW)을 탈락시켰다. 부지·장비·고객 계약 미비가 이유다.",
+     "date": "2026-12-17",
+     "url": "https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf",
+     "source": "ERCOT"
     }
    ],
    "indicators": [
@@ -1233,29 +1315,28 @@
    "balance": "SHORTAGE",
    "cycle_stage": "EXPANSION",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "HEAT",
     "evidence": [
      "정부 통계 기반 데이터센터 공사 +94%",
      "콴타 확정 수주 1년 새 약 2배",
-     "엠코 확정 수주 +47.2%",
-     "플루어 분기 최대 수주 109억 달러"
+     "엠코 확정 수주 +47.2%"
     ],
-    "reason": "정부 통계와 서로 다른 시공사 세 곳의 잔고가 같은 방향을 가리킨다."
+    "reason": "정부 통계와 시공사 잔고가 같은 방향을 가리킨다. 텍사스 탈락 물량은 통과 물량의 6% 수준이다."
    }
   },
   {
    "id": "IND-06",
    "pulse": "UP",
-   "headline": "트럭이 모자란다, 운임 1년 새 35% 급등",
-   "summary": "미국 밴 트럭 현물 운임이 11월 1일 이후 15% 올랐다. 같은 기간 기준 10년 새 가장 큰 상승이다. 짐이 늘어서가 아니라 트럭이 줄어서다. 대형 운송사들은 2027년 계약에서 두 자릿수 인상을 출발점으로 잡았다. 철도 합병 심사는 내년으로 이어진다.",
+   "headline": "트럭 운임 올해 최고, 경유는 5달러 아래로",
+   "summary": "미국 밴 트럭 현물 운임이 마일당 2.55달러로 올해 최고를 다시 썼다. 짐이 늘어서가 아니라 트럭이 31% 줄어서다. 경유값은 8주 연속 내려 갤런당 4.79달러가 됐다. 대형 운송사들은 2027년 계약에서 두 자릿수 인상을 출발점으로 잡았다. 철도 합병 심사는 내년으로 이어진다.",
    "so_what": "현물 운임이 계약 운임보다 높아 2027년 재계약에서 인상 압력이 커진다. 트럭사에는 마진 회복, 화주에는 비용이다.",
    "facts": [
     {
-     "text": "밴 현물 운임(유류비 제외)이 마일당 2.53달러로 전년보다 35% 높다. 시장에 나온 밴 트럭은 33% 줄었다.",
-     "date": "2026-12-11",
-     "url": "https://www.ajot.com/news/dat-truckload-spot-market-rate-averages-for-dec-5-11-2026",
-     "source": "DAT(AJOT)"
+     "text": "12월 12~18일 밴 현물 운임(유류비 제외)이 마일당 2.55달러로 전년보다 31% 높다. 시장에 나온 밴 트럭은 31% 적다.",
+     "date": "2026-12-21",
+     "url": "https://www.thetrucker.com/trucking-news/business/dat-van-and-reefer-linehaul-rates-hit-new-2026-highs-as-truck-posts-fall-6",
+     "source": "DAT(TheTrucker)"
     },
     {
      "text": "워너는 2027년 편도 운송 단가 협상을 '두 자릿수 인상에서 시작한다'고 밝혔다.",
@@ -1279,19 +1360,19 @@
    "indicators": [
     {
      "name": "밴 현물 운임(유류비 제외)",
-     "value": "마일당 2.53달러",
-     "prev": "11월 1일 주간 2.20달러",
+     "value": "마일당 2.55달러",
+     "prev": "전주 대비 +6센트",
      "dir": "up",
-     "as_of": "2026-12-11",
-     "url": "https://www.ajot.com/news/dat-truckload-spot-market-rate-averages-for-dec-5-11-2026"
+     "as_of": "2026-12-18",
+     "url": "https://www.thetrucker.com/trucking-news/business/dat-van-and-reefer-linehaul-rates-hit-new-2026-highs-as-truck-posts-fall-6"
     },
     {
      "name": "미국 경유 소매가",
-     "value": "갤런당 5.286달러",
-     "prev": "전주 5.474달러",
+     "value": "갤런당 4.786달러",
+     "prev": "전주 5.015달러",
      "dir": "down",
-     "as_of": "2026-12-07",
-     "url": "https://www.ajot.com/news/dat-truckload-spot-market-rate-averages-for-dec-5-11-2026"
+     "as_of": "2026-12-21",
+     "url": "https://www.bluebookservices.com/diesel-falls-below-5-nationally-as-slide-reaches-eight-weeks/"
     }
    ],
    "next": [
@@ -1310,7 +1391,7 @@
     "action": "KEEP",
     "to": "WARM",
     "evidence": [
-     "밴 현물 운임 전년 대비 +35%",
+     "밴 현물 운임 전년 대비 +31%",
      "계약 화물 거절률은 하락"
     ],
     "reason": "트럭은 뚜렷이 조여졌지만 거절률이 낮아지고 철도는 합병 심사에 묶여 산업 전체를 올리기엔 이르다."
@@ -1319,63 +1400,69 @@
   {
    "id": "IND-07",
    "pulse": "UP",
-   "headline": "컨테이너·벌크 동반 상승, 유조선은 고점서 후퇴",
-   "summary": "세계 컨테이너 운임이 3주 연속 올라 40피트당 4,609달러가 됐다. 벌크운임지수(BDI)는 3,277로 1년 전보다 73% 높다. 초대형 유조선은 빈 배가 쌓여 하락했지만 중동~중국 항로는 여전히 하루 71.7만 달러로 전쟁 할증이 두껍다.",
-   "so_what": "운임의 상당 부분이 호르무즈 위험과 설 연휴 전 선적에서 나온다. 긴장이 풀리면 가장 먼저 꺼질 수 있는 이익이다.",
+   "headline": "컨테이너 5주 연속 상승, 유조선은 고점의 절반",
+   "summary": "상하이 컨테이너 운임지수가 1.79% 올라 3,881이 됐다. 유럽 노선이 6.9% 뛰며 5주 연속 상승을 이끌었다. 중동~중국 초대형 유조선 운임은 10월 고점의 절반이지만 작년 평균의 거의 열 배다. 호르무즈 일대 선박 공격이 이어져 전쟁 할증이 빠지지 않는다.",
+   "so_what": "운임의 상당 부분이 전쟁 위험과 설 연휴 전 선적에서 나온다. 긴장이 풀리고 배들이 수에즈로 돌아오면 가장 먼저 꺼질 이익이다.",
    "facts": [
     {
-     "text": "드루리 컨테이너 운임지수가 6% 올라 4,609달러다. 상하이~로테르담은 15% 뛰어 4,869달러가 됐다.",
-     "date": "2026-12-17",
-     "url": "https://www.drewry.co.uk/world-container-index-assessed-by-drewry",
-     "source": "Drewry"
+     "text": "상하이 컨테이너 운임지수가 3,881.2로 한 주 새 68.29포인트 올랐다. 유럽행은 40피트당 5,195달러, 미 서안행은 6,332달러다.",
+     "date": "2026-12-25",
+     "url": "https://www.ctee.com.tw/news/20261226700089-439901",
+     "source": "공상시보"
     },
     {
-     "text": "중동~중국 초대형 유조선 수익은 하루 71만 7,338달러다. 운임지수는 한 주 새 121.5포인트 떨어졌다.",
-     "date": "2026-12-18",
-     "url": "https://theedgemalaysia.com/node/830384",
-     "source": "발틱해운거래소(The Edge)"
+     "text": "중동~중국 초대형 유조선 운임이 12월 21일 월드스케일 700이다. 10월 고점은 1,423, 2025년 평균은 73이었다.",
+     "date": "2026-12-22",
+     "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+     "source": "gCaptain"
     },
     {
-     "text": "호르무즈·오만만 원유 물동량이 10월 말 하루 1,680만 배럴을 정점으로 줄며 초대형 유조선 운임을 누르고 있다.",
-     "date": "2026-12-11",
-     "url": "https://www.kpler.com/blog/vlcc-rates-search-for-a-floor-as-mrs-surge",
-     "source": "Kpler"
+     "text": "오만 소하르 앞바다에 정박한 유조선이 발사체에 맞았다. 이틀 전에는 호르무즈 부근에서 LNG선 2척이 공격받았다.",
+     "date": "2026-12-24",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+     "source": "로이터(gCaptain)"
+    },
+    {
+     "text": "머스크와 하팍로이드는 아시아~유럽 3개 노선을 12월 4일부터 1월 14일까지 차례로 수에즈 항로로 되돌리겠다고 했다. 홍해 안전이 조건이다.",
+     "date": "2026-11-16",
+     "url": "https://gcaptain.com/maersk-hapag-lloyd-expand-suez-canal-return-with-three-more-gemini-services/",
+     "source": "gCaptain"
     }
    ],
    "indicators": [
     {
-     "name": "드루리 세계 컨테이너 운임",
-     "value": "40피트당 4,609달러",
-     "prev": "전주 대비 +6%, 3주 연속 상승",
+     "name": "상하이 컨테이너 운임지수(SCFI)",
+     "value": "3,881.2",
+     "prev": "전주 대비 +1.79%, 5주 연속 상승",
      "dir": "up",
-     "as_of": "2026-12-17",
-     "url": "https://www.drewry.co.uk/world-container-index-assessed-by-drewry"
+     "as_of": "2026-12-25",
+     "url": "https://www.ctee.com.tw/news/20261226700089-439901"
     },
     {
      "name": "벌크운임지수(BDI)",
-     "value": "3,277",
-     "prev": "전년 대비 +73%",
-     "dir": "up",
-     "as_of": "2026-12-22",
+     "value": "3,248",
+     "prev": "12월 22일 3,277",
+     "dir": "down",
+     "as_of": "2026-12-24",
      "url": "https://tradingeconomics.com/commodity/baltic"
     },
     {
      "name": "중동~중국 초대형 유조선(TD3C)",
-     "value": "하루 71.7만 달러",
-     "prev": "한 주 새 지수 121.5포인트 하락",
+     "value": "월드스케일 700",
+     "prev": "10월 고점 1,423",
      "dir": "down",
-     "as_of": "2026-12-18",
-     "url": "https://theedgemalaysia.com/node/830384"
+     "as_of": "2026-12-21",
+     "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/"
     }
    ],
    "next": [
     {
-     "date": "2027-01",
-     "what": "컨테이너 선사들의 1월 운임 인상과 성수기 할증 적용"
+     "date": "2027-01-01",
+     "what": "컨테이너 선사들의 유럽·미주 운임 인상 적용 여부"
     },
     {
-     "date": "2027-02",
-     "what": "중국 설 연휴 뒤 물동량 공백 확인"
+     "date": "2027-01-14",
+     "what": "머스크·하팍로이드 AE1 노선 수에즈 복귀 예정일"
     }
    ],
    "balance": "BALANCED",
@@ -1384,8 +1471,8 @@
     "action": "KEEP",
     "to": "WARM",
     "evidence": [
-     "컨테이너 운임 3주 연속 상승",
-     "초대형 유조선 운임 하락"
+     "컨테이너 운임 5주 연속 상승",
+     "초대형 유조선 운임 10월 고점의 절반"
     ],
     "reason": "운임 수준은 높지만 전쟁 할증과 연휴 전 선적 영향이 크고 신조선 잔량도 계속 늘고 있다."
    }
@@ -1416,8 +1503,8 @@
      "source": "Live and Let's Fly"
     },
     {
-     "text": "브렌트유는 닷새 연속 오른 뒤 배럴당 92달러대로 내려왔다. 이란은 호르무즈에서 유조선 4척에 불이 났다고 주장했다.",
-     "date": "2026-12-23",
+     "text": "브렌트유가 배럴당 90.80달러로 한 주 새 약 0.6% 내렸다. 그 전주에는 약 6% 올랐다. 연간으로는 40% 가까이 비싸다.",
+     "date": "2026-12-24",
      "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
      "source": "Trading Economics"
     }
@@ -1536,7 +1623,7 @@
    "id": "UTL-01",
    "pulse": "UP",
    "headline": "PJM 용량 부족 16.3GW, 한 번에 두 배 넘게 확대",
-   "summary": "미국 최대 전력망 PJM의 2029/30년 용량 경매가 목표보다 16,313 MW 모자란 채 끝났다. 직전 부족분 6,831 MW의 두 배가 넘는다. 데이터센터 부하는 늘고 입찰 물량은 줄었다. 가격은 네 번 연속 상한에 걸렸다.",
+   "summary": "미국 최대 전력망 PJM의 2029/30년 용량 경매가 목표보다 16,313 MW 모자란 채 끝났다. 직전 부족분 6,831 MW의 두 배가 넘고 가격은 네 번 연속 상한에 걸렸다. PJM은 이르면 2027년 여름 워싱턴·볼티모어·북버지니아에서 통제 정전이 있을 수 있다고 경고했다.",
    "so_what": "상한을 없앤 모의 경매에서도 물량은 약 500 MW만 늘었다. 돈이 아니라 발전소가 모자란 병목이다.",
    "facts": [
     {
@@ -1546,10 +1633,10 @@
      "source": "PJM"
     },
     {
-     "text": "상한을 뺀 모의 경매 가격은 $594.48/MW-day로 실제의 1.8배다. 지난 경매 모의값은 $554.72였다.",
-     "date": "2026-12-22",
-     "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
-     "source": "PJM 경매 보고서"
+     "text": "상한이 없었다면 가격은 약 $594/MW-day, 비용은 162억 달러 더 컸다. PJM은 이르면 2027년 여름 통제 정전 가능성을 경고했다.",
+     "date": "2026-12-23",
+     "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+     "source": "Utility Dive"
     },
     {
      "text": "새 발전소와 증설로 낙찰된 물량은 1,344 MW뿐이다. 반면 예상 최대부하는 직전 경매보다 약 6,000 MW 늘었다.",
@@ -1683,7 +1770,7 @@
    "balance": "SHORTAGE",
    "cycle_stage": "EXPANSION",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "HEAT",
     "evidence": [
      "아마존 1,872 MW·구글 3,590 MW 등 20년·15년 장기계약 연쇄 체결",
@@ -1696,10 +1783,22 @@
   {
    "id": "UTL-03",
    "pulse": "FLAT",
-   "headline": "태양광 설치 13% 줄고 저장장치 수주는 급증",
-   "summary": "3분기 미국 태양광 설치는 10.4 GW로 전년보다 13% 줄었다. 수입 최저가격과 15% 관세가 12월 4일 시행됐다. 반면 착공 요건을 채운 대형 물량 240 GW가 쌓였고, 플루언스 잔고는 68% 늘었다.",
-   "so_what": "수요보다 관세와 생산 차질이 문제다. 잔고가 제때 매출로 바뀌는 회사와 아닌 회사가 갈린다.",
+   "headline": "외국산 인버터·저장장치, 금지 대신 거래 심사",
+   "summary": "미 에너지부가 12/23 외국산 전력망 장비 규칙안을 냈다. 일괄 금지가 아니라 위험한 거래를 골라 심사하며, 인버터와 저장장치도 대상이다. 확정 시점은 정해지지 않았다. 3분기 태양광 설치는 13% 줄었고 모듈 업체 실팹은 법원 보호 아래 매각에 나섰다.",
+   "so_what": "당장 끊기는 물량은 없지만 8/26 이후 거래는 심사 대상이다. 조달처를 증명할 수 있는 회사가 유리하다.",
    "facts": [
+    {
+     "text": "에너지부 규칙안은 특정 장비를 바로 금지하지 않는다. 8/26 이후 시작한 거래를 심사해 금지하거나 조건부로 허가한다.",
+     "date": "2026-12-23",
+     "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system/",
+     "source": "POWER"
+    },
+    {
+     "text": "모듈 업체 실팹솔라가 캐나다와 미국에서 법원 보호를 받으며 인수자를 찾는다. 공장은 대출단 자금 최대 5,000만 달러로 계속 돌린다.",
+     "date": "2026-12-22",
+     "url": "https://pv-magazine-usa.com/2026/12/22/silfab-solar-seeks-sale-under-creditor-protection/",
+     "source": "pv magazine"
+    },
     {
      "text": "3분기 미국 태양광 설치는 10.4 GW로 전년 대비 13%, 전분기 대비 10% 줄었다. 누적은 310 GW다.",
      "date": "2026-12-08",
@@ -1707,21 +1806,9 @@
      "source": "미국태양광협회"
     },
     {
-     "text": "폴리실리콘·모듈 등에 15% 관세와 최저가격이 12월 4일 시행됐다. 모듈 최저가는 와트당 $0.38다.",
-     "date": "2026-12-04",
-     "url": "https://seia.org/research-resources/solar-market-insight-report-q4-2026/",
-     "source": "미국태양광협회"
-    },
-    {
      "text": "플루언스 수주잔고가 9월 말 $8.9B로 전년 $5.3B보다 늘었다. 데이터센터가 잔고의 10%다.",
      "date": "2026-11-25",
      "url": "https://pv-magazine-usa.com/2026/11/25/fluence-reports-8-9-billion-order-backlog-revenue-hit-by-shipment-delays/",
-     "source": "pv magazine"
-    },
-    {
-     "text": "퍼스트솔라가 2026년 매출 전망을 $4.6~4.9B로 낮췄다. 종전 전망은 $4.9~5.2B였다.",
-     "date": "2026-10-30",
-     "url": "https://pv-magazine-usa.com/2026/10/30/first-solar-posts-58-gross-margin-in-q3-trims-2026-sales-guidance-amid-post-tariff-market-shift/",
      "source": "pv magazine"
     }
    ],
@@ -1745,12 +1832,12 @@
    ],
    "next": [
     {
-     "date": "2026-12-24",
-     "what": "인버터·저장장치 조달 규제 지침 발표 기한"
+     "date": "2027-01-06",
+     "what": "수입 배터리 관세 조사(무역확장법 232조) 의견 접수 마감"
     },
     {
-     "date": "2027-02",
-     "what": "플루언스 2027 회계연도 전망 첫 제시"
+     "date": "2027-01-27",
+     "what": "에너지부 전력망 장비 규칙안 공개 설명회"
     }
    ],
    "balance": "BALANCED",
@@ -1760,9 +1847,10 @@
     "to": "NEUTRAL",
     "evidence": [
      "태양광 설치 13% 감소",
-     "플루언스 수주잔고 68% 증가"
+     "플루언스 수주잔고 68% 증가",
+     "외국산 인버터·저장장치 거래 심사안 발표"
     ],
-    "reason": "저장장치 수주 호조와 태양광 설치 둔화가 서로 상쇄된다."
+    "reason": "저장장치 수주 호조를 태양광 설치 둔화와 규제 불확실성이 상쇄한다."
    }
   },
   {
@@ -1777,6 +1865,12 @@
      "date": "2026-12-16",
      "url": "https://finviz.com/news/434432/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-nj-board-of-public-utilities",
      "source": "아메리칸워터·에센셜유틸리티스"
+    },
+    {
+     "text": "펜실베이니아 규제위 행정판사 2명도 합병 승인을 권고했다. 8,200만 달러 고객 환급 기금이 조건이며 위원회 표결이 남았다.",
+     "date": "2026-12-14",
+     "url": "https://smartwatermagazine.com/news/smart-water-magazine/judges-at-pennsylvanias-utility-regulator-back-american-water-essential-merger-with-an-82-million-customer-fund",
+     "source": "Smart Water Magazine"
     },
     {
      "text": "리퍼블릭서비스의 3분기 핵심 가격은 5.3% 올랐고 물량은 매출을 0.6% 줄였다.",
@@ -1811,6 +1905,10 @@
    ],
    "next": [
     {
+     "date": "2026-12-28",
+     "what": "펜실베이니아 합병 심사 답변서 제출 마감, 이후 위원회 표결"
+    },
+    {
      "date": "2027-03",
      "what": "아메리칸워터·에센셜유틸리티스 합병 완료 목표"
     }
@@ -1830,15 +1928,21 @@
   {
    "id": "ITC-01",
    "pulse": "FLAT",
-   "headline": "실적은 최고, 규제가 내년 눈높이를 낮췄다",
-   "summary": "엔비디아와 브로드컴은 다음 분기 매출을 각각 $130B, $38.7B로 제시했다. 그런데 미국이 중국의 해외 AI 칩 임차를 막고 의회가 수출통제법까지 통과시키면서, 트렌드포스는 12월 23일 2027년 AI 서버 출하 증가율을 28~29%로 낮췄다.",
+   "headline": "수출통제법 서명 임박, $250B 구매설도 나왔다",
+   "summary": "트럼프 대통령이 AI 칩 수출통제법에 서명하겠다고 밝혔다. 트렌드포스는 규제와 부품 불균형을 들어 2027년 AI 서버 출하 증가율을 28~29%로 낮췄다. 반면 스페이스X가 내년 엔비디아 칩을 $250B어치 살 계획이라는 보도가 나왔다. 규제와 별개로 미국 내 수요는 강하다는 신호다.",
    "so_what": "칩은 여전히 모자란다. 이제 매출을 정하는 변수는 주문이 아니라 웨이퍼·메모리·기판 확보와 수출 허가다.",
    "facts": [
     {
-     "text": "미 하원이 12월 21일 331대 0으로 AI 칩·장비 수출통제 법안을 통과시켰다. 대통령 서명만 남았다.",
-     "date": "2026-12-21",
-     "url": "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts/",
-     "source": "TrendForce News(로이터 인용)"
+     "text": "트럼프 대통령이 12월 24일 AI 칩 수출통제법에 서명하겠다고 밝혔다. 블랙웰급 칩의 중국 수출 허가를 막고 클라우드 임차도 규제한다.",
+     "date": "2026-12-24",
+     "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+     "source": "ABC News"
+    },
+    {
+     "text": "스페이스X가 2027년 엔비디아 칩을 약 $250B어치 살 계획이라는 보도가 나왔다. 두 회사는 확인하지 않았다.",
+     "date": "2026-12-23",
+     "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report",
+     "source": "Anadolu(뉴욕타임스 인용)"
     },
     {
      "text": "트렌드포스가 AI 서버 출하 증가율 전망을 2027년 28~29%, 2028년 약 8%로 낮췄다.",
@@ -1851,12 +1955,6 @@
      "date": "2026-12-09",
      "url": "https://singjupost.com/broadcom-q4-2026-earnings-call-transcript/",
      "source": "브로드컴 실적 발표 콜"
-    },
-    {
-     "text": "엔비디아 8~10월 매출은 $115.8B로 전년 대비 103% 늘었다. 다음 분기 전망은 $130B이고 중국 데이터센터 매출은 뺐다.",
-     "date": "2026-11-17",
-     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-     "source": "NVIDIA IR"
     }
    ],
    "indicators": [
@@ -1887,8 +1985,8 @@
    ],
    "next": [
     {
-     "date": "2027-01-03",
-     "what": "현 의회 회기 종료. 수출통제법 서명 여부가 갈리는 시점"
+     "date": "2027-01-01",
+     "what": "AI 칩 수출통제법 서명 시한"
     },
     {
      "date": "2027-02",
@@ -1988,8 +2086,14 @@
    "pulse": "UP",
    "headline": "장비 투자 전망 상향, 이제 장비가 병목",
    "summary": "SEMI가 2026년 웨이퍼 장비 시장 전망을 $143.9B에서 $156.7B로 올리고 2027년 32% 성장을 예상했다. ASML은 2028년까지 수요를 다 못 맞춘다고 했다. 핵심 부품인 가스 유량 제어기까지 모자라 1월부터 납기 차질이 우려된다.",
-   "so_what": "증설 경쟁의 상한이 장비 납기로 옮겨갔다. 다만 미국의 대중 장비 규제가 중국 매출을 깎을 수 있다.",
+   "so_what": "증설 경쟁의 상한이 장비 납기로 옮겨갔다. 다만 미국의 대중 규제와 중국의 희토류 맞대응이 매출과 부품 조달을 함께 흔들 수 있다.",
    "facts": [
+    {
+     "text": "통제 대상은 액침 노광장비 전 기종이고 건식은 빠졌다. 중국은 서명 시 자국 희토류가 든 외국산 장비까지 통제하는 방안을 검토한다.",
+     "date": "2026-12-24",
+     "url": "https://www.trendforce.com/news/2026/12/24/news-u-s-china-extend-trade-truce-to-july-2027-but-chip-export-bill-could-reignite-trade-tensions/",
+     "source": "TrendForce News"
+    },
     {
      "text": "SEMI가 웨이퍼 장비 매출을 2026년 $156.7B(+34.1%), 2028년 $239.6B로 전망했다.",
      "date": "2026-12-09",
@@ -2007,12 +2111,6 @@
      "date": "2026-12-21",
      "url": "https://www.trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday/",
      "source": "TrendForce News(AP 인용)"
-    },
-    {
-     "text": "어플라이드 머티리얼즈는 2027년 업계 장비 수요가 30% 넘게 늘 것으로 보고, 2028년까지 생산능력을 두 배로 키운다.",
-     "date": "2026-11-12",
-     "url": "https://xenospectrum.com/en/applied-materials-earnings-capacity-expansion/",
-     "source": "XenoSpectrum"
     }
    ],
    "indicators": [
@@ -2043,18 +2141,18 @@
    ],
    "next": [
     {
-     "date": "2027-01",
-     "what": "ASML 4분기 실적: 2027년 전망과 중국 비중"
+     "date": "2027-01-01",
+     "what": "대중 장비 규제 법안의 서명 시한"
     },
     {
-     "date": "2027-01-03",
-     "what": "대중 장비 규제 법안의 서명 여부"
+     "date": "2027-01",
+     "what": "ASML 4분기 실적: 2027년 전망과 중국 비중"
     }
    ],
    "balance": "SHORTAGE",
    "cycle_stage": "EXPANSION",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "HEAT",
     "evidence": [
      "SEMI의 2026~2028년 장비 시장 전망 상향",
@@ -2090,10 +2188,10 @@
      "source": "XenoSpectrum(경제일보 인용)"
     },
     {
-     "text": "마이크론이 울프스피드에 지분 $200M을 포함해 $600M을 투입한다. 300mm 탄화규소를 패키징 방열재로 함께 개발한다.",
-     "date": "2026-12-17",
-     "url": "https://semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-     "source": "Semiconductor Today"
+     "text": "삼성전기 유리기판이 브로드컴의 1차 신뢰성 평가를 통과했다는 보도가 나왔다. 추가 평가가 남았고 양산 목표는 2028년이다.",
+     "date": "2026-12-24",
+     "url": "https://www.trendforce.com/news/2026/12/24/news-samsung-electro-mechanics-glass-substrate-reportedly-passes-broadcoms-initial-tests-packaged-by-tsmc/",
+     "source": "TrendForce News(디일렉 인용)"
     }
    ],
    "indicators": [
@@ -2135,8 +2233,8 @@
   {
    "id": "ITC-05",
    "pulse": "DOWN",
-   "headline": "HBM은 완판, 낸드와 현물은 꺾였다",
-   "summary": "마이크론은 2027년 HBM(고대역폭 메모리) 물량을 다 팔았고 D램은 내년이 더 빠듯하다고 했다. 반면 DDR5 현물은 12월 들어 16% 떨어졌고 낸드 계약가는 1분기 하락 전환이 예상된다. 중국 빅테크의 주문 축소가 방아쇠였다.",
+   "headline": "공급계약은 7년으로, 현물은 계약가 밑으로",
+   "summary": "메모리 3사는 빅테크와의 공급계약을 최장 7년으로 늘렸고 마이크론의 2027년 HBM(고대역폭 메모리)은 다 팔렸다. 반면 DDR5 현물가는 고정거래가 밑으로 내려왔고 낸드 계약가는 1분기 하락이 예상된다. 중국 클라우드 업체의 주문 축소가 컸다.",
    "so_what": "메모리를 한 덩어리로 보면 안 된다. HBM·서버 D램은 부족하고 낸드·소비자용은 하락 국면에 들어섰다.",
    "facts": [
     {
@@ -2146,32 +2244,32 @@
      "source": "Micron IR"
     },
     {
-     "text": "DDR5 16Gb 현물가가 12월 초부터 22일까지 16% 떨어졌다. 512Gb 낸드 웨이퍼는 고점 $22에서 약 $9로 내려왔다.",
+     "text": "삼성전자·SK하이닉스가 빅테크와의 장기 공급계약을 최장 5년에서 7년으로 늘렸다. 마이크론도 7년으로 늘렸다.",
+     "date": "2026-12-24",
+     "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+     "source": "서울경제"
+    },
+    {
+     "text": "DDR5 16Gb 현물가가 $50.83로 10월 말 고점보다 17.3% 내려, 11월 고정거래가 $51를 밑돌았다.",
+     "date": "2026-12-22",
+     "url": "https://en.sedaily.com/business/2026/12/22/ddr5-spot-prices-slide-17-percent-in-two-months-falling",
+     "source": "서울경제(TrendForce 집계)"
+    },
+    {
+     "text": "트렌드포스는 1분기 PC·서버 D램 계약가는 소폭 오르고, 낸드는 기업용 SSD를 뺀 대부분 품목이 내린다고 봤다.",
      "date": "2026-12-23",
-     "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/",
-     "source": "TrendForce"
-    },
-    {
-     "text": "알리바바·텐센트·바이트댄스가 삼성전자·SK하이닉스와 맺은 장기 구매 물량을 줄이려 한다는 보도가 나왔다.",
-     "date": "2026-12-17",
-     "url": "https://www.roic.ai/news/alibaba-tencent-bytedance-seek-to-trim-memory-chip-deals-as-export-curbs-bite-12-17-2026",
-     "source": "Roic.ai(The Information 인용)"
-    },
-    {
-     "text": "트렌드포스는 낸드 계약가가 2027년 1분기부터 내리고 분기마다 낙폭이 커질 수 있다고 봤다.",
-     "date": "2026-11-19",
-     "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html",
+     "url": "https://www.trendforce.com/research/download/RP261223FW",
      "source": "TrendForce"
     }
    ],
    "indicators": [
     {
-     "name": "DDR4 8Gb 현물가",
-     "value": "$38.56",
-     "prev": "전주 $39.80 (-3.1%)",
+     "name": "DDR5 16Gb 현물가",
+     "value": "$49.17",
+     "prev": "12월 22일 $50.83, 11월 고정거래가 $51",
      "dir": "down",
-     "as_of": "2026-12-22",
-     "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
+     "as_of": "2026-12-24",
+     "url": "https://www.trendforce.com/price/dram/dram_spot"
     },
     {
      "name": "512Gb 낸드 웨이퍼 현물가",
@@ -2182,12 +2280,12 @@
      "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
     },
     {
-     "name": "범용 D램 계약가 전망(2027년 1분기)",
-     "value": "+3~8%",
-     "prev": "4분기 +10~15%",
-     "dir": "down",
-     "as_of": "2026-11-27",
-     "url": "https://www.kitguru.net/channel/generaltech/joao-silva/ram-prices-may-finally-start-falling-in-2028-according-to-trendforce/"
+     "name": "삼성전자 HBM 매출 점유율 전망(2027년)",
+     "value": "40%",
+     "prev": "2026년 34%. SK하이닉스는 45%→32%",
+     "dir": "up",
+     "as_of": "2026-12-24",
+     "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html"
     }
    ],
    "next": [
@@ -2204,7 +2302,7 @@
    "cycle_stage": "PEAK",
    "tier_call": {
     "action": "KEEP",
-    "to": "HEAT",
+    "to": "WARM",
     "evidence": [
      "HBM 2027년 완판과 87% 총이익률",
      "현물가 급락과 낸드 하락 전환 전망"
@@ -2216,26 +2314,26 @@
    "id": "ITC-06",
    "pulse": "UP",
    "headline": "델 AI 서버 잔고 $132B, 광부품은 부족",
-   "summary": "델의 AI 서버 주문잔고가 1년 만에 7배로 늘었다. 광통신 레이저는 엔비디아·구글·메타가 생산능력을 선점하고 있고, AI용 적층세라믹콘덴서(MLCC)는 상반기까지 모자랄 전망이다. 스마트폰 생산은 3분기에 20% 줄었다.",
+   "summary": "델의 AI 서버 주문잔고가 1년 만에 7배로 늘었다. 광통신은 일부 고객이 2027년 수요 전망을 조금 낮췄지만, 부품이 모자라 출하는 여전히 공급이 정한다. AI용 적층세라믹콘덴서(MLCC)도 부족하다. 스마트폰 생산은 3분기에 20% 줄었다.",
    "so_what": "돈은 완제품보다 레이저·콘덴서 같은 부품에 몰린다. 같은 업종이라도 소비자 기기 쪽은 역풍이다.",
    "facts": [
     {
-     "text": "델은 8~10월에 AI 서버 $60.2B를 새로 수주했고 잔고는 $132.3B가 됐다. 전년의 7.2배다.",
-     "date": "2026-11-24",
-     "url": "https://www.nextplatform.com/compute/2026/11/25/dell-is-finally-making-money-on-genai-as-traditional-servers-boom/5312184",
-     "source": "The Next Platform"
+     "text": "미 연방거래위원회(FTC)가 마벨의 루멘텀 인수에 2차 자료를 요구하며 심사를 늘렸다. 두 회사의 완료 목표는 2027년 말이다.",
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm",
+     "source": "루멘텀 SEC 공시"
+    },
+    {
+     "text": "광모듈 업체 이노라이트는 일부 고객이 2027년 수요 전망을 조금 낮췄지만 수주잔고는 줄지 않았다고 밝혔다.",
+     "date": "2026-12-23",
+     "url": "https://www.stcn.com/article/detail/4394019.html",
+     "source": "증권시보"
     },
     {
      "text": "트렌드포스는 엔비디아·구글·메타가 광통신 레이저 칩 생산능력을 직접 확보하고 있다고 밝혔다.",
      "date": "2026-12-16",
      "url": "https://www.trendforce.com/presscenter/news/20261216-13355.html",
      "source": "TrendForce"
-    },
-    {
-     "text": "코히런트는 약 $20B 규모의 5년짜리 광부품 공급 계약을 따냈다. 매출은 2028년 초부터 잡힌다.",
-     "date": "2026-11-04",
-     "url": "https://futurumgroup.com/insights/coherent-q1-fy-2027-photonlink-wins-broaden-ai-infrastructure-reach/",
-     "source": "Futurum"
     },
     {
      "text": "AI용 MLCC 부족이 넓어지고 있고, 일본·한국 주요 업체는 2027년에 신규 증설이 거의 없다.",
@@ -2272,12 +2370,12 @@
    ],
    "next": [
     {
-     "date": "2027-02",
-     "what": "루멘텀·코히런트 10~12월 분기 실적"
+     "date": "2027-02-09",
+     "what": "마벨·루멘텀 합병 주주총회"
     },
     {
      "date": "2027-02",
-     "what": "델 4분기 실적: 잔고의 매출 전환 속도"
+     "what": "델·루멘텀·코히런트 분기 실적"
     }
    ],
    "balance": "BALANCED",
@@ -2296,7 +2394,7 @@
    "id": "ITC-07",
    "pulse": "UP",
    "headline": "스노우·크라우드스트라이크 성장 재가속",
-   "summary": "스노우플레이크 제품 매출은 45% 늘어 네 분기 연속 빨라졌고, 크라우드스트라이크 신규 연간반복매출은 58% 늘었다. 세일즈포스도 수주가 14% 늘었다. 오라클은 규제로 일부 계약을 덜어내 수주잔고가 직전 분기보다 줄었다.",
+   "summary": "스노우플레이크 제품 매출은 45% 늘어 네 분기 연속 빨라졌고, 크라우드스트라이크 신규 연간반복매출은 58% 늘었다. 세일즈포스도 수주가 14% 늘었다. 오라클은 규제로 수주잔고가 줄었고, OpenAI의 대금 지급은 내년 6월에야 시작될 전망이다.",
    "so_what": "AI가 소프트웨어를 잠식한다는 우려와 달리 데이터·보안은 가속 중이다. 대신 AI 원가가 이익률을 누른다.",
    "facts": [
     {
@@ -2312,10 +2410,10 @@
      "source": "Oracle IR"
     },
     {
-     "text": "크라우드스트라이크 신규 연간반복매출은 $419.2M으로 58% 늘었다. 지스케일러를 $43.9B에 인수하기로 했다.",
-     "date": "2026-11-23",
-     "url": "https://pulse2.com/crowdstrike-reports-record-arr-and-cash-flow-as-falcon-platform-adoption-accelerates/",
-     "source": "Pulse 2.0"
+     "text": "OpenAI가 오라클에 내는 돈은 내년 6월 시작해 첫해 약 $25B로 추정된다. 전체 컴퓨팅 비용은 2027년 최소 $90B다.",
+     "date": "2026-12-24",
+     "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo",
+     "source": "TNW(The Information 인용)"
     },
     {
      "text": "세일즈포스의 12개월 내 인식할 수주잔고는 $33.6B로 14% 늘었고, 연간 매출 전망을 $46.25~46.40B로 좁혀 올렸다.",
@@ -2359,7 +2457,7 @@
    "balance": "BALANCED",
    "cycle_stage": "EXPANSION",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "WARM",
     "evidence": [
      "스노우플레이크 제품 매출 네 분기 연속 가속",
@@ -2372,10 +2470,22 @@
   {
    "id": "ITC-08",
    "pulse": "FLAT",
-   "headline": "카드는 견조, 스테이블코인은 1년 새 축소",
-   "summary": "비자 결제액은 9%, 국경간 결제액은 14% 늘며 안정적이다. 반면 달러 스테이블코인 유통액은 1년 전보다 8% 줄어 카드망을 위협하던 속도가 꺾였다. 미국 11월 소매판매는 전월과 같았다.",
+   "headline": "연말 소비 견조, 스테이블코인은 1년 새 축소",
+   "summary": "연말 쇼핑철 카드 지출은 작년보다 빠르게 늘었다. 비자의 최근 분기 결제액도 9%, 국경간 결제액은 14% 늘었다. 반면 달러 스테이블코인 유통액은 1년 전보다 8% 줄었다. 재무부가 주 단위 규제 기준을 확정해 1월 법 시행 준비가 진전됐다.",
    "so_what": "스테이블코인의 카드망 잠식 우려는 당장은 약해졌다. 1월 18일 새 규칙 시행이 판을 다시 바꿀 수 있다.",
    "facts": [
+    {
+     "text": "마스터카드 집계로 11월 1일~12월 20일 미국 소매판매(자동차·주유 제외)가 5.7% 늘었다. 비자 집계는 5%로 작년의 두 배다.",
+     "date": "2026-12-22",
+     "url": "https://www.digitaltransactions.net/tech-buoys-holiday-spending-as-e-commerce-outpaces-in-store-shopping/",
+     "source": "Digital Transactions"
+    },
+    {
+     "text": "미 재무부가 발행액 $10B 이하 스테이블코인 회사는 주 규제를 택할 수 있게 하고, 기존 주 인가 업체에 최장 12개월 유예를 줬다.",
+     "date": "2026-12-23",
+     "url": "https://home.treasury.gov/news/press-releases/sb0721",
+     "source": "미 재무부"
+    },
     {
      "text": "달러 연동 스테이블코인 유통액은 $278.5B로 한 달 전 $281.9B, 1년 전 $304.0B보다 적다.",
      "date": "2026-12-23",
@@ -2387,18 +2497,6 @@
      "date": "2026-12-16",
      "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/",
      "source": "미 인구조사국(Stock Analysis)"
-    },
-    {
-     "text": "비자 7~9월 순매출은 $12.1B로 13% 늘었다. 2027 회계연도도 10%대 초반 성장을 예상한다.",
-     "date": "2026-10-27",
-     "url": "https://www.fxcintel.com/research/analysis/ct-visa-q4-2026-earnings",
-     "source": "FXC Intelligence"
-    },
-    {
-     "text": "미 통화감독청이 스테이블코인법 최종 시행규칙을 확정했다. 법은 2027년 1월 18일 발효된다.",
-     "date": "2026-10-21",
-     "url": "https://www.gibsondunn.com/the-genius-act-occ-finalizes-its-payment-stablecoin-framework/",
-     "source": "Gibson Dunn"
     }
    ],
    "indicators": [
@@ -2502,7 +2600,7 @@
    "next": [
     {
      "date": "2026-12-30",
-     "what": "AST 블루버드 14~16호 팰컨9 발사 예정"
+     "what": "AST 블루버드 14~16호 발사 예정(보도). 회사 공식 확인은 아직 없다"
     },
     {
      "date": "2027-01-28",
@@ -2512,7 +2610,7 @@
    "balance": "BALANCED",
    "cycle_stage": "EXPANSION",
    "tier_call": {
-    "action": "UP",
+    "action": "KEEP",
     "to": "WARM",
     "evidence": [
      "스타링크 가입자 +89%와 가입자당 매출 동반 상승",
@@ -2761,9 +2859,15 @@
    "id": "HLT-01",
    "pulse": "UP",
    "headline": "비만약 새 승인 잇따라, 경쟁은 가격으로",
-   "summary": "노보의 차세대 비만 주사 글렘웨이가 12월 17일 FDA 승인을 받았고, 릴리의 레타트루타이드는 직접 비교 임상에서 젭바운드를 이겼다. 애브비도 중국산 후보를 들여왔다. 제품은 늘고 현금가는 $299까지 내려왔다.",
+   "summary": "노보의 차세대 비만 주사 글렘웨이가 12월 17일 FDA 승인을 받았고, 릴리의 레타트루타이드는 직접 비교 임상에서 젭바운드를 이겼다. 제품은 늘고 현금가는 $299까지 내려왔다. 항암에서는 아스트라제네카가 $5B급으로 기대하던 이중항체를 접었다.",
    "so_what": "물량은 늘지만 가격결정력은 약해진다. 효능 격차를 쥔 릴리와 특허 만료를 앞둔 회사의 차이가 벌어진다.",
    "facts": [
+    {
+     "text": "아스트라제네카가 이중항체 항암제 볼루스토미그 개발을 전면 중단했다. 올해 초 연 최대 매출을 $5B 이상으로 봤던 후보다.",
+     "date": "2026-12-22",
+     "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+     "source": "BioPharma Dive"
+    },
     {
      "text": "노보 글렘웨이(카그리세마)가 FDA 승인을 받았다. 68주 평균 체중감소 22.7%, 1월 초 미국 출시 예정이다.",
      "date": "2026-12-17",
@@ -2775,12 +2879,6 @@
      "date": "2026-12-07",
      "url": "https://investor.lilly.com/node/55396",
      "source": "Eli Lilly"
-    },
-    {
-     "text": "애브비가 중국 레이노벤트의 비만약 권리(중국 외)를 선급금 $150M, 총 최대 $2.2B에 확보했다.",
-     "date": "2026-12-21",
-     "url": "https://finance.yahoo.com/news/abbvie-licenses-china-raynovent-obesity-174734604.html",
-     "source": "Pharmaceutical Technology"
     },
     {
      "text": "화이자가 2027년 매출을 $58~61B로 제시했다. 중간값이 시장 예상 $60.82B를 밑돈다.",
@@ -2834,9 +2932,15 @@
    "id": "HLT-02",
    "pulse": "UP",
    "headline": "대형 인수 이어지고 암백신 심사 돌입",
-   "summary": "사노피의 인스메드 $41B 인수에 이어 아스트라제네카가 리듬을 $10.1B에 산다. 모더나·머크의 맞춤형 암백신은 우선심사에 들어갔고 길리어드의 CAR-T도 승인됐다. 다만 FDA의 심사 지연이 사바라 등에 부담이다.",
-   "so_what": "후기 임상 자산이 여전히 부족해 인수 프리미엄이 붙는다. 반대로 단일 자산 회사는 FDA 일정에 휘둘린다.",
+   "summary": "사노피의 인스메드 $41B 인수에 이어 아스트라제네카가 리듬을 $10.1B에 산다. 모더나·머크의 맞춤형 암백신은 우선심사에 들어갔고 길리어드의 CAR-T도 승인됐다. 반면 심장 3상에 실패한 와이누아는 아이오니스가 손을 떼고 권리를 넘겼다.",
+   "so_what": "후기 임상 자산이 여전히 부족해 인수 프리미엄이 붙는다. 반대로 3상에 실패한 자산은 권리가 빠르게 정리된다.",
    "facts": [
+    {
+     "text": "아이오니스가 와이누아 전 세계 개발·판매를 아스트라제네카에 모두 넘긴다. 두 차례에 걸쳐 $374M을 받고 로열티는 한 자릿수 중반 이하로 준다.",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/ef20088499_8k.htm",
+     "source": "Ionis 8-K"
+    },
     {
      "text": "모더나·머크 맞춤형 암백신이 흑색종 수술 후 치료로 FDA 우선심사를 받는다. 결정 예정일은 2027년 6월 28일이다.",
      "date": "2026-12-22",
@@ -2854,12 +2958,6 @@
      "date": "2026-12-15",
      "url": "https://www.pharmexec.com/view/astrazeneca-acquires-rhythm-erasca-licenses-prmt5-inhibitor-pfizer-second-field-option-novavax-",
      "source": "Pharmaceutical Executive"
-    },
-    {
-     "text": "FDA가 사바라 희귀폐질환 신약의 11월 22일 결정 기한을 넘겼다. 새 기한은 주지 않았다.",
-     "date": "2026-11-20",
-     "url": "https://finviz.com/news/425757/savara-informed-that-fda-will-not-take-action-on-the-molgramostim-bla-for-autoimmune-pulmonary-alveolar-proteinosis-autoimmune-pap-by-the-pdufa-date",
-     "source": "Savara"
     }
    ],
    "indicators": [
@@ -2907,9 +3005,15 @@
    "id": "HLT-03",
    "pulse": "FLAT",
    "headline": "수술로봇 독주에 균열, 심혈관은 M&A",
-   "summary": "메드트로닉 휴고가 일반외과로 적응증을 넓히고 J&J 오타바가 첫 병원 계약을 맺어 다빈치의 미국 독주가 흔들린다. 다빈치 시술 증가율은 3분기 14%로 4년 만에 가장 낮았다. 보스턴사이언티픽의 페넘브라 인수는 EU를 통과했다.",
-   "so_what": "시술량은 늘지만 가속은 멈췄다. 로봇은 경쟁, 심혈관은 신제품과 인수가 점유율을 가른다.",
+   "summary": "메드트로닉 휴고가 일반외과로 넓히고 J&J 오타바가 첫 병원 계약을 맺어 다빈치의 미국 독주가 흔들린다. 다빈치 시술 증가율은 3분기 14%로 4년 만에 가장 낮았다. 혁신기기의 보험 적용을 앞당기는 법안이 의회를 통과해 신제품 매출 시점은 빨라질 수 있다.",
+   "so_what": "시술량은 늘지만 가속은 멈췄다. 신제품은 허가보다 보험 적용이 매출 시점을 정해 새 법안의 시행이 중요하다.",
    "facts": [
+    {
+     "text": "FDA 혁신기기의 메디케어 보장을 앞당기는 법안이 의회를 통과했다. 진단 제품도 대상이다. 6월 말까지 지정 기기는 1,320개다.",
+     "date": "2026-12-20",
+     "url": "https://medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718",
+     "source": "MedTech Dive"
+    },
     {
      "text": "EU가 보스턴사이언티픽의 페넘브라 인수를 색전 코일 사업 매각 조건으로 승인했다. 코일은 메리트가 $750M에 산다.",
      "date": "2026-12-18",
@@ -2927,12 +3031,6 @@
      "date": "2026-12-03",
      "url": "https://finance.yahoo.com/healthcare/articles/abbott-dexcom-face-narrower-expected-210033681.html",
      "source": "MedTech Dive"
-    },
-    {
-     "text": "앨러게니헬스가 $80M을 들여 다빈치 5를 24대 추가한다. 병원의 로봇 투자는 이어지고 있다.",
-     "date": "2026-12-14",
-     "url": "https://finance.yahoo.com/news/allegheny-taps-intuitive-da-vinci-125353747.html",
-     "source": "Medical Device Network"
     }
    ],
    "indicators": [
@@ -2980,9 +3078,21 @@
    "id": "HLT-04",
    "pulse": "UP",
    "headline": "임상수탁 수주 회복, 암 혈액검사 첫 승인",
-   "summary": "임상수탁(CRO) 양대 회사의 3분기 신규 수주가 매출을 웃돌았고 다나허의 바이오공정 주문도 10%대 중반 늘었다. 12월에는 그레일의 다중암 혈액검사가 FDA 첫 승인을 받았다. 중국 견제 명단은 공개 여부를 확인하지 못했다.",
-   "so_what": "수주가 매출보다 먼저 돌아섰다. 2027년 매출 전환 속도와 중국 위탁사 규제가 다음 변수다.",
+   "summary": "임상수탁(CRO) 양대 회사의 3분기 신규 수주가 매출을 웃돌았고 다나허의 바이오공정 주문도 늘었다. 12월에는 그레일의 다중암 혈액검사가 FDA 첫 승인을 받았고 검사 수가 삭감도 미뤄질 전망이다. 중국 견제 명단은 법정 시한을 넘겼지만 나오지 않았다.",
+   "so_what": "수주가 매출보다 먼저 돌아섰다. 명단이 늦어져 중국 위탁사 물량이 옮겨갈 시점은 여전히 불확실하다.",
    "facts": [
+    {
+     "text": "백악관 예산실의 중국 바이오 우려기업 첫 명단이 법정 시한 12월 18일을 넘겼다. 21일까지 관보와 예산실 사이트에서 발견되지 않았다.",
+     "date": "2026-12-21",
+     "url": "https://eastwestbiobrief.com/episodes/2026-12-21-weekly-washingtons-biosecure-list-late-who-makes-americas-medicines/",
+     "source": "East West Bio Brief"
+    },
+    {
+     "text": "메디케어 임상검사 수가 삭감(연 최대 15%)을 2027년 말까지 미루는 법안이 의회를 통과했다. 기존 유예는 2027년 3월까지였다.",
+     "date": "2026-12-20",
+     "url": "https://www.discoveriesinhealthpolicy.com/2026/12/congressional-health-extendeers-maybe.html",
+     "source": "Discoveries in Health Policy"
+    },
     {
      "text": "그레일 갤러리가 다중암 혈액검사로는 처음 FDA 승인을 받았다. 50세 이상 처방용이다.",
      "date": "2026-12-15",
@@ -2990,22 +3100,10 @@
      "source": "MedCity News"
     },
     {
-     "text": "삼성바이오로직스가 아시아 제약사 계약을 795억 원 늘렸다. 창립 후 누적 수주는 $22.3B다.",
-     "date": "2026-12-17",
-     "url": "https://www.mt.co.kr/en/thebio/2026/12/17/2026121708461661832",
-     "source": "머니투데이"
-    },
-    {
      "text": "아이콘의 3분기 순수주는 $3.15B로 매출의 1.56배였다. 수주잔고는 $24.5B로 전분기보다 4.8% 늘었다.",
      "date": "2026-10-27",
      "url": "https://finviz.com/news/409432/icon-reports-third-quarter-2026-results",
      "source": "ICON plc"
-    },
-    {
-     "text": "미 국방부가 법원 명령에 따라 우시앱텍을 중국 군사기업 명단에서 뺐다. 재지정 가능성은 남아 있다.",
-     "date": "2026-11-19",
-     "url": "https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list",
-     "source": "Holland & Knight"
     }
    ],
    "indicators": [
@@ -3061,9 +3159,15 @@
    "id": "HLT-05",
    "pulse": "UP",
    "headline": "보험사 마진 회복, 정책이 다음 관문",
-   "summary": "휴매나와 유나이티드헬스가 2027년 이익 전망을 시장 예상보다 높게 냈다. 적자 계약을 줄여 의료비 비율이 내려온 덕분이다. 다만 CMS가 메디케어 어드밴티지 품질등급을 까다롭게 바꾸면 10년간 $107B가 깎일 수 있다.",
+   "summary": "휴매나와 유나이티드헬스가 2027년 이익 전망을 시장 예상보다 높게 냈다. 적자 계약을 줄여 의료비 비율이 내려온 덕분이다. 다만 CMS의 품질등급 개편안은 10년간 $107B를 깎을 수 있고, 사전승인 규제를 강화하는 법안도 의회를 통과했다.",
    "so_what": "이익 회복은 성장보다 가입자 축소에서 왔다. 등급·감사 규정이 확정되면 회복 폭이 달라진다.",
    "facts": [
+    {
+     "text": "메디케어 어드밴티지 사전승인을 전자화하고 거절 내역 공개를 넓히는 법안이 의회를 통과했다. 대부분 2029년부터 적용된다.",
+     "date": "2026-12-20",
+     "url": "https://www.ahcancal.org/News-and-Communications/Blog/Pages/Congress-Passes-Major-Health-Policy-Package.aspx",
+     "source": "AHCA/NCAL"
+    },
     {
      "text": "유나이티드헬스가 2027년 조정 주당이익을 $23.50 이상으로 제시했다. 매출 전망 $457B는 예상 $463.3B를 밑돌았다.",
      "date": "2026-12-15",
@@ -3081,12 +3185,6 @@
      "date": "2026-11-23",
      "url": "https://stockanalysis.com/news/unitedhealth-humana-cvs-medicare-advantage-exposure/",
      "source": "Stock Analysis"
-    },
-    {
-     "text": "매케슨 회계 2분기 매출은 $110.96B로 예상을 넘었다. 연간 주당이익 전망은 $45.60~46.40다.",
-     "date": "2026-11-04",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/mckesson-fiscal-q2-earnings-snapshot-211901492.html",
-     "source": "AP"
     }
    ],
    "indicators": [
@@ -3205,10 +3303,16 @@
   {
    "id": "FIN-02",
    "pulse": "FLAT",
-   "headline": "IB 수수료 꺾이고 사모신용 환매는 진정",
-   "summary": "11월 Anthropic이 주당 $83에 상장해 대형 IPO 창구는 열렸다. 그러나 BofA CEO는 4분기 업계 투자은행 수수료가 전년보다 12~13% 줄 것으로 봤다. 사모신용은 환매 요청이 조금 줄었지만 새로 들어오는 돈이 급감했다.",
-   "so_what": "거래 플랫폼은 거래량이 이익을 받친다. 사모신용 운용사는 환매보다 신규 자금 유입이 살아나는지가 수수료 성장을 가른다.",
+   "headline": "사모신용 환매는 진정, 대출 부실은 증가",
+   "summary": "11월 Anthropic 상장으로 대형 IPO 창구는 열렸지만 4분기 업계 투자은행 수수료는 전년보다 12~13% 줄 전망이다. 사모신용은 Blackstone에 이어 Apollo도 환매 요청이 줄었다. 그러나 3분기에 조건을 고친 부실 대출은 $2.73B로 전 분기의 두 배를 넘었다.",
+   "so_what": "거래 플랫폼은 거래량이 이익을 받친다. 사모신용은 관심이 환매에서 대출 회수율로 옮겨가고 있다.",
    "facts": [
+    {
+     "text": "Apollo 대표 사모신용펀드의 4분기 환매 요청이 지분의 13.3%로 전 분기 14.7%보다 줄었다. 다만 새로 접수된 요청은 15% 늘었다(TD Cowen 추정).",
+     "date": "2026-12-24",
+     "url": "https://whtc.com/2026/12/24/private-credit-roundup-as-2026-closes-redemptions-ease-and-loan-stress-rises/",
+     "source": "Reuters"
+    },
     {
      "text": "BofA CEO는 4분기 투자은행 수수료가 자사 약 10%, 업계 12~13% 줄 것으로 봤다. 트레이딩은 보합~2% 증가다.",
      "date": "2026-12-09",
@@ -3220,12 +3324,6 @@
      "date": "2026-12-05",
      "url": "https://www.gulf-times.com/article/739551/business/blackstones-75bn-private-credit-fund-sees-redemption-requests-dip-new-sales-lag",
      "source": "Gulf Times"
-    },
-    {
-     "text": "Goldman Sachs는 3분기 M&A 자문 수익이 $1.7B로 3분기 기준 최대였고 수주잔고도 탄탄하다고 밝혔다.",
-     "date": "2026-12-08",
-     "url": "https://quartr.com/events/the-goldman-sachs-group-inc-gs-goldman-sachs-2026-u-s-financial-services-conference_3Y4imoqx",
-     "source": "Quartr(콘퍼런스 요약)"
     },
     {
      "text": "Anthropic이 공모가를 희망 범위 $70~78보다 높은 $83로 정했다. 완전희석 기준 기업가치는 약 $1.49T다.",
@@ -3244,12 +3342,12 @@
      "url": "https://stockanalysis.com/news/bank-of-america-q4-2026-investment-banking-fees-outlook/"
     },
     {
-     "name": "BCRED 분기 환매 요청",
-     "value": "지분의 약 9%",
-     "prev": "전 분기 약 10%",
-     "dir": "down",
-     "as_of": "2026-12-05",
-     "url": "https://www.gulf-times.com/article/739551/business/blackstones-75bn-private-credit-fund-sees-redemption-requests-dip-new-sales-lag"
+     "name": "사모신용 부실 대출 재조정액(3분기, 원가)",
+     "value": "$2.73B",
+     "prev": "2분기 $1.18B, 회수율 추정 53.9%→51%",
+     "dir": "up",
+     "as_of": "2026-09-30",
+     "url": "https://whtc.com/2026/12/24/private-credit-roundup-as-2026-closes-redemptions-ease-and-loan-stress-rises/"
     },
     {
      "name": "Robinhood 주식 거래대금(11월)",
@@ -3402,6 +3500,10 @@
    ],
    "next": [
     {
+     "date": "2027-01-04",
+     "what": "아파트 리츠 IRT의 센터스페이스 합병 완료 예정"
+    },
+    {
      "date": "2027-01",
      "what": "Trepp 12월 CMBS 연체율"
     }
@@ -3422,9 +3524,15 @@
    "id": "RLE-02",
    "pulse": "UP",
    "headline": "디지털리얼티 임대 잔고 $2.5B, 석 달 새 32% 증가",
-   "summary": "디지털리얼티의 3분기 신규 계약은 연 $855M으로 전분기의 2.8배였다. 에퀴닉스 예약도 $533M으로 최대다. 채굴업체 출신 개발사는 수십억 달러 임대를 잇달아 땄다. 전력 지연으로 일정이 밀리는 곳도 나왔다.",
-   "so_what": "계약은 충분하다. 이제는 전력을 받아 제때 넘기는 회사가 임대료를 먼저 번다.",
+   "summary": "디지털리얼티의 3분기 신규 계약은 연 $855M으로 전분기의 2.8배였다. 에퀴닉스 예약도 $533M으로 최대다. 12월 22일에는 뉴에라에너지가 텍사스 180 MW를 $5.2B에 임대했다. 텍사스의 데이터센터 허가 중단은 11월에 풀렸지만, 이번에도 기존 전력을 확보한 1단계만 계약됐다.",
+   "so_what": "계약은 충분하다. 이미 전력을 쥔 부지가 먼저 계약되고, 제때 넘기는 회사가 임대료를 먼저 번다.",
    "facts": [
+    {
+     "text": "뉴에라에너지가 텍사스 180 MW를 익명의 AI 기업에 15년, 약 $5.2B에 임대했다. 2027년 9월까지 전력이 들어온 부지를 넘긴다.",
+     "date": "2026-12-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/0002028336/000119312526507404/nuai-20261222.htm",
+     "source": "New Era 8-K"
+    },
     {
      "text": "테라울프가 168 MW 건물을 인도해 임대료가 나오는 용량이 270 MW로 늘었다. 연 임대매출은 약 $500M 규모다.",
      "date": "2026-12-16",
@@ -3436,12 +3544,6 @@
      "date": "2026-11-23",
      "url": "https://w.media/applied-digital-signs-us-5-4-billion-hyperscaler-lease/",
      "source": "w.media"
-    },
-    {
-     "text": "라이엇이 코르시카나 910 MW 전체를 AI 연구소에 15년, 약 $28B에 임대했다.",
-     "date": "2026-11-04",
-     "url": "https://www.riotplatforms.com/riot-platforms-reports-third-quarter-2026-financial-results-and-strategic-highlights/",
-     "source": "라이엇"
     },
     {
      "text": "네비우스는 빌린 데이터센터의 전력 지연 등으로 2026년 매출을 전망 하단인 $3.0B 수준으로 낮춰 잡았다.",
@@ -3478,12 +3580,12 @@
    ],
    "next": [
     {
-     "date": "2027-02",
-     "what": "디지털리얼티·에퀴닉스 4분기 실적과 2027년 전망"
+     "date": "2026-12-28",
+     "what": "테라울프 $5.25B 채권(금리 10.25%) 납입 완료 여부"
     },
     {
-     "date": "2027-03",
-     "what": "테라울프 다음 168 MW 건물 인도 예정"
+     "date": "2027-02",
+     "what": "디지털리얼티·에퀴닉스 4분기 실적과 2027년 전망"
     }
    ],
    "balance": "SHORTAGE",
@@ -3502,10 +3604,22 @@
   {
    "id": "RLE-03",
    "pulse": "DOWN",
-   "headline": "레나 수주 20% 급감, 단독주택 착공 6년 최저",
-   "summary": "레나의 9~11월 신규 수주가 전년보다 20% 줄고 매출총이익률은 12.2%로 떨어졌다. 11월 단독주택 착공은 2020년 5월 이후 가장 적다. 주택담보대출 금리가 7%를 넘으면서 할인도 수요를 살리지 못했다.",
-   "so_what": "건설사가 착공을 줄이기 시작해 재고 정리의 첫 단계로 볼 수 있다. 마진 바닥은 아직 확인되지 않았다.",
+   "headline": "신규주택 판매 4년 만에 최저, 재고 10.1개월",
+   "summary": "11월 신규주택 판매가 전년보다 25.8% 줄어 재고가 10.1개월치로 불었다. KB홈 주문은 24%, 레나 수주는 20% 감소했고 두 회사 모두 다음 분기 이익률을 더 낮게 봤다. 주택담보대출 금리도 7.21%로 다시 올랐다.",
+   "so_what": "건설사가 착공과 토지 투자를 줄이고 있지만 판매가 더 빨리 줄어 재고 부담이 커졌다. 마진 바닥은 아직이다.",
    "facts": [
+    {
+     "text": "11월 신규주택 판매는 연율 56.2만 채로 전월보다 11.1%, 전년보다 25.8% 줄었다. 2022년 9월 이후 가장 적다.",
+     "date": "2026-12-23",
+     "url": "https://eyeonhousing.org/2026/12/new-home-sales-fall-to-lowest-level-since-september-2022/",
+     "source": "전미주택건설협회·인구조사국"
+    },
+    {
+     "text": "KB홈의 9~11월 순주문은 1,827채로 24% 줄고 취소율은 18%에서 25%로 올랐다. 다음 분기 이익률은 11.2~12.8%로 봤다.",
+     "date": "2026-12-22",
+     "url": "https://finviz.com/news/436072/kb-home-reports-2026-fourth-quarter-and-full-year-results",
+     "source": "KB홈"
+    },
     {
      "text": "레나의 신규 수주는 15,954채로 20% 줄었다. 매출총이익률은 12.2%로 전년 17.0%에서 내렸다.",
      "date": "2026-12-16",
@@ -3517,54 +3631,42 @@
      "date": "2026-12-17",
      "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist",
      "source": "전미주택건설협회"
-    },
-    {
-     "text": "12월 건설업 체감지수는 24로 2012년 4월 이후 가장 낮다. 건설사 64%가 판촉 혜택을 줬다.",
-     "date": "2026-12-16",
-     "url": "https://nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches",
-     "source": "전미주택건설협회"
-    },
-    {
-     "text": "30년 고정 주택담보대출 금리는 7.15%로 전주 7.23%에서 내렸다. 1년 전은 6.21%였다.",
-     "date": "2026-12-17",
-     "url": "https://www.morningstar.com/news/globe-newswire/9898330/mortgage-rates-fall-to-715",
-     "source": "프레디맥"
     }
    ],
    "indicators": [
     {
-     "name": "단독주택 착공(연율)",
-     "value": "78.6만 채",
-     "prev": "전년 대비 -15.4%",
+     "name": "신규주택 재고",
+     "value": "10.1개월",
+     "prev": "10월 8.9개월(수정치), 전년 7.7개월",
+     "dir": "up",
+     "as_of": "2026-11-30",
+     "url": "https://www.census.gov/construction/nrs/current/index.html"
+    },
+    {
+     "name": "신규주택 판매(연율)",
+     "value": "56.2만 채",
+     "prev": "10월 63.2만 채, 전년 75.7만 채",
      "dir": "down",
      "as_of": "2026-11-30",
-     "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist"
+     "url": "https://www.census.gov/construction/nrs/current/index.html"
     },
     {
      "name": "30년 주택담보대출 금리",
-     "value": "7.15%",
-     "prev": "전주 7.23%, 전년 6.21%",
-     "dir": "down",
-     "as_of": "2026-12-17",
-     "url": "https://www.morningstar.com/news/globe-newswire/9898330/mortgage-rates-fall-to-715"
-    },
-    {
-     "name": "신규주택 재고",
-     "value": "8.0개월",
-     "prev": "9월 9.3개월, 전년 9.0개월",
-     "dir": "down",
-     "as_of": "2026-10-31",
-     "url": "https://www.census.gov/construction/nrs/current/index.html"
+     "value": "7.21%",
+     "prev": "전주 7.15%, 전년 6.18%",
+     "dir": "up",
+     "as_of": "2026-12-24",
+     "url": "https://www.freddiemac.com/pmms"
     }
    ],
    "next": [
     {
-     "date": "2026-12-23",
-     "what": "11월 신규주택 판매 발표"
-    },
-    {
      "date": "2027-01-19",
      "what": "1월 건설업 체감지수 발표"
+    },
+    {
+     "date": "2027-01-27",
+     "what": "12월 신규주택 판매 발표"
     }
    ],
    "balance": "GLUT",
@@ -3573,7 +3675,8 @@
     "action": "KEEP",
     "to": "COLD",
     "evidence": [
-     "레나 수주 -20%·이익률 12.2%",
+     "11월 신규주택 판매 2022년 9월 이후 최저·재고 10.1개월",
+     "KB홈 주문 -24%, 레나 수주 -20%",
      "단독주택 착공 2020년 5월 이후 최저"
     ],
     "reason": "침체가 깊어졌지만 구조적 쇠퇴가 아니라 금리에 눌린 경기 하강이다."
@@ -3706,10 +3809,22 @@
   {
    "id": "STP-03",
    "pulse": "UP",
-   "headline": "Velo, 미국 파우치 성장분 80% 가져갔다",
-   "summary": "BAT의 Velo·Grizzly가 올해 미국 신형 니코틴 파우치 점유율을 13.1%p 늘려 31.4%로 올렸다. FDA는 10월 말 Velo 24개 제품의 판매를 허가했다. Zyn 출하도 3분기에 4.2% 늘었지만 Philip Morris는 4분기 투자를 더 늘린다.",
-   "so_what": "시장은 커지지만 Zyn 독주는 약해졌다. 점유율 경쟁이 판촉비와 가격 인하로 번지면 파우치 마진이 깎인다.",
+   "headline": "Altria·JT의 £30B 인수안에 Imperial 기울어",
+   "summary": "Altria와 Japan Tobacco가 Imperial Brands에 주당 40파운드를 최종안으로 냈다. 네 번 거절했던 이사회가 확정 제안이 오면 권고할 뜻을 밝혔고 시한은 1월 15일로 늦춰졌다. 파우치에서는 BAT가 미국 점유율을 31.4%까지 올렸다.",
+   "so_what": "흡연 감소를 합병으로 메우는 단계다. 성사되면 JT가 미국 사업을, Altria가 해외를 얻는다. 파우치 경쟁은 그대로 남는다.",
    "facts": [
+    {
+     "text": "Imperial 이사회가 약 £30.2B의 인수안에 대해 확정 제안이 나오면 권고할 뜻을 밝혔다. 아직 구속력 있는 제안은 아니다.",
+     "date": "2026-12-24",
+     "url": "https://www.rttnews.com/3725409/imperial-brands-issues-statement-on-best-and-final-proposal-announces-pusu-extension.aspx",
+     "source": "RTTNews"
+    },
+    {
+     "text": "인수가 성사되면 Japan Tobacco가 Imperial의 최대 단일 시장인 미국 사업을, Altria가 나머지를 가져간다.",
+     "date": "2026-12-23",
+     "url": "https://cityam.com/altria-and-japan-tobacco-table-final-30bn-offer-for-imperial",
+     "source": "City AM"
+    },
     {
      "text": "BAT는 Velo와 Grizzly의 미국 점유율이 31.4%로 올해 13.1%p 늘었고, 시장 성장분의 약 80%를 차지했다고 밝혔다.",
      "date": "2026-12-08",
@@ -3721,12 +3836,6 @@
      "date": "2026-10-30",
      "url": "https://www.fda.gov/tobacco-products/ctp-newsroom/fda-authorizes-marketing-24-velo-nicotine-pouches",
      "source": "FDA"
-    },
-    {
-     "text": "Zyn의 3분기 미국 출하가 32억 개로 4.2% 늘었다. 회사는 4분기에 광고와 20개들이 전환 투자를 더 늘린다.",
-     "date": "2026-10-21",
-     "url": "https://finviz.com/news/405122/philip-morris-international-reports-2026-third-quarter-first-nine-months-results-and-updates-2026-full-year-adjusted-diluted-eps-forecast-for-currency-only",
-     "source": "Philip Morris International"
     }
    ],
    "indicators": [
@@ -3749,6 +3858,10 @@
    ],
    "next": [
     {
+     "date": "2027-01-15",
+     "what": "Altria·Japan Tobacco의 Imperial 인수 확정 제안 시한"
+    },
+    {
      "date": "2027-02",
      "what": "BAT·Philip Morris 연간 실적, Zyn 4분기 출하"
     }
@@ -3760,9 +3873,9 @@
     "to": "WARM",
     "evidence": [
      "파우치 점유율 이동",
-     "FDA 추가 허가"
+     "Imperial 인수 협상 진전"
     ],
-    "reason": "수요는 늘지만 경쟁이 심해져 단계를 올릴 근거로는 부족하다."
+    "reason": "인수 협상은 업계 재편 신호지만 수요 개선은 아니고 확정 제안도 아직 없다."
    }
   },
   {
@@ -3834,21 +3947,27 @@
   {
    "id": "DIS-01",
    "pulse": "DOWN",
-   "headline": "미국·중국 11월 판매가 함께 꺾였다",
-   "summary": "미국 11월 신차 판매는 연율 1,570만 대로 두 달째 1,600만 대를 밑돌았다. 중국은 수출을 뺀 내수가 24% 급감했다. 12월 미국 판매는 1,620만 대로 반등할 전망이지만 상당 부분이 영업일 효과다. 전기차 재고는 103일로 다시 늘었다.",
-   "so_what": "수요가 막힌 중국 업체가 수출을 62% 늘려 해외 가격 경쟁이 심해진다. 재고가 쌓인 전기차부터 마진 압박이 커진다.",
+   "headline": "미·중 부진 속 유럽 전기차 월 30만 대 돌파",
+   "summary": "중국 승용차 소매는 12월 1~20일에도 15% 줄었다. 미국은 12월 연율 1,620만 대로 반등할 전망이나 영업일 효과가 크고 월 할부금은 최대다. 유럽은 예외로, 11월 EU 신차 등록이 7.8% 늘고 순수전기차 비중이 31.9%였다.",
+   "so_what": "유럽의 성장은 기존 업체 몫이 아니다. 11월 Tesla와 BYD 등록은 두 배를 넘었고 폭스바겐과 르노는 줄었다.",
    "facts": [
     {
-     "text": "Cox는 12월 미국 신차 판매를 연율 1,620만 대로 전망했다. 11월은 1,570만 대였다. 올해 판매는 1,610만 대로 1.6% 준다.",
-     "date": "2026-12-16",
-     "url": "https://www.coxautoinc.com/press-releases/q4-september-2026-cox-automotive-new-vehicle-sales-forecast-press-release/",
-     "source": "Cox Automotive"
+     "text": "11월 EU 순수전기차 등록이 30만 5,625대로 61.9% 늘었다. 1~11월 비중은 24.2%로 1년 전 16.9%보다 높다.",
+     "date": "2026-12-22",
+     "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf",
+     "source": "유럽자동차제조협회(ACEA)"
     },
     {
-     "text": "미국 신형 전기차 재고가 11월 103일분으로 전월보다 16.1% 늘었다. 판매는 7만 6,285대로 전월보다 8% 줄었다.",
-     "date": "2026-12-17",
-     "url": "https://www.coxautoinc.com/insights/ev-market-monitor-november-2026/",
-     "source": "Cox Automotive"
+     "text": "12월 1~20일 중국 승용차 소매는 103만 5천 대로 15% 줄었다. 도매는 5% 감소에 그쳐 딜러 재고 부담이 커졌다.",
+     "date": "2026-12-23",
+     "url": "https://cnevpost.com/2026/12/23/china-nev-retail-dec-1-20-2026/",
+     "source": "CnEVPost(중국승용차협회 자료)"
+    },
+    {
+     "text": "J.D. Power는 12월 미국 신차 월 할부금을 사상 최대인 855달러로 봤다. 전년보다 4.7% 높다. 연율 판매는 1,620만 대 전망이다.",
+     "date": "2026-12-22",
+     "url": "https://www.cbtnews.com/december-new-vehicle-payments-855/",
+     "source": "CBT News(J.D. Power 자료)"
     },
     {
      "text": "중국 11월 자동차 판매는 309만 대로 9.9% 줄었다. 내수는 24% 감소한 206만 대, 수출은 62% 늘어난 103만 대다.",
@@ -3875,12 +3994,12 @@
      "url": "https://www.coxautoinc.com/insights/ev-market-monitor-november-2026/"
     },
     {
-     "name": "중국 자동차 내수(11월)",
-     "value": "206만 대",
-     "prev": "전년 대비 -24%",
+     "name": "중국 승용차 소매(12월 1~20일)",
+     "value": "103만 5천 대",
+     "prev": "전년 대비 -15%, 전월 대비 +18%",
      "dir": "down",
-     "as_of": "2026-11-30",
-     "url": "https://www.just-auto.com/news/chinese-vehicle-sales-decline-10-in-november/"
+     "as_of": "2026-12-20",
+     "url": "https://cnevpost.com/2026/12/23/china-nev-retail-dec-1-20-2026/"
     }
    ],
    "next": [
@@ -3895,27 +4014,28 @@
     "action": "KEEP",
     "to": "COLD",
     "evidence": [
-     "중국 내수 급감",
-     "미국 판매 연율 1,600만 대 하회"
+     "중국 소매 감소 지속",
+     "미국 판매 연율 1,600만 대 하회",
+     "유럽 전기차 급증"
     ],
-    "reason": "양대 시장이 동시에 약해 기존 단계가 맞다."
+    "reason": "유럽은 좋아졌지만 중국과 미국이 약해 기존 단계가 맞다."
    }
   },
   {
    "id": "DIS-02",
    "pulse": "DOWN",
    "headline": "나이키 중국 29% 급감, 명품 회복도 후퇴",
-   "summary": "Nike의 9~11월 매출이 11% 줄었고 중국은 29% 급감했다. 명품도 3분기에 다시 꺾였다. LVMH의 패션·가죽 매출은 중국 둔화로 5% 줄어 2분기 1% 증가에서 돌아섰다. Bain은 내년 명품 성장률을 0~4%로 본다.",
+   "summary": "Nike의 9~11월 매출이 11% 줄었고 중국은 29% 급감했다. LVMH의 3분기 패션·가죽 매출도 5% 줄었다. Kering은 Valentino 지분에서 약 €1.2B를 손실 처리한다. 미국 연말 의류 소비는 3%, 보석은 1% 느는 데 그쳤다.",
    "so_what": "9월에 보던 중국 회복 시나리오가 두 회사 숫자에서 깨졌다. 미국 고소득층 의존이 커져 증시 조정에 더 취약하다.",
    "facts": [
     {
-     "text": "Nike의 회계 2분기 매출은 $11.0B로 11% 줄었다. 도매는 12%, 직접 판매는 9% 감소했고 매출총이익률은 40.8%였다.",
-     "date": "2026-12-17",
-     "url": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
-     "source": "Nike"
+     "text": "Kering이 Valentino 지분 30%의 가치를 낮춰 2026년 결산에 약 €1.2B의 비현금 손실을 반영한다.",
+     "date": "2026-12-21",
+     "url": "https://www.globenewswire.com/news-release/2026/12/21/3424873/0/en/kering-kering-updates-the-valuation-of-its-valentino-investment.html",
+     "source": "Kering"
     },
     {
-     "text": "Nike의 중화권 매출은 $1.01B로 29% 줄었다. 북미도 8% 감소한 $5.21B였다.",
+     "text": "Nike의 회계 2분기 매출은 $11.0B로 11% 줄었다. 중화권은 $1.01B로 29%, 북미는 $5.21B로 8% 감소했다.",
      "date": "2026-12-17",
      "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
      "source": "StockAnalysis"
@@ -3949,42 +4069,54 @@
      "dir": "down",
      "as_of": "2026-09-30",
      "url": "https://www.luxurytribune.com/en/lvmh-fashion-and-leather-goods-sales-fall-in-the-third-quarter-of-2026"
+    },
+    {
+     "name": "미국 연말 의류 지출(12월 20일까지)",
+     "value": "전년 대비 +3%",
+     "prev": "전체 소매 +5.7%, 보석 +1%",
+     "dir": "up",
+     "as_of": "2026-12-20",
+     "url": "https://www.retail-insight-network.com/newsletters/us-holiday-retail-sales-rise-5-7-mastercard"
     }
    ],
    "next": [
     {
      "date": "2027-01",
      "what": "LVMH 연간 실적, 중국 수요 언급"
+    },
+    {
+     "date": "2027-02-10",
+     "what": "Kering 연간 실적, Valentino 손실 반영"
     }
    ],
    "balance": "BALANCED",
    "cycle_stage": "TROUGH",
    "tier_call": {
-    "action": "DOWN",
+    "action": "KEEP",
     "to": "NEUTRAL",
     "evidence": [
      "Nike 중화권 매출 29% 감소",
-     "LVMH 패션·가죽 매출 5% 감소로 재반락",
-     "Bain의 2027년 0~4% 저성장 전망"
+     "LVMH 패션·가죽 재반락",
+     "Kering의 Valentino 손실 처리"
     ],
-    "reason": "중국 회복이라는 WARM의 근거가 서로 다른 두 회사 실적에서 약해졌다."
+    "reason": "직전 판에서 이미 내린 단계를 새 소식이 뒷받침한다."
    }
   },
   {
    "id": "DIS-03",
    "pulse": "UP",
    "headline": "2027년 크루즈 3분의 2 예약, 호텔도 상향",
-   "summary": "Carnival은 2027년 물량의 약 3분의 2를 사상 최고가로 이미 팔았다. CoStar는 올해 미국 호텔 객실당매출(RevPAR) 성장률을 4.4%에서 5.9%로 올렸다. 다만 내년은 2.7%로 둔화하고, McDonald's 미국 매출은 줄어 저가 외식은 약하다.",
-   "so_what": "객실과 선실 공급이 적어 가격결정력이 유지된다. 유가 재상승과 소비심리 급락이 내년 마진의 변수다.",
+   "summary": "Carnival은 2027년 물량의 약 3분의 2를 사상 최고가로 이미 팔았다. CoStar는 올해 미국 호텔 객실당매출(RevPAR) 성장률을 5.9%로 올렸다. 다만 연말 여행객은 1억 2,146만 명으로 작년과 비슷하고 항공 이용은 줄 전망이다.",
+   "so_what": "객실과 선실 공급이 적어 가격결정력이 유지된다. 연말 여행 인원은 늘지 않아 가격이 꺾이면 매출도 바로 둔해진다.",
    "facts": [
     {
-     "text": "Carnival은 2027년 물량의 약 3분의 2가 예약됐다고 밝혔다. 고객 선수금은 $7.7B로 4분기 기준 최대다.",
-     "date": "2026-12-18",
-     "url": "https://finviz.com/news/435237/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income",
-     "source": "Carnival"
+     "text": "AAA는 연말 여행객을 1억 2,146만 명으로 예상했다. 작년 1억 2,152만 명과 비슷하다. 항공은 794만 명으로 줄고 운임은 14% 올랐다.",
+     "date": "2026-12-22",
+     "url": "https://www.hoteldive.com/news/aaa-holiday-travel-forecast-2026/886544/",
+     "source": "Hotel Dive(AAA 자료)"
     },
     {
-     "text": "Carnival은 2027년 순수익률이 환율 영향을 빼고 2.8% 오를 것으로 봤다. 1분기는 0.9% 하락을 예상했다.",
+     "text": "Carnival은 2027년 물량의 약 3분의 2가 예약됐다고 밝혔다. 고객 선수금은 $7.7B로 4분기 기준 최대다.",
      "date": "2026-12-18",
      "url": "https://finviz.com/news/435237/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income",
      "source": "Carnival"
@@ -4018,6 +4150,14 @@
      "dir": "up",
      "as_of": "2026-11-30",
      "url": "https://finviz.com/news/435237/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income"
+    },
+    {
+     "name": "미국 외식 지출(11월 1일~12월 20일)",
+     "value": "전년 대비 +6%",
+     "prev": "전체 소매 +5.7%",
+     "dir": "up",
+     "as_of": "2026-12-20",
+     "url": "https://www.retail-insight-network.com/newsletters/us-holiday-retail-sales-rise-5-7-mastercard"
     }
    ],
    "next": [
@@ -4038,35 +4178,35 @@
     "evidence": [
      "크루즈 예약 최대",
      "호텔 전망 상향",
-     "저가 외식 부진"
+     "연말 여행객 정체"
     ],
-    "reason": "여행은 강하지만 내년 둔화 전망과 외식 약세가 상향을 막는다."
+    "reason": "가격은 강하지만 여행 인원이 늘지 않고 내년 둔화 전망이 있어 상향은 이르다."
    }
   },
   {
    "id": "DIS-04",
    "pulse": "UP",
-   "headline": "연말 온라인 소비 최대, 심리는 급락",
-   "summary": "추수감사절부터 5일간 미국 온라인 지출이 $48.6B로 9.9% 늘어 예상을 넘었다. 11월 무점포 소매도 전년보다 11.7% 증가했다. 그러나 12월 소비자신뢰지수가 10.2포인트 떨어진 92.2로, 연초 소비 둔화 위험이 커졌다.",
-   "so_what": "온라인이 계속 점유율을 가져온다. 심리 급락이 실제 지출로 번지는지는 1월 중순 12월 소매판매에서 드러난다.",
+   "headline": "연말 소매 5.7% 증가, 2022년 이후 최고",
+   "summary": "11월 1일~12월 20일 미국 소매판매가 Mastercard 집계로 5.7%, Visa 집계로 5.0% 늘어 두 회사 전망을 모두 넘었다. 다만 Visa의 물가 조정 증가율은 1.7%다. Circana 집계에서는 판매 수량이 줄었고 12월 소비자신뢰지수도 급락했다.",
+   "so_what": "심리는 나빠졌지만 지출은 버텼다. 다만 상당 부분이 가격 효과다. 온라인 비중이 큰 업체와 가격을 지키는 업체가 유리하다.",
    "facts": [
     {
-     "text": "사이버먼데이 온라인 지출이 $15.6B로 9.5% 늘어 하루 기준 최대였다. 5일간 합계는 $48.6B다.",
-     "date": "2026-12-01",
-     "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
-     "source": "Adobe"
+     "text": "Mastercard 집계로 11월 1일~12월 20일 소매판매가 5.7% 늘었다. 온라인은 13.7%, 매장은 2.9% 증가했다. 자동차·휘발유는 뺐다.",
+     "date": "2026-12-22",
+     "url": "https://www.retail-insight-network.com/newsletters/us-holiday-retail-sales-rise-5-7-mastercard",
+     "source": "Retail Insight Network(Mastercard 자료)"
     },
     {
-     "text": "11월 미국 소매판매는 $748.7B로 전월과 같았고 전년보다 6.2% 늘었다. 무점포 소매는 11.7% 증가했다.",
-     "date": "2026-12-16",
-     "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/",
-     "source": "StockAnalysis(인구조사국 자료)"
+     "text": "Visa 집계로는 5.0% 늘어 작년 2.5%의 두 배였다. 물가를 빼면 1.7% 증가로, 작년 같은 기간은 0.3%였다.",
+     "date": "2026-12-22",
+     "url": "https://www.adn.com/business-economy/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/",
+     "source": "AP(Anchorage Daily News)"
     },
     {
-     "text": "Shopify 입점업체의 블랙프라이데이~사이버먼데이 매출이 $18.1B로 24% 늘었다.",
-     "date": "2026-12-01",
-     "url": "https://shopify.com/news/bfcm-data-2026",
-     "source": "Shopify"
+     "text": "Circana 집계로 11월 28일까지 4주간 소매 금액은 1.7% 늘었지만 판매 수량은 0.8% 줄었다.",
+     "date": "2026-12-23",
+     "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
+     "source": "Retail Dive(Circana 자료)"
     },
     {
      "text": "12월 소비자신뢰지수가 92.2로 11월 102.4에서 떨어졌다. 향후 전망을 보는 기대지수는 73.8이다.",
@@ -4077,12 +4217,20 @@
    ],
    "indicators": [
     {
-     "name": "사이버위크 미국 온라인 지출",
-     "value": "$48.6B",
-     "prev": "전년 대비 +9.9%",
+     "name": "연말 소매판매(Mastercard, 12월 20일까지)",
+     "value": "전년 대비 +5.7%",
+     "prev": "9월 전망 +5.5%",
      "dir": "up",
-     "as_of": "2026-11-30",
-     "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record"
+     "as_of": "2026-12-20",
+     "url": "https://www.retail-insight-network.com/newsletters/us-holiday-retail-sales-rise-5-7-mastercard"
+    },
+    {
+     "name": "연말 온라인 지출(Adobe, 12월 20일까지)",
+     "value": "전년 대비 +8.6%",
+     "prev": "시즌 전망 +6.7%",
+     "dir": "up",
+     "as_of": "2026-12-20",
+     "url": "https://www.adn.com/business-economy/2026/12/22/holiday-shoppers-step-up-spending-at-a-surprising-pace-despite-some-economic-pressures/"
     },
     {
      "name": "소비자신뢰지수(12월)",
@@ -4091,14 +4239,6 @@
      "dir": "down",
      "as_of": "2026-12-22",
      "url": "https://www.conference-board.org/topics/consumer-confidence"
-    },
-    {
-     "name": "무점포 소매판매(11월)",
-     "value": "전년 대비 +11.7%",
-     "prev": "전체 소매 +6.2%",
-     "dir": "up",
-     "as_of": "2026-11-30",
-     "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
     }
    ],
    "next": [
@@ -4117,19 +4257,25 @@
     "action": "KEEP",
     "to": "WARM",
     "evidence": [
-     "온라인 지출 최대",
-     "소비자신뢰 급락"
+     "연말 소매가 전망 상회",
+     "판매 수량 감소와 소비자신뢰 급락"
     ],
-    "reason": "매출은 강하지만 심리가 급히 나빠져 상향은 이르다."
+    "reason": "금액은 강하지만 수량과 심리가 약해 상향은 이르다."
    }
   },
   {
    "id": "DIS-05",
    "pulse": "DOWN",
-   "headline": "기존주택 거래 16년 만에 최저",
-   "summary": "11월 미국 기존주택 거래가 연율 349만 건으로 2010년 7월 이후 가장 적었다. 30년 모기지 금리는 7.15%로 1년 전 6.21%보다 높다. 그래도 Home Depot의 3분기 동일점포 매출은 2.2%, Lowe's는 1.8% 늘어 수리 수요는 버텼다.",
-   "so_what": "이사 수요는 막혔지만 노후주택 수리가 하단을 받친다. 주택 거래와 매장 매출의 괴리가 좁혀지는 방향이 핵심이다.",
+   "headline": "신규주택 판매도 4년 만에 최저로 떨어졌다",
+   "summary": "11월 신규주택 판매가 연율 56만 2천 채로 전월보다 11.1% 줄어 2022년 9월 이후 가장 적었다. 기존주택 거래도 16년 만에 최저다. 30년 모기지 금리는 7.21%로 다시 올랐다. Home Depot의 3분기 동일점포 매출은 2.2% 늘어 수리 수요는 버텼다.",
+   "so_what": "새집 입주에 따르는 가전·자재 수요가 더 약해질 수 있다. 노후주택 수리만으로 매장 매출이 버티는지가 핵심이다.",
    "facts": [
+    {
+     "text": "11월 신규주택 판매가 연율 56만 2천 채로 전년보다 25.8% 줄었다. 재고는 10.1개월치로 1년 전 7.7개월치보다 많다.",
+     "date": "2026-12-23",
+     "url": "https://eyeonhousing.org/2026/12/new-home-sales-fall-to-lowest-level-since-september-2022/",
+     "source": "전미주택건설협회(NAHB)"
+    },
     {
      "text": "11월 기존주택 거래가 전월보다 6.2%, 전년보다 14.7% 줄어 연율 349만 건을 기록했다.",
      "date": "2026-12-09",
@@ -4137,8 +4283,8 @@
      "source": "전미부동산협회(NAR)"
     },
     {
-     "text": "30년 고정 모기지 금리가 평균 7.15%로 전주 7.23%보다 내렸다. 1년 전에는 6.21%였다.",
-     "date": "2026-12-17",
+     "text": "30년 고정 모기지 금리가 평균 7.21%로 전주 7.15%보다 올랐다. 1년 전에는 6.18%였다.",
+     "date": "2026-12-24",
      "url": "https://www.freddiemac.com/pmms",
      "source": "Freddie Mac"
     },
@@ -4147,15 +4293,17 @@
      "date": "2026-11-17",
      "url": "https://corporate.homedepot.com/news/earnings/home-depot-announces-third-quarter-2026-earnings",
      "source": "Home Depot"
-    },
-    {
-     "text": "Lowe's는 3년간 $2B 비용 절감 목표를 내놨다. 올해 동일점포 매출은 약 0.5% 증가 전망을 유지했다.",
-     "date": "2026-12-09",
-     "url": "https://finchannel.com/lowes-seeks-growth-without-waiting-for-a-housing-recovery/144795/americas/america/2026/12/",
-     "source": "FinChannel"
     }
    ],
    "indicators": [
+    {
+     "name": "미국 신규주택 판매(11월, 연율)",
+     "value": "56만 2천 채",
+     "prev": "10월 63만 2천 채",
+     "dir": "down",
+     "as_of": "2026-11-30",
+     "url": "https://eyeonhousing.org/2026/12/new-home-sales-fall-to-lowest-level-since-september-2022/"
+    },
     {
      "name": "미국 기존주택 거래(11월, 연율)",
      "value": "349만 건",
@@ -4166,19 +4314,11 @@
     },
     {
      "name": "30년 모기지 금리",
-     "value": "7.15%",
-     "prev": "전주 7.23%, 전년 6.21%",
-     "dir": "down",
-     "as_of": "2026-12-17",
-     "url": "https://www.freddiemac.com/pmms"
-    },
-    {
-     "name": "Home Depot 동일점포 매출",
-     "value": "+2.2%",
-     "prev": "전 분기 +1.7%",
+     "value": "7.21%",
+     "prev": "전주 7.15%, 전년 6.18%",
      "dir": "up",
-     "as_of": "2026-11-17",
-     "url": "https://corporate.homedepot.com/news/earnings/home-depot-announces-third-quarter-2026-earnings"
+     "as_of": "2026-12-24",
+     "url": "https://www.freddiemac.com/pmms"
     }
    ],
    "next": [
@@ -4197,10 +4337,10 @@
     "action": "KEEP",
     "to": "NEUTRAL",
     "evidence": [
-     "주택 거래 16년 최저",
+     "신규·기존 주택 거래 동반 부진",
      "개조 매장 매출 증가"
     ],
-    "reason": "주택 지표는 나쁘지만 매장 매출이 아직 꺾이지 않았다."
+    "reason": "주택 지표는 더 나빠졌지만 매장 매출이 꺾였다는 새 숫자는 아직 없다."
    }
   }
  ],
@@ -4366,26 +4506,6 @@
    "score": 106
   },
   {
-   "ticker": "APP",
-   "name": "AppLovin",
-   "industry": "COM-03",
-   "kind": "GROWTH",
-   "headline": "매출 55% 늘고 크리테오까지 노린다",
-   "detail": "3분기 매출 $2.18B, 조정 EBITDA $1.84B를 냈다. 4분기 매출은 43~44% 증가를 예상한다. 크리테오에 약 $1.5B 인수 제안도 냈다.",
-   "metric": {
-    "label": "분기 매출",
-    "value": "$2.18B",
-    "prev": "전년 $1.41B"
-   },
-   "why_now": "12월 16일 인수 제안은 게임 광고에서 쇼핑·브랜드 광고로 넓히려는 승부수다.",
-   "counter": "4분기 성장률이 40%를 밑돌거나 쇼핑 광고주가 늘지 않으면 확장 논리가 약해진다.",
-   "date": "2026-12-16",
-   "url": "https://finance.yahoo.com/media-advertising/articles/applovin-makes-binding-1-5b-153500836.html",
-   "source": "Proactive",
-   "strength": 4,
-   "score": 100
-  },
-  {
    "ticker": "DELL",
    "name": "Dell",
    "industry": "ITC-06",
@@ -4426,26 +4546,6 @@
    "score": 100
   },
   {
-   "ticker": "WULF",
-   "name": "TeraWulf",
-   "industry": "RLE-02",
-   "kind": "GROWTH",
-   "headline": "임대료 받는 용량 102→270 MW",
-   "detail": "168 MW 건물을 골조 공사 시작 후 12개월 안에, 원래 예산 안에서 인도했다. 구글이 신용을 보강하고 앤트로픽이 쓰는 시설이다. 2027년 1분기 말에는 438 MW, 연 임대매출 약 $700M를 목표로 한다.",
-   "metric": {
-    "label": "매출 발생 용량",
-    "value": "270 MW",
-    "prev": "인도 전 102 MW"
-   },
-   "why_now": "전력 지연으로 경쟁사 일정이 밀리는 때에 제때 인도했다는 점이 확인됐다.",
-   "counter": "다음 168 MW 건물이 2027년 3월 말까지 인도되지 않으면 실행력 우위가 깨진다.",
-   "date": "2026-12-16",
-   "url": "https://finviz.com/news/434134/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
-   "source": "테라울프",
-   "strength": 4,
-   "score": 100
-  },
-  {
    "ticker": "XE",
    "name": "X-Energy",
    "industry": "UTL-02",
@@ -4464,6 +4564,46 @@
    "source": "미국원자력학회",
    "strength": 4,
    "score": 100
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "industry": "COM-03",
+   "kind": "GROWTH",
+   "headline": "매출 55% 늘고 크리테오까지 노린다",
+   "detail": "3분기 매출 $2.18B, 조정 EBITDA $1.84B를 냈다. 4분기 매출은 43~44% 증가를 예상한다. 크리테오에 약 $1.5B 인수 제안도 냈다.",
+   "metric": {
+    "label": "분기 매출",
+    "value": "$2.18B",
+    "prev": "전년 $1.41B"
+   },
+   "why_now": "12월 16일 인수 제안은 게임 광고에서 쇼핑·브랜드 광고로 넓히려는 승부수다.",
+   "counter": "4분기 성장률이 40%를 밑돌거나 쇼핑 광고주가 늘지 않으면 확장 논리가 약해진다.",
+   "date": "2026-12-16",
+   "url": "https://finance.yahoo.com/media-advertising/articles/applovin-makes-binding-1-5b-153500836.html",
+   "source": "Proactive",
+   "strength": 4,
+   "score": 94
+  },
+  {
+   "ticker": "WULF",
+   "name": "TeraWulf",
+   "industry": "RLE-02",
+   "kind": "GROWTH",
+   "headline": "임대료 받는 용량 102→270 MW",
+   "detail": "168 MW 건물을 골조 공사 시작 후 12개월 안에, 원래 예산 안에서 인도했다. 구글이 신용을 보강하고 앤트로픽이 쓰는 시설이다. 2027년 1분기 말에는 438 MW, 연 임대매출 약 $700M를 목표로 한다.",
+   "metric": {
+    "label": "매출 발생 용량",
+    "value": "270 MW",
+    "prev": "인도 전 102 MW"
+   },
+   "why_now": "전력 지연으로 경쟁사 일정이 밀리는 때에 제때 인도했다는 점이 확인됐다.",
+   "counter": "다음 168 MW 건물이 2027년 3월 말까지 인도되지 않으면 실행력 우위가 깨진다.",
+   "date": "2026-12-16",
+   "url": "https://finviz.com/news/434134/terawulf-delivers-168-mw-ai-data-center-at-lake-mariner-increasing-average-annual-run-rate-lease-revenue-to-approximately-500-million",
+   "source": "테라울프",
+   "strength": 4,
+   "score": 94
   },
   {
    "ticker": "ASML",
@@ -4492,18 +4632,18 @@
    "name": "NVIDIA",
    "industry": "ITC-01",
    "kind": "RISK",
-   "headline": "의회 통과한 규제가 성장의 새 변수",
-   "detail": "하원이 331대 0으로 AI 칩 수출통제법을 통과시켰다. 트렌드포스는 2027년 AI 서버 출하 증가율을 28~29%로 낮췄다. 엔비디아는 다음 분기 매출 $130B를 제시했고 중국 데이터센터 매출은 뺐다.",
+   "headline": "수출통제법, 대통령이 서명 뜻 밝혔다",
+   "detail": "법은 블랙웰급 칩의 중국 수출 허가를 막고, 중국 기업의 해외 클라우드 임차와 칩 위치 확인까지 규제한다. 트렌드포스는 2027년 AI 서버 출하 증가율을 28~29%로 낮췄다. 엔비디아의 다음 분기 전망은 중국 데이터센터 매출을 뺀 $130B다.",
    "metric": {
     "label": "다음 분기 매출 전망",
     "value": "$130B",
     "prev": "직전 분기 실적 $115.8B"
    },
-   "why_now": "대통령이 1월 초까지 서명할지 정해진다. 해외 지역 클라우드 고객이 직접 영향을 받는다.",
-   "counter": "법안이 서명되지 않거나, 미국 고객이 빈 물량을 모두 가져가 $130B를 넘기면 위험은 줄어든다.",
-   "date": "2026-12-21",
-   "url": "https://www.trendforce.com/news/2026/12/22/news-u-s-house-passes-chip-export-bill-taiwans-asic-ai-server-and-foundry-orders-face-potential-shifts/",
-   "source": "TrendForce News(로이터 인용)",
+   "why_now": "서명 시한은 1월 1일이다. 중국은 희토류 수출 제한을 넓히는 맞대응을 검토하고 있다.",
+   "counter": "스페이스X의 2027년 $250B 구매 계획이 실제 주문으로 확인되고 매출이 $130B를 넘기면 위험은 줄어든다.",
+   "date": "2026-12-24",
+   "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+   "source": "ABC News",
    "strength": 4,
    "score": 112
   },
@@ -4585,7 +4725,7 @@
    "url": "https://finviz.com/news/434454/lennar-reports-fourth-quarter-and-fiscal-2026-results",
    "source": "레나",
    "strength": 4,
-   "score": 92
+   "score": 86
   }
  ],
  "moves": [

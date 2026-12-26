@@ -1,0 +1,94 @@
+{
+ "ticker": "RBRK",
+ "name": "Rubrik",
+ "study": null,
+ "from": "TELEGRAM",
+ "as_of": "2026-12-24",
+ "edition": "FINAL",
+ "industries": [
+  "ITC-07"
+ ],
+ "business": "기업의 데이터·계정·AI 작업 복구와 보호를 구독으로 판다.",
+ "thesis": "빠르게 크고 남기는 힘도 나아지고 있다. 남은 숙제는 관심을 계약으로, 계약을 이익으로 바꾸는 일이다.",
+ "six": {
+  "moat": {
+   "state": "원문 확인",
+   "type": "전환 비용",
+   "why": "백업과 복구 절차는 통째로 바꾸기 번거롭고 기존 고객의 구독액이 1년 새 평균 약 19% 늘었다. 경쟁사도 비슷한 기능을 팔고 값을 올릴 힘은 확인되지 않았다."
+  },
+  "industry": {
+   "state": "성장",
+   "why": "백업 시장은 해마다 약 6% 클 것으로 예상됐다(2023년 전망)."
+  },
+  "demand": {
+   "state": "매출 확인",
+   "why": "맺어 놓고 아직 제공하지 않은 계약이 27억 달러로 1년 새 27% 늘었다. 12월 해킹 뉴스가 새 주문을 늘렸다는 증거는 없다."
+  },
+  "wallet": {
+   "state": "미확인",
+   "why": "옛 시장 전망과 견준 구독 규모는 2년 새 7.7%에서 12.4%로 커졌지만 실제 점유율이 아닌 추정치다."
+  },
+  "margin": {
+   "state": "하위",
+   "why": "8~10월 매출 100달러당 영업손실이 13달러다. Commvault는 7~9월 10달러 흑자였다."
+  },
+  "pricing": {
+   "state": "미확인",
+   "why": ""
+  }
+ },
+ "crossroads": "고객의 복구 범위를 넓힐 때 매출보다 비용이 느리게 늘고 주식보상을 포함해도 현금이 남는가?",
+ "changed": null,
+ "checks": [
+  {
+   "name": "단기 계약액",
+   "metric": "2027년 7월 말 향후 12개월 인식 예정 계약액",
+   "up": "18억 6,000만 달러 이상",
+   "down": "16억 7,000만 달러 미만",
+   "date": "2027-07-31"
+  },
+  {
+   "name": "구독 순증",
+   "metric": "2027년 2~7월 연간 구독 규모 순증액",
+   "up": "2억 2,000만 달러 이상",
+   "down": "1억 8,000만 달러 미만",
+   "date": "2027-07-31"
+  },
+  {
+   "name": "주식보상 뺀 현금흐름",
+   "metric": "2027년 7월 말 최근 12개월 영업현금에서 설비투자, 자체 소프트웨어 투자, 주식보상을 뺀 금액",
+   "up": "1억 달러 이상",
+   "down": "0달러 미만",
+   "date": "2027-07-31"
+  }
+ ],
+ "facts": [
+  {
+   "industry": "ITC-06",
+   "kind": "병목",
+   "text": "칩 부족과 물량 배정 제한으로 기업용 서버 값이 오르고 납기가 길어졌다.",
+   "date": "2026-12-02",
+   "source": "Rubrik 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm",
+   "grade": "공시"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "수요",
+   "text": "데이터 보호 소프트웨어 시장은 2025년 하반기에 상반기보다 8.8% 커졌다(IDC 집계를 Veeam이 인용).",
+   "date": "2026-04-28",
+   "source": "Veeam",
+   "url": "https://www.veeam.com/company/press-release/veeam-ranked-the-no1-data-protection-software-in-market-share-worldwide-for-2h-2025.html",
+   "grade": "회사"
+  },
+  {
+   "industry": "ITC-07",
+   "kind": "기술",
+   "text": "백업 소프트웨어의 복구 대상이 데이터에서 AI 에이전트의 기억과 설정으로 넓어지고 있다. Cohesity는 일부 고객에게 먼저 제공하고 2026년 말 정식 출시를 목표로 한다.",
+   "date": "2026-09-16",
+   "source": "Cohesity",
+   "url": "https://www.cohesity.com/newsroom/press/cohesity-introduces-agent-resilience-to-protect-ai-agent-infrastructure/",
+   "grade": "회사"
+  }
+ ]
+}
