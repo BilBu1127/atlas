@@ -156,6 +156,18 @@ def apply(pack, ed, tiers):
     return moves
 
 
+def keep_moves(old, new):
+    """같은 주차를 다시 발행하면 먼저 기록된 이동을 이어 붙인다. 제자리로 돌아온 것은 뺀다."""
+    new = {(m["id"], m["field"]): m for m in new}
+    out = []
+    for m in old:
+        n = new.pop((m["id"], m["field"]), None)
+        m = {**m, **n, "from": m["from"]} if n else m
+        if m["from"] != m["to"]:
+            out.append(m)
+    return out + list(new.values())
+
+
 def links(path):
     ed = load(path)
     urls = {o["url"] for i in ed["industries"] for o in i["facts"] + i.get("indicators", [])} | {s["url"] for s in ed["radar"] + ed["risks"]}
@@ -207,6 +219,8 @@ def main():
         print("발행 중단:\n" + "\n".join(err), file=sys.stderr); sys.exit(1)
     ed["moves"] = apply(pack, ed, lead.get("tiers", {}))
     WEEKLY.mkdir(exist_ok=True)
+    if (WEEKLY / f"{ed['week']}.json").exists():
+        ed["moves"] = keep_moves(load(WEEKLY / f"{ed['week']}.json").get("moves", []), ed["moves"])
     save(PACK, pack, indent=1); save(WEEKLY / f"{ed['week']}.json", ed, indent=1)
     p = WEEKLY / "index.json"
     old = load(p)["editions"] if p.exists() else []

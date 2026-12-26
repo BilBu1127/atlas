@@ -12,7 +12,7 @@
 
 ## 조사 세션이 하는 일
 
-1. 최신 `main`에서 시작한다. `git fetch origin main && git checkout -B <작업 브랜치> origin/main`
+1. 최신 `main`에서 시작한다. `git fetch origin main && git checkout --no-track -B <작업 브랜치> origin/main`
 2. 기계 수집을 다시 돌린다. 둘은 서로 독립이라 동시에 실행한다.
    `python3 tools/market.py --only prices & python3 tools/market.py --only filings & wait`
 3. **끝난 기업 리서치를 먼저 올린다.** 빠뜨리면 안 되는 단계다. ATLAS의 절반은 여기서 온다. 방법은 [BOTTOM_UP.md](BOTTOM_UP.md).
@@ -37,11 +37,15 @@
    ```
    죽은 링크(404·410)가 나오면 출처를 바꾸거나 그 사실을 뺀다. 검사를 느슨하게 고쳐 통과시키지 않는다.
 8. `python3 -m http.server`로 열어 네 화면을 실제로 본다.
-9. `data/`만 담아 커밋하고 작업 브랜치에 올린다. 제목은 반드시 `weekly: <주차> <한 줄>`로 시작한다. 이 제목과 `data/`만 바뀐 것을 확인해야 `publish`가 돈다.
+9. `data/`만 담아 커밋하고 `git push origin HEAD:<작업 브랜치>`로 올린다. 브랜치 이름을 빼면 푸시가 거부된다. 제목은 반드시 `weekly: <주차> <한 줄>`로 시작한다. 이 제목과 `data/`만 바뀐 것을 확인해야 `publish`가 돈다.
 10. 발행 뒤 다음 리서치 후보를 뽑아 보고에 2~3곳 붙인다. 사이트에는 싣지 않는다.
    - `python3 tools/intake.py --next`가 산업의 변화, 최근 리서치의 빈자리, 회사의 수주·매출로 순위를 낸다. 주가는 쓰지 않는다.
    - Drive에 그 종목의 폴더나 파일이 있으면 이미 진행 중이니 뺀다. 같은 섹터로 몰리지 않게 고른다.
    - 후보마다 왜 지금인지, 리서치가 답해야 할 질문 하나를 쓴다. 매수 추천으로 읽히지 않게 쓴다.
+
+## 같은 주에 다시 발행할 때
+
+주차는 ISO 기준이다. 이미 나간 주차면 새 이름을 붙이지 않고 그 판을 갱신해 마감한다. 조사자는 기준선을 그대로 두고 달라진 것만 고치며, `since`는 먼저 나간 판의 값을 쓴다. 먼저 기록된 온도 변경은 `publish_week.py`가 이어 붙인다.
 
 ## lead.json
 
