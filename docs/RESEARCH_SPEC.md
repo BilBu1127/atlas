@@ -32,6 +32,12 @@
    "cycle_stage": "RECOVERY|EXPANSION|PEAK|DOWNTURN|TROUGH",
    "tier_call": {"action":"KEEP|UP|DOWN","to":"HEAT|WARM|NEUTRAL|COLD|FROZEN","evidence":["서로 다른 실제 신호"],"reason":"1문장"}
  }],
+ "edges": [{                            // 0~3개. 이번 주 사실이 산업 사이 연결을 새로 만들거나 바꿨을 때만
+   "action":"ADD|UP|DOWN|CONFIRM", "type":"SUPPLIES_TO|CUSTOMER_OF|SUBSTITUTES|CAPACITY_COMPETES|DEMAND_COMOVES|INVERSE",
+   "from":"UTL-02", "to":"RLE-02",
+   "strength":"H|M|L", "lag":"1~2년", "mechanism":"상태 변화가 전달되는 경제적 경로 한 문장",   // ADD일 때만
+   "evidence":[{"text":"","date":"YYYY-MM-DD","url":"https://...","source":""}]               // facts나 bottom_up에 있는 것 그대로
+ }],
  "signals": [{                          // 블록 전체에서 5~10개, 투자 관점 변화가 큰 기업만
    "ticker":"GEV", "name":"GE Vernova", "industry":"IND-03",
    "kind":"BACKLOG|BOTTLENECK|GROWTH|TECH|CAPACITY|PRICING|GUIDANCE|RISK",

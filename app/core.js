@@ -4,6 +4,10 @@ export const BAL = { SHORTAGE: '공급부족', BALANCED: '균형', GLUT: '공급
 export const CYC = { TROUGH: '바닥권', RECOVERY: '회복 초입', EXPANSION: '확장', PEAK: '피크권', DOWNTURN: '하강' };
 export const PULSE = { UP: '개선', FLAT: '유지', DOWN: '악화' };
 export const KIND = { BACKLOG: '주문잔고', BOTTLENECK: '병목', GROWTH: '고성장', TECH: '기술 우위', CAPACITY: '대형 계약', PRICING: '가격 인상', GUIDANCE: '전망 변화', RISK: '경고' };
+export const NEW = '<em class="new">새로</em>';
+export const EDGE = { ADD: '새 연결', UP: '더 강해짐', DOWN: '약해짐' };
+/** 이번 판에서 바뀐 연결이면 그 이름표 */
+export const edgeTag = e => e.changed?.week === S.pack.meta.week ? EDGE[e.changed.action] : '';
 export const REL = { SUPPLIES_TO: ['공급', '원료·부품을 대준다'], CUSTOMER_OF: ['고객', '물건을 사간다'], SUBSTITUTES: ['대체', '수요를 뺏는다'], CAPACITY_COMPETES: ['생산능력 경쟁', '같은 자원을 두고 다툰다'], THEME_DRIVES: ['수요 견인', '수요를 만든다'], INVERSE: ['역방향', '반대로 움직인다'], DEMAND_COMOVES: ['수요 동행', '같은 수요를 따라 움직인다'] };
 export const TIERS = ['HEAT', 'WARM', 'NEUTRAL', 'COLD', 'FROZEN'];
 export const STAGES = ['상류', '중류', '하류', '최종 수요'];

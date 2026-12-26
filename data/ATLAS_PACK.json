@@ -6,8 +6,8 @@
   "counts": {
    "industries": 56,
    "themes": 11,
-   "edges": 132,
-   "company_nodes": 439,
+   "edges": 135,
+   "company_nodes": 441,
    "deep_dived": 161,
    "frozen": 0,
    "cold": 6,
@@ -1261,6 +1261,10 @@
     {
      "ticker": "ALM",
      "name": "Almonty Industries"
+    },
+    {
+     "ticker": "AAL.L",
+     "name": "Anglo American"
     }
    ],
    "tier": "WARM",
@@ -2019,6 +2023,10 @@
      "name": "GTT (프랑스)",
      "chain_position": "LNG 화물창 기술",
      "note": "라이선스 과점"
+    },
+    {
+     "ticker": "009540.KS",
+     "name": "HD한국조선해양"
     }
    ],
    "tier": "WARM",
@@ -11472,7 +11480,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "LNG운반선이 LNG 수출 밸류체인의 수송 자산으로 신조 수요 형성",
-   "lag": "연"
+   "lag": "연",
+   "evidence": [
+    {
+     "text": "한화오션이 미주 선주에게서 LNG운반선 10척을 3조 2,222억 원에 수주했다. 인도는 2031년 상반기까지다.",
+     "date": "2026-12-09",
+     "url": "https://www.koreajoongangdaily.com/business/hanwha-ocean-wins-largest-single-merchant-ship-contract-in-its-history/13014449",
+     "source": "Korea JoongAng Daily"
+    }
+   ],
+   "confirmed": "2026-12-09"
   },
   {
    "type": "DEMAND_COMOVES",
@@ -11499,7 +11516,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "변압기·개폐기가 전력 유틸리티 설비투자의 투입재",
-   "lag": "연"
+   "lag": "연",
+   "evidence": [
+    {
+     "text": "변압기 감시 장치 등을 파는 Ralliant의 3분기 유틸리티 매출이 15.7% 늘어 $89.0M이 됐다. 신규 변압기와 기존 설비 감시에 모두 쓰여 AI 전용 수요는 아니다.",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/2041385/000204138526000072/ral-20261002.htm",
+     "source": "Ralliant"
+    }
+   ],
+   "confirmed": "2026-11-04"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11551,9 +11577,29 @@
    "from": "ENE-02",
    "to": "UTL-01",
    "direction": "+",
-   "strength": "M",
+   "strength": "H",
    "mechanism": "천연가스가 발전 연료로 투입",
-   "lag": "분기"
+   "lag": "분기",
+   "changed": {
+    "week": "2026-W52",
+    "action": "UP",
+    "from": "M"
+   },
+   "evidence": [
+    {
+     "text": "루이지애나 규제위가 메타 데이터센터용 엔터지 가스발전 7기, 약 5,300 MW를 4대 1로 승인했다.",
+     "date": "2026-12-16",
+     "url": "https://mgrid.org/2026/12/17/louisiana-approves-5300-mw-of-gas-plants-for-meta-and-denies-a-bid-to-restart-under-a-new-federal-cost-law/",
+     "source": "MGRID"
+    },
+    {
+     "text": "윌리엄스가 텍사스 2.5GW 가스발전 '프로젝트 아르고'를 확정 계약했다. 계약 기간 20년, 첫 전력은 2028년 4분기다.",
+     "date": "2026-12-02",
+     "url": "https://www.ogj.com/general-interest/companies/news/55423214/williams-adds-to-gas-to-power-strategy-with-25-gw-texas-project",
+     "source": "Oil & Gas Journal"
+    }
+   ],
+   "confirmed": "2026-12-16"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11562,7 +11608,16 @@
    "direction": "+",
    "strength": "M",
    "mechanism": "석탄이 발전 연료로 투입",
-   "lag": "분기"
+   "lag": "분기",
+   "evidence": [
+    {
+     "text": "미 에너지부가 인디애나 석탄발전소 2곳의 가동 유지 명령을 다시 냈다. 원래 2025년 말 폐쇄 예정이던 설비다.",
+     "date": "2026-12-19",
+     "url": "https://www.energy.gov/node/4861988",
+     "source": "미국 에너지부"
+    }
+   ],
+   "confirmed": "2026-12-19"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11742,7 +11797,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "리소·증착·식각 장비가 파운드리 선단 capa를 구성",
-   "lag": "분기~연"
+   "lag": "분기~연",
+   "evidence": [
+    {
+     "text": "가스 유량 제어기(MFC) 부족으로 이르면 2027년 1월부터 장비 납품이 늦어질 수 있다. 호리바가 세계 시장의 약 60%를 쥐고 있다.",
+     "date": "2026-12-21",
+     "url": "https://www.trendforce.com/news/2026/12/21/news-samsung-sk-hynix-reportedly-step-in-to-source-mfcs-as-component-shortages-may-delay-chip-tool-deliveries-in-2027/",
+     "source": "TrendForce News(디일렉 인용)"
+    }
+   ],
+   "confirmed": "2026-12-21"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11751,7 +11815,22 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "장비가 메모리 증설·HBM capa를 구성",
-   "lag": "분기~연"
+   "lag": "분기~연",
+   "evidence": [
+    {
+     "text": "Micron의 2027 회계연도 설비투자는 상반기에만 약 250억 달러이고 하반기는 더 크다. 다만 늘어난 금액의 절반 이상이 건물이어서 장비 주문은 총액만큼 늘지 않는다.",
+     "date": "2026-09-30",
+     "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf",
+     "source": "Micron"
+    },
+    {
+     "text": "SK하이닉스는 HBM4 웨이퍼 검사장비를 국내 업체에 반복해서 발주한다. 디아이 자회사 디지털프론티어는 2026년 1월 997.5억원, 3월 962.5억원에 이어 8월 361억원어치를 받았다.",
+     "date": "2026-08-06",
+     "url": "https://kind.krx.co.kr/external/2026/08/07/000067/20260806000773/91805.htm",
+     "source": "디아이 공시"
+    }
+   ],
+   "confirmed": "2026-09-30"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11760,7 +11839,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "포토레지스트·CMP·가스·웨이퍼가 파운드리 공정 투입",
-   "lag": "즉시~분기"
+   "lag": "즉시~분기",
+   "evidence": [
+    {
+     "text": "글로벌웨이퍼스는 2027년 웨이퍼 수급이 올해보다 더 빠듯할 것으로 봤다. 포모사섬코는 1분기 인상을 예상한다.",
+     "date": "2026-12-14",
+     "url": "https://xenospectrum.com/en/globalwafers-wafer-price-2027/",
+     "source": "XenoSpectrum(경제일보 인용)"
+    }
+   ],
+   "confirmed": "2026-12-14"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11787,7 +11875,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "HBM이 AI 가속기 BOM에 코패키징되는 필수 부품",
-   "lag": "즉시"
+   "lag": "즉시",
+   "evidence": [
+    {
+     "text": "엔비디아의 공급 구매 약정이 2790억 달러에서 3900억 달러로 늘었고, 가장 큰 이유는 장기 메모리 조달이다.",
+     "date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+     "source": "NVIDIA"
+    }
+   ],
+   "confirmed": "2026-11-17"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11796,7 +11893,22 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "DRAM·NAND이 서버·기기의 핵심 원가 부품",
-   "lag": "즉시"
+   "lag": "즉시",
+   "evidence": [
+    {
+     "text": "칩 부족과 물량 배정 제한으로 기업용 서버 값이 오르고 납기가 길어졌다.",
+     "date": "2026-12-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm",
+     "source": "Rubrik 10-Q"
+    },
+    {
+     "text": "메모리 원가 부담으로 스마트폰 출하가 줄고 있다. 높은 칩당 사용료가 일부를 메웠지만 스마트폰용 설계 사용료는 전년 대비 정체다.",
+     "date": "2026-11-11",
+     "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-arm_q2fy2026_02_en.pdf",
+     "source": "SoftBank·Arm 대담"
+    }
+   ],
+   "confirmed": "2026-12-02"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11814,7 +11926,22 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "하이퍼스케일러 AI 자본지출이 가속기 수요의 최종 원천(수요 최상류)",
-   "lag": "즉시"
+   "lag": "즉시",
+   "evidence": [
+    {
+     "text": "브로드컴 8~10월 AI 반도체 매출은 $22.3B로 전년 대비 245% 늘었고, 2027 회계연도 전망을 $125B로 올렸다.",
+     "date": "2026-12-09",
+     "url": "https://singjupost.com/broadcom-q4-2026-earnings-call-transcript/",
+     "source": "브로드컴 실적 발표 콜"
+    },
+    {
+     "text": "큰 고객이 AI 칩을 직접 설계한다. Meta의 MTIA 300은 216GB HBM3E에 네트워크 기능까지 넣었다. 설계를 돕는 회사에는 기회지만 고객이 기술을 내재화하면 이익률이 눌릴 수 있다.",
+     "date": "2026-08-24",
+     "url": "https://engineering.fb.com/2026/08/24/networking-traffic/mtia-300-meta-training-chip-built-in-nics/",
+     "source": "Meta"
+    }
+   ],
+   "confirmed": "2026-12-09"
   },
   {
    "type": "DEMAND_COMOVES",
@@ -11940,7 +12067,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "바이오텍 후기 파이프라인이 특허절벽에 직면한 대형제약의 인수·라이선스 대상으로 공급",
-   "lag": "연"
+   "lag": "연",
+   "evidence": [
+    {
+     "text": "사노피가 호흡기 신약사 Insmed를 지분가치 $41B에 인수하기로 했다. 종결은 2027년 상반기로 예상된다.",
+     "date": "2026-11-24",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-24-06-30-00-3409002",
+     "source": "Sanofi"
+    }
+   ],
+   "confirmed": "2026-11-24"
   },
   {
    "type": "SUPPLIES_TO",
@@ -11958,7 +12094,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "자체 생산능력이 없는 바이오텍의 임상·제조를 CRO·CDMO가 위탁 수행",
-   "lag": "분기"
+   "lag": "분기",
+   "evidence": [
+    {
+     "text": "외주 안전성시험 수요가 돌아오고 있다. 대형 대행사 CRL의 신규 수주(취소 제외)가 네 분기 연속 매출을 웃돌았고 2026년 3분기 비율은 1.09배였다.",
+     "date": "2026-11-04",
+     "url": "https://ir.criver.com/static-files/f821fda1-e88c-496a-829a-b49a3e8df374",
+     "source": "Charles River Laboratories"
+    }
+   ],
+   "confirmed": "2026-11-04"
   },
   {
    "type": "DEMAND_COMOVES",
@@ -12120,7 +12265,16 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "건축자재가 주택건설의 핵심 투입 원가",
-   "lag": "분기"
+   "lag": "분기",
+   "evidence": [
+    {
+     "text": "11월 주택 착공이 연 119.1만 채로 7.1% 줄었다. 건축 허가는 2020년 4월 이후 가장 적다.",
+     "date": "2026-12-17",
+     "url": "https://stockanalysis.com/news/us-housing-starts-november-2026/",
+     "source": "미국 인구조사국/StockAnalysis"
+    }
+   ],
+   "confirmed": "2026-12-17"
   },
   {
    "type": "SUPPLIES_TO",
@@ -12129,7 +12283,22 @@
    "direction": "+",
    "strength": "H",
    "mechanism": "전력 조달·계통접속이 데이터센터 가동의 물리적 상한(공급 병목)",
-   "lag": "분기"
+   "lag": "분기",
+   "evidence": [
+    {
+     "text": "PJM 2029/30년 용량 경매가 상한 $337.83/MW-day에 낙찰됐다. 확보 물량은 131,466 MW로 신뢰도 기준에 16,313 MW 못 미쳤다.",
+     "date": "2026-12-22",
+     "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+     "source": "PJM"
+    },
+    {
+     "text": "네비우스는 빌린 데이터센터의 전력 지연 등으로 2026년 매출을 전망 하단인 $3.0B 수준으로 낮춰 잡았다.",
+     "date": "2026-11-12",
+     "url": "https://thenextweb.com/news/nebius-q3-2026-shares-fall-data-centre-delays-outlook",
+     "source": "The Next Web"
+    }
+   ],
+   "confirmed": "2026-12-22"
   },
   {
    "type": "THEME_DRIVES",
@@ -12201,7 +12370,22 @@
    "direction": "+",
    "strength": "M",
    "mechanism": "신규 주택 준공·거래가 가전·주택개조 수요를 견인",
-   "lag": "분기"
+   "lag": "분기",
+   "evidence": [
+    {
+     "text": "11월 신규주택 판매가 연율 56만 2천 채로 전년보다 25.8% 줄었다. 재고는 10.1개월치로 1년 전 7.7개월치보다 많다.",
+     "date": "2026-12-23",
+     "url": "https://eyeonhousing.org/2026/12/new-home-sales-fall-to-lowest-level-since-september-2022/",
+     "source": "전미주택건설협회(NAHB)"
+    },
+    {
+     "text": "Home Depot의 3분기 동일점포 매출이 2.2% 늘었다. 연간 조정 영업이익률은 약 12.8%로 예상했다.",
+     "date": "2026-11-17",
+     "url": "https://corporate.homedepot.com/news/earnings/home-depot-announces-third-quarter-2026-earnings",
+     "source": "Home Depot"
+    }
+   ],
+   "confirmed": "2026-12-23"
   },
   {
    "type": "DEMAND_COMOVES",
@@ -12436,6 +12620,90 @@
    "strength": "L",
    "mechanism": "사모신용·실물자산 토큰화가 대체투자 운용사에 신규 상품·유통 채널을 연다.",
    "lag": "연 단위"
+  },
+  {
+   "type": "SUPPLIES_TO",
+   "from": "IND-03",
+   "to": "RLE-02",
+   "strength": "H",
+   "mechanism": "전력망을 기다리지 못하는 데이터센터가 가스엔진과 연료전지를 직접 사서 전력기기 수요와 데이터센터 가동 시점을 함께 정한다",
+   "lag": "1~3년",
+   "direction": "+",
+   "changed": {
+    "week": "2026-W52",
+    "action": "ADD"
+   },
+   "evidence": [
+    {
+     "text": "연료전지도 대형 고객으로 넓어졌다. NTT DATA가 여러 데이터센터에 Bloom Energy 연료전지 900MW를 쓰기로 했고 첫 출하는 2027년이다.",
+     "date": "2026-11-05",
+     "url": "https://www.nttdata.com/en-us/news/2026/ntt-data-announces-agreement-with-bloom-energy",
+     "source": "NTT DATA"
+    },
+    {
+     "text": "전력망을 기다리지 못하는 데이터센터가 가스엔진을 실제로 사고 있다. INNIO의 데이터센터 장비 매출은 2026년 3분기 4억 6,300만 달러로 1년 전 약 3,800만 달러에서 급증했다.",
+     "date": "2026-10-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067394/innioq32026earningsprese.htm",
+     "source": "INNIO 3분기 발표 자료"
+    }
+   ],
+   "confirmed": "2026-11-05"
+  },
+  {
+   "type": "SUPPLIES_TO",
+   "from": "UTL-02",
+   "to": "RLE-02",
+   "strength": "H",
+   "mechanism": "원전 사업자가 데이터센터 운영사와 장기 전력계약을 직접 맺어 경매 밖에서 전력을 넘긴다",
+   "lag": "1~2년",
+   "direction": "+",
+   "changed": {
+    "week": "2026-W52",
+    "action": "ADD"
+   },
+   "evidence": [
+    {
+     "text": "비스트라가 아마존에 비버밸리 1,872 MW를 20년간 공급한다. 2027년 1월 시작해 2029년 1월 전량에 이른다.",
+     "date": "2026-12-21",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm",
+     "source": "비스트라 8-K"
+    },
+    {
+     "text": "콘스텔레이션이 3분기에 고객 3곳과 4,560 MW를 계약했다. 이 중 1,165 MW는 증설로 새로 생기는 용량이다.",
+     "date": "2026-11-12",
+     "url": "https://www.ans.org/news/2026-11-12/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/",
+     "source": "미국원자력학회"
+    }
+   ],
+   "confirmed": "2026-12-21"
+  },
+  {
+   "type": "SUPPLIES_TO",
+   "from": "IND-02",
+   "to": "COM-01",
+   "strength": "M",
+   "mechanism": "위성 제작과 발사 일정이 위성통신 회사의 서비스 용량과 개통 시점을 정한다",
+   "lag": "1~2년",
+   "direction": "+",
+   "changed": {
+    "week": "2026-W52",
+    "action": "ADD"
+   },
+   "evidence": [
+    {
+     "text": "AST의 위성 45기 배치 목표가 2026년 말에서 2027년 중반으로 밀렸다. 현재 궤도에는 13기가 있다.",
+     "date": "2026-11-10",
+     "url": "https://247wallst.com/investing/2026/11/10/ast-spacemobile-wants-45-satellites-in-orbit-by-mid-2027-after-revenue-nearly-tripled/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "text": "Telesat이 저궤도 위성 27기를 추가하고 기존 위성의 통신 범위를 바꾸면서 제작 계약을 C$474M 늘렸다.",
+     "date": "2026-08-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1857047/000110465926090093/tm2621766d3_ex99-1.htm",
+     "source": "MDA Space"
+    }
+   ],
+   "confirmed": "2026-11-10"
   }
  ],
  "company_nodes": [
@@ -17573,7 +17841,12 @@
     "RLE-03"
    ],
    "verification": "SHALLOW",
-   "role_ko": "주문형·일부 선건설 주택을 건설·판매합니다."
+   "role_ko": "주문형·일부 선건설 주택을 건설·판매합니다.",
+   "note": {
+    "text": "9~11월 순주문은 1,827채로 24% 줄고 취소율은 18%에서 25%로 올랐다. 주택 매출총이익률은 17.0%에서 14.1%로 내렸고 다음 분기는 11.2~12.8%로 제시했다. 순이익은 $65.5M로 35% 줄었다.",
+    "as_of": "2026-12-22",
+    "url": "https://finviz.com/news/436072/kb-home-reports-2026-fourth-quarter-and-full-year-results"
+   }
   },
   {
    "ticker": "KO",
@@ -17739,9 +18012,9 @@
    "verification": "SHALLOW",
    "role_ko": "담배·구강 니코틴 제품을 운영합니다.",
    "note": {
-    "text": "Q3 소비세 제외 매출 54.41억달러(+3.6%), 조정EPS1.52달러(+4.8%)다. on! PLUS 12mg 전국 확대와 새로운 맛 도입이 진행됐다.",
-    "as_of": "2026-10-31",
-    "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Reports-2026-Third-Quarter-and-Nine-Months-Results-Announces-Expanded-Share-Repurchase-Program-Raises-2026-Full-Year-Earnings-Guidance/default.aspx"
+    "text": "Japan Tobacco와 함께 주당 40파운드 현금을 최종안으로 냈다. JT가 미국 사업을, Altria가 나머지를 갖는 구조다. Imperial 이사회는 확정 제안이 나오면 권고할 뜻을 밝혔다.",
+    "as_of": "2026-12-24",
+    "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Update-Regarding-Best-and-Final-Proposal-for-Imperial-Brands-plc/default.aspx"
    }
   },
   {
@@ -17901,7 +18174,12 @@
     "DIS-01"
    ],
    "verification": "SHALLOW",
-   "role_ko": "전기차와 배터리 사업에 연결됩니다."
+   "role_ko": "전기차와 배터리 사업에 연결됩니다.",
+   "note": {
+    "text": "11월 EU 등록이 3만 4,318대로 111% 늘었다. 같은 달 폭스바겐그룹은 3.7%, 르노그룹은 6.6% 줄었다. 1~11월 누적은 27만 1,471대로 145% 증가했다.",
+    "as_of": "2026-12-22",
+    "url": "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf"
+   }
   },
   {
    "ticker": "LVMUY",
@@ -19605,7 +19883,12 @@
      "derived_note": "list-of-dict(low/high/label/reason) 구조. 팩의 high=999는 개구간으로 보아 null 처리. EV 11.31<현재가, U/D 0.637"
     }
    },
-   "role_ko": "LNG 프로젝트와 장기 판매계약을 운영합니다."
+   "role_ko": "LNG 프로젝트와 장기 판매계약을 운영합니다.",
+   "note": {
+    "text": "페트로차이나, 태국 PTT, 일본 마루베니와 각각 연 100만 톤, 20년 계약을 맺었다. 앞의 두 건은 2030년, 마루베니는 2031년에 시작한다. 가격과 공급 터미널은 공개하지 않았다.",
+    "as_of": "2026-12-23",
+    "url": "https://mugglehead.com/venture-global-marubeni-20-year-lng-sales-purchase-agreement/"
+   }
   },
   {
    "ticker": "BKR",
@@ -25052,6 +25335,32 @@
      "ladder": [],
      "derived_note": "리서치 표준 v3.3부터 가격 밴드를 내지 않는다"
     }
+   }
+  },
+  {
+   "ticker": "009540.KS",
+   "name": "HD한국조선해양",
+   "industries": [
+    "IND-01"
+   ],
+   "verification": "SHALLOW",
+   "note": {
+    "text": "올해 209척, 242억 달러를 수주해 목표 233.1억 달러를 넘겼다. 7월 중순 163.9억 달러에서 약 5개월간 78억 달러를 더했다. LPG·암모니아·이산화탄소 운반선이 70척, LNG선이 22척이다.",
+    "as_of": "2026-12-24",
+    "url": "https://www.hankyung.com/article/2026122414231"
+   }
+  },
+  {
+   "ticker": "AAL.L",
+   "name": "Anglo American",
+   "industries": [
+    "MAT-02"
+   ],
+   "verification": "SHALLOW",
+   "note": {
+    "text": "산성 폐수가 산티아고 상수원 하천으로 흘러 12/19부터 멈췄다. 당국이 요구한 네 가지 조치를 기한 안에 끝내지 못했다. 2025년 구리 생산은 16.5만 톤이다. 회사는 생산 영향을 아직 산정하지 않았다.",
+    "as_of": "2026-12-24",
+    "url": "https://www.angloamerican.com/media/press-releases/2026/24-12-2026"
    }
   }
  ],

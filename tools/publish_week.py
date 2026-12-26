@@ -6,7 +6,7 @@
   python3 tools/publish_week.py --links data/weekly/2026-W52.json         # 출처 링크 생존 확인
 입력 규격은 docs/RESEARCH_SPEC.md, 운영 절차는 docs/WEEKLY.md.
 """
-import argparse, collections, concurrent.futures as cf, datetime as dt, json, pathlib, re, sys, urllib.error, urllib.request
+import argparse, collections, concurrent.futures as cf, datetime as dt, json, pathlib, re, subprocess, sys, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PACK, WEEKLY = ROOT / "data/ATLAS_PACK.json", ROOT / "data/weekly"
@@ -15,6 +15,8 @@ BAL, CYC = {"SHORTAGE", "BALANCED", "GLUT"}, {"RECOVERY", "EXPANSION", "PEAK", "
 KINDS = {"BACKLOG", "BOTTLENECK", "GROWTH", "TECH", "CAPACITY", "PRICING", "GUIDANCE", "RISK"}
 BANNED = re.compile(r"HOLD|SCOPED|원 ?DD|제한 확인|검증 범위|미확증|REVIEWED|투자 ?의견|목표 ?주가|매수 추천|매도 추천")
 HEAT_CAP = 8            # 56개의 15%
+MAX_AGE = 45            # 핵심 기업 소식의 수명(일)
+EDGE_TYPES, STRENGTH = {"SUPPLIES_TO", "CUSTOMER_OF", "SUBSTITUTES", "CAPACITY_COMPETES", "DEMAND_COMOVES", "INVERSE"}, ["L", "M", "H"]
 PACK_MAX = 2_500_000    # 39.8MB 사고 재발 방지
 
 
@@ -104,18 +106,119 @@ def lint_pack(pack):
     return e
 
 
-def rank(signals, fil, today):
-    """핵심 기업 순위: 변화 강도 + 공시로 확인된 수주·매출 + 최신성. 주가는 넣지 않는다."""
-    best = {}
+def rank(signals, fil, today, base=None, week=None):
+    """핵심 기업 순위: 변화 강도 + 공시로 확인된 수주·매출 + 최신성. 주가는 넣지 않는다.
+    소식은 날이 갈수록 점수를 잃고 45일이 지나면 빠진다. 새 신호에는 자리를 남겨 둔다."""
+    best, prev = {}, {s["ticker"]: s for s in (base or {}).get("radar", []) + (base or {}).get("risks", [])}
     for s in signals:
         f = (fil.get("fundamentals") or {}).get(s["ticker"], {})
-        age = (dt.date.fromisoformat(today) - dt.date.fromisoformat((s["date"] + "-01")[:10])).days
-        s["score"] = (int(s.get("strength", 3)) * 20 + (12 if f.get("rpo", {}).get("yoy", 0) >= 30 else 0)
-                      + (8 if f.get("rev", {}).get("yoy", 0) >= 40 else 0) + (12 if age <= 7 else 6 if age <= 21 else 0))
+        age = max(0, (dt.date.fromisoformat(today) - dt.date.fromisoformat((s["date"] + "-01")[:10])).days)
+        if age > MAX_AGE:
+            continue
+        s["score"] = round(int(s.get("strength", 3)) * 12 + (12 if (f.get("rpo", {}).get("yoy") or 0) >= 30 else 0)
+                           + (8 if (f.get("rev", {}).get("yoy") or 0) >= 40 else 0) + max(0, 40 - 1.5 * age))
+        o = prev.get(s["ticker"])
+        s["new"] = o is None
+        s["weeks"] = o.get("weeks", 1) + (base["week"] != week) if o else 1
         if s["ticker"] not in best or s["score"] > best[s["ticker"]]["score"]:
             best[s["ticker"]] = s
     o = sorted(best.values(), key=lambda s: (-s["score"], s["ticker"]))
-    return [s for s in o if s["kind"] != "RISK"][:14], [s for s in o if s["kind"] == "RISK"][:5]
+
+    def pick(L, n, keep):
+        top, rest = L[:n], [s for s in L[n:] if s["new"] and int(s.get("strength", 3)) >= 3]
+        while base and rest and sum(s["new"] for s in top) < keep and any(not s["new"] for s in top):
+            top.remove(next(s for s in reversed(top) if not s["new"])); top.append(rest.pop(0))
+        return sorted(top, key=lambda s: (-s["score"], s["ticker"]))
+    return pick([s for s in o if s["kind"] != "RISK"], 14, 4), pick([s for s in o if s["kind"] == "RISK"], 5, 2)
+
+
+def edge_errors(pack, ed, changes):
+    """관계 변경 규칙: 근거 링크는 이번 판의 사실이나 기업 리서치에 있어야 하고, 새 연결과 세기 변경에는 서로 다른 출처 2개가 필요하다."""
+    e, ids = [], {i["id"] for i in pack["industries"]}
+    known = {f["url"] for i in ed["industries"] for f in i["facts"] + i.get("indicators", [])} | {f["url"] for i in pack["industries"] for f in i.get("bottom_up", []) if f.get("url")}
+    cur = {(x["from"], x["to"], x["type"]): x for x in pack["edges"]}
+    deg = collections.Counter(k for x in pack["edges"] if x["from"] in ids and x["to"] in ids for k in (x["from"], x["to"]))
+    for c in changes:
+        k, w = (c.get("from"), c.get("to"), c.get("type")), f"관계 {c.get('from')}→{c.get('to')}"
+        urls = {v.get("url") for v in c.get("evidence", [])}
+        if c.get("action") not in ("ADD", "UP", "DOWN", "CONFIRM"):
+            e.append(f"{w}: action"); continue
+        if not {k[0], k[1]} <= ids or k[0] == k[1] or k[2] not in EDGE_TYPES:
+            e.append(f"{w}: 산업 또는 유형")
+        if urls - known:
+            e.append(f"{w}: 이번 판과 리서치에 없는 근거 {sorted(map(str, urls - known))[0]}")
+        if len(urls) < (1 if c["action"] == "CONFIRM" else 2):
+            e.append(f"{w}: 근거 부족")
+        done = (cur.get(k, {}).get("changed") or {}).get("week") == ed["week"]
+        if c["action"] == "ADD":
+            if k in cur and not done:
+                e.append(f"{w}: 이미 있는 연결")
+            if not c.get("mechanism") or not c.get("lag") or c.get("strength") not in STRENGTH:
+                e.append(f"{w}: mechanism/lag/strength")
+            if not done and max(deg[k[0]], deg[k[1]]) >= 10:
+                e.append(f"{w}: 한 산업의 연결이 너무 많음")
+        elif k not in cur:
+            e.append(f"{w}: 없는 연결")
+        elif not done and c["action"] == ("UP" if cur[k]["strength"] == "H" else "DOWN" if cur[k]["strength"] == "L" else None):
+            e.append(f"{w}: 더 바꿀 세기가 없음")
+    if sum(c.get("action") == "ADD" for c in changes) > 3:
+        e.append("새 연결은 한 판에 3개까지")
+    return e
+
+
+def apply_edges(pack, ed, changes):
+    cur = {(x["from"], x["to"], x["type"]): x for x in pack["edges"]}
+    for c in changes:
+        k = (c["from"], c["to"], c["type"])
+        x = cur.get(k)
+        if x is None:
+            x = cur[k] = {q: c[q] for q in ("type", "from", "to", "strength", "mechanism", "lag")} | {"direction": c.get("direction", "+")}
+            pack["edges"].append(x)
+        done = (x.get("changed") or {}).get("week") == ed["week"]
+        if c["action"] in ("UP", "DOWN") and not done:
+            old = x["strength"]
+            x["strength"] = STRENGTH[STRENGTH.index(old) + (1 if c["action"] == "UP" else -1)]
+        if c["action"] != "CONFIRM" and not done:
+            x["changed"] = {"week": ed["week"], "action": c["action"]} | ({"from": old} if c["action"] != "ADD" else {})
+        new = [{q: v[q] for q in ("text", "date", "url", "source")} for v in c["evidence"]]
+        seen = {v["url"] for v in new}
+        x["evidence"] = sorted(new + [v for v in x.get("evidence", []) if v["url"] not in seen], key=lambda v: v["date"], reverse=True)[:3]
+        x["confirmed"] = x["evidence"][0]["date"]
+
+
+def at(ref, path):
+    """직전에 발행된 상태를 git에서 읽는다. 같은 판을 여러 번 고쳐 돌려도 비교 기준이 흔들리지 않는다."""
+    r = subprocess.run(["git", "show", f"{ref}:{path}"], cwd=ROOT, capture_output=True)
+    return json.loads(r.stdout) if r.returncode == 0 else None
+
+
+def diff(old, oldp, ed, pack):
+    """지난 판과 달라진 것. 화면 맨 위에 그대로 나온다."""
+    a, b = {i["id"]: i for i in old["industries"]}, {i["id"]: i for i in ed["industries"]}
+    n = 0
+    for k, i in b.items():
+        was = {(f["url"], f["text"]) for f in a.get(k, {}).get("facts", [])}
+        for f in i["facts"]:
+            f.pop("new", None)
+            if (f["url"], f["text"]) not in was:
+                f["new"] = True; n += 1
+    t0 = {i["id"]: i["tier"] for i in oldp["industries"]}
+    dd = {c["ticker"]: (c.get("deep_dive_ref") or {}).get("as_of") for c in oldp["company_nodes"]}
+    e0 = {(x["from"], x["to"], x["type"]): x for x in oldp["edges"]}
+    edges = []
+    for x in pack["edges"]:
+        o = e0.get((x["from"], x["to"], x["type"]))
+        act = "ADD" if o is None else "UP" if STRENGTH.index(x["strength"]) > STRENGTH.index(o["strength"]) else "DOWN" if x["strength"] != o["strength"] else "CONFIRM" if x.get("evidence") != o.get("evidence") else None
+        if act:
+            edges.append({"from": x["from"], "to": x["to"], "type": x["type"], "action": act})
+    tk = lambda e, k: [s["ticker"] for s in e[k]]
+    return {"week": old["week"], "as_of": old["as_of"], "facts": n, "inds": [k for k, i in b.items() if any(f.get("new") for f in i["facts"])],
+            "pulse": [{"id": k, "from": a[k]["pulse"], "to": i["pulse"]} for k, i in b.items() if k in a and a[k]["pulse"] != i["pulse"]],
+            "tier": [{"id": i["id"], "from": t0[i["id"]], "to": i["tier"]} for i in pack["industries"] if t0.get(i["id"], i["tier"]) != i["tier"]],
+            "in": [t for t in tk(ed, "radar") + tk(ed, "risks") if t not in tk(old, "radar") + tk(old, "risks")],
+            "out": [{"ticker": s["ticker"], "name": s["name"]} for s in old["radar"] + old["risks"] if s["ticker"] not in tk(ed, "radar") + tk(ed, "risks")],
+            "research": [c["ticker"] for c in pack["company_nodes"] if (c.get("deep_dive_ref") or {}).get("as_of") and c["deep_dive_ref"]["as_of"] != dd.get(c["ticker"])],
+            "edges": edges}
 
 
 def apply(pack, ed, tiers):
@@ -192,6 +295,7 @@ def links(path):
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--inputs", nargs="+"); a.add_argument("--lead"); a.add_argument("--check", action="store_true"); a.add_argument("--links")
+    a.add_argument("--base", default="HEAD", help="지난 판을 읽을 git 위치")
     a = a.parse_args()
     if a.links:
         sys.exit(1 if links(a.links) else 0)
@@ -210,14 +314,19 @@ def main():
     order = {i["id"]: n for n, i in enumerate(pack["industries"])}
     drop = set(lead.get("drop_signals", []))
     sig = [s for p in parts for s in p.get("signals", []) if s["ticker"] not in drop]
-    radar, risks = rank(sig, fil, lead["as_of"])
+    idx = at(a.base, "data/weekly/index.json")
+    old, oldp = (at(a.base, f"data/weekly/{idx['editions'][0]['week']}.json"), at(a.base, "data/ATLAS_PACK.json")) if idx else (None, None)
+    radar, risks = rank(sig, fil, lead["as_of"], old, lead["week"])
     ed = {"week": lead["week"], "as_of": lead["as_of"], "since": lead["since"], "published_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
           "lead": {k: lead[k] for k in ("title", "dek", "note", "stories") if lead.get(k)}, "macro": [m for p in parts for m in p.get("macro", [])],
           "industries": sorted((i for p in parts for i in p["industries"]), key=lambda i: order.get(i["id"], 99)), "radar": radar, "risks": risks}
-    err = lint(ed, pack)
+    err = lint(ed, pack) + edge_errors(pack, ed, lead.get("edges", []))
     if err:
         print("발행 중단:\n" + "\n".join(err), file=sys.stderr); sys.exit(1)
+    apply_edges(pack, ed, lead.get("edges", []))
     ed["moves"] = apply(pack, ed, lead.get("tiers", {}))
+    if old:
+        ed["diff"] = diff(old, oldp, ed, pack)
     WEEKLY.mkdir(exist_ok=True)
     if (WEEKLY / f"{ed['week']}.json").exists():
         ed["moves"] = keep_moves(load(WEEKLY / f"{ed['week']}.json").get("moves", []), ed["moves"])

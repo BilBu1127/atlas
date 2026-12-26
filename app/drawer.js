@@ -1,5 +1,5 @@
 // 산업·기업 상세 패널 — 모든 화면이 같은 패널을 쓴다
-import { S, $, $$, esc, url, tier, pulse, chg, pct, price, money, day, q, fund, name, spark, band, indLink, src, BAL, CYC, REL, KIND, ZONE, PULSE, TIER, SIX, sixDir, dirOf } from './core.js';
+import { S, $, $$, esc, url, tier, pulse, chg, pct, price, money, day, q, fund, name, spark, band, indLink, src, BAL, CYC, REL, KIND, ZONE, PULSE, TIER, SIX, sixDir, NEW, edgeTag, dirOf } from './core.js';
 const el = $('#drawer'); let back = null, trail = [];
 
 export function closeDrawer(now) { if (!el.classList.contains('on')) return; el.classList.remove('on'); el.inert = true; el.setAttribute('aria-hidden', 'true'); trail = []; document.body.classList.remove('has-drawer'); if (!now) { back?.focus?.({ preventScroll: true }); const n = history.state?.trail?.length; if (n) history.go(-n); } dispatchEvent(new Event('atlas-closed')); }
@@ -33,14 +33,14 @@ const study = d => `<section><h3>기업 리서치 <small>${esc(d.as_of)}${d.edit
 export function openInd(id) {
   const i = S.ind[id]; if (!i) return; const w = S.week[id] || {};
   const E = S.pack.edges.filter(e => e.from === id || e.to === id);
-  const edge = e => { const out = e.from === id, o = out ? e.to : e.from, n = S.ind[o] || S.theme[o] || S.co[o]; if (!n) return ''; return `<li><span class="rel">${out ? '→' : '←'} ${REL[e.type]?.[0] || '연결'}</span>${S.ind[o] ? indLink(o) : `<b>${esc(n.name)}</b>`}<p>${esc(e.mechanism)}${e.lag ? ` <small>시차 ${esc(e.lag)}</small>` : ''}</p></li>`; };
+  const edge = e => { const out = e.from === id, o = out ? e.to : e.from, n = S.ind[o] || S.theme[o] || S.co[o]; if (!n) return ''; return `<li><span class="rel">${out ? '→' : '←'} ${REL[e.type]?.[0] || '연결'}</span>${S.ind[o] ? indLink(o) : `<b>${esc(n.name)}</b>`}${edgeTag(e) ? ` <em class="new">${edgeTag(e)}</em>` : ''}<p>${esc(e.mechanism)}${e.lag ? ` <small>시차 ${esc(e.lag)}</small>` : ''}</p>${e.evidence?.length ? `<p class="ev">${e.evidence.map(v => `${esc(v.text)} ${src(v.url, v.source, v.date)}`).join('<br>')}</p>` : ''}</li>`; };
   const role = { REGIME_LEADER: '국면 주도', ANCHOR: '대장', HIGH_BETA: '고탄력' }, ord = { REGIME_LEADER: 0, ANCHOR: 1, HIGH_BETA: 2 };
   const cos = [...i.companies].filter(c => S.co[c.ticker]).sort((a, b) => (ord[a.role] ?? 5) - (ord[b.role] ?? 5) || !!S.co[a.ticker].inactive - !!S.co[b.ticker].inactive);
   show(`<header><p class="crumb">${esc(i.sector)}</p><h2>${esc(i.name)}</h2>
     <div class="state">${tier(i.tier)}<span>${BAL[i.balance]}</span><span>${CYC[i.cycle_stage] || ''}</span><span>${pulse(w.pulse)} ${PULSE[w.pulse] || '유지'}</span></div></header>
     ${w.headline ? `<section class="lead"><h3>${esc(w.headline)}</h3><p>${esc(w.summary)}</p><p class="so">${esc(w.so_what)}</p></section>` : ''}
     ${sec('움직인 숫자', (w.indicators || []).map(x => `<div class="ind-row"><span>${esc(x.name)}</span><b>${esc(x.value)}</b><small>${esc(x.prev)}</small>${src(x.url, '', x.as_of)}</div>`).join(''))}
-    ${sec('근거', w.facts?.length ? `<ul class="facts">${w.facts.map(f => `<li>${esc(f.text)} ${src(f.url, f.source, f.date)}</li>`).join('')}</ul>` : '')}
+    ${sec('근거', w.facts?.length ? `<ul class="facts">${w.facts.map(f => `<li>${f.new ? NEW + ' ' : ''}${esc(f.text)} ${src(f.url, f.source, f.date)}</li>`).join('')}</ul>` : '')}
     ${sec(`기업 리서치에서 올라온 사실 ${i.bottom_up?.length || ''}`, i.bottom_up?.length ? `<ul class="facts">${i.bottom_up.map(riseLi).join('')}</ul>` : '')}
     ${sec('다음 확인', w.next?.length ? `<ul class="next">${w.next.map(n => `<li><time>${day(n.date)}</time>${esc(n.what)}</li>`).join('')}</ul>` : '')}
     ${sec(`밸류체인 기업 ${cos.length}`, `<div class="corows">${cos.map(c => coRow(c.ticker, [role[c.role], c.chain_position].filter(Boolean).join(' · '))).join('')}</div>`)}

@@ -1,4 +1,4 @@
-import { S, $, $$, esc, tier, pulse, chg, q, palette, css, tierColor, CHAINS, REL, TIER, BAL } from './core.js';
+import { S, $, $$, esc, tier, pulse, chg, q, palette, css, tierColor, CHAINS, REL, TIER, BAL, EDGE, edgeTag, day } from './core.js';
 import { Terrain, layout } from './terrain.js';
 import { openInd, coRow, closeDrawer } from './drawer.js';
 
@@ -16,7 +16,7 @@ export function mount(view, arg) {
   const near = id => ie.filter(e => e.from === id || e.to === id);
   const col = e => e.type === 'INVERSE' || e.type === 'SUBSTITUTES' || e.type === 'CAPACITY_COMPETES' ? css('--cold') : tierColor(S.ind[e.from]?.tier || 'HEAT');
   const W = { H: 3.2, M: 2.2, L: 1.4 };
-  function arcs(E, far = []) { T.setArcs(E ? [...E.map(e => ({ from: e.from, to: e.to, color: col(e), w: W[e.strength] || 2, a: .95 })), ...far.map(e => ({ from: e.from, to: e.to, color: css('--mute'), w: 1.2, a: .5 }))] : ie.filter(e => e.strength === 'H').map(e => ({ from: e.from, to: e.to, color: col(e), w: 1.3, a: .42 }))); }
+  function arcs(E, far = []) { T.setArcs(E ? [...E.map(e => ({ from: e.from, to: e.to, color: col(e), w: W[e.strength] || 2, a: .95 })), ...far.map(e => ({ from: e.from, to: e.to, color: css('--mute'), w: 1.2, a: .5 }))] : ie.filter(e => e.strength === 'H' || edgeTag(e)).map(e => ({ from: e.from, to: e.to, color: col(e), w: edgeTag(e) ? 3 : 1.3, a: edgeTag(e) ? 1 : .42 }))); }
 
   function pick(id) {
     clearInterval(play); play = 0;
@@ -34,15 +34,18 @@ export function mount(view, arg) {
   const irow = (i, note = '') => `<button type="button" class="nrow" data-go="${i}">${pulse(S.week[i]?.pulse)}<span><b>${esc(S.ind[i].short)}</b>${note ? `<small>${esc(note)}</small>` : `<small>${esc(S.week[i]?.headline)}</small>`}</span>${tier(S.ind[i].tier)}</button>`;
   const bindRows = () => $$('[data-go]', np).forEach(b => b.onclick = () => pick(b.dataset.go));
   function home() {
+    const turn = ie.filter(edgeTag);
     const deg = I.map(i => [near(i.id).length, i.id]).sort((a, b) => b[0] - a[0]).slice(0, 5);
-    np.innerHTML = `<h1>관계망</h1><p>산업 ${I.length}개를 실제 공급·수요 관계 ${ie.length}개로 이었습니다. 봉우리를 누르면 힘이 어디서 와서 어디로 가는지 보입니다.</p>
+    np.innerHTML = `<h1>관계망</h1><p>산업 ${I.length}개를 실제 공급·수요 관계 ${ie.length}개로 이었습니다. 봉우리를 누르면 힘이 어디서 와서 어디로 가는지 보입니다. 굵은 선은 이번 판에 바뀐 연결입니다.</p>
+      <h3>이번 판에 바뀐 연결</h3>${turn.length ? `<div class="corows">${turn.map(e => `<button type="button" class="nrow" data-go="${e.to}"><i></i><span><b>${esc(S.ind[e.from].short)} → ${esc(S.ind[e.to].short)}</b><small>${esc(e.mechanism)}</small></span><em class="new">${edgeTag(e)}</em></button>`).join('')}</div>` : '<p>바뀐 연결이 없습니다.</p>'}
+      <p>연결 ${ie.length}개 가운데 ${ie.filter(e => e.evidence?.length).length}개에 최근 근거가 붙어 있습니다. 나머지는 산업 구조로 이은 것입니다.</p>
       <h3>돈의 방향을 정하는 테마</h3><div class="chips">${S.pack.themes.map(t => `<button type="button" class="chip" data-th="${t.id}">${esc(t.name)}</button>`).join('')}</div>
       <h3>가장 많이 얽힌 산업</h3><div class="corows">${deg.map(([n, i]) => irow(i, `연결 ${n}개`)).join('')}</div>
       <p class="hint">${matchMedia('(pointer:coarse)').matches ? '한 손가락으로 끌면 회전, 두 손가락으로 벌리면 확대' : '끌면 회전, Shift를 누르고 끌면 이동, 휠은 확대'}</p>`;
     $$('[data-th]', np).forEach(b => b.onclick = () => pickTheme(b.dataset.th)); bindRows();
   }
   function one(id, E) {
-    const i = S.ind[id], w = S.week[id] || {}, side = (h, L, k) => L.length ? `<h3>${h} ${L.length}</h3><div class="corows">${L.map(e => irow(e[k], `${REL[e.type]?.[0] || '연결'}: ${e.mechanism}`)).join('')}</div>` : '';
+    const i = S.ind[id], w = S.week[id] || {}, side = (h, L, k) => L.length ? `<h3>${h} ${L.length}</h3><div class="corows">${L.map(e => irow(e[k], `${edgeTag(e) ? edgeTag(e) + ', ' : ''}${REL[e.type]?.[0] || '연결'}: ${e.mechanism}${e.confirmed ? ` (${day(e.confirmed)} 근거)` : ''}`)).join('')}</div>` : '';
     np.innerHTML = `<button type="button" class="ghost" id="nb">전체 지도</button><h2>${esc(i.name)}</h2><p class="state">${tier(i.tier)}<span>${BAL[i.balance]}</span></p><p><b>${esc(w.headline)}</b></p><p>${esc(w.so_what)}</p>
       <div class="acts"><button type="button" class="solid" id="nd">근거와 기업 보기</button><button type="button" class="ghost" id="nh" aria-pressed="${hop}">2단계까지</button><button type="button" class="ghost" id="npplay">전파 재생</button></div>
       ${side('이 산업을 움직이는 힘', E.filter(e => e.to === id), 'from')}${side('이 산업이 움직이는 곳', E.filter(e => e.from === id), 'to')}

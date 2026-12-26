@@ -87,6 +87,8 @@ a{color:inherit}svg{display:block}[hidden]{display:none!important}
 .irow{display:grid;grid-template-columns:18px 132px 1fr 62px;gap:10px;align-items:center;width:100%;min-height:54px;padding:8px 4px;border-bottom:1px solid var(--line)}.irow:hover{background:var(--raise)}.irow .t{display:grid;line-height:1.3}.irow .h{font-size:16px;line-height:1.4;font-weight:550}.irow .chg{text-align:right;font-size:14px}.irow .pulse{font-size:12px}
 .cal h2{margin-bottom:26px}.cal ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px 34px}.cal li{display:grid;grid-template-columns:62px 1fr;gap:14px;border-top:1px solid var(--line);padding-top:14px}.cal time{display:grid;justify-items:start;color:var(--mute);font-size:14px;line-height:1.2}.cal time b{font-size:36px;line-height:1;color:var(--ink);font-weight:700}.cal p{margin-top:7px;font-size:15px}
 .jump,.foldbtn,#fold{display:none}
+.new,.stay{font-style:normal;font-size:12.5px;font-weight:700;white-space:nowrap;padding:1px 7px;border-radius:5px;background:var(--ink);color:var(--bg)}.stay{background:none;padding:0;color:var(--mute);font-weight:600}
+.diff{padding-bottom:clamp(30px,4vw,56px)}.dg{display:grid;grid-template-columns:repeat(5,1fr);gap:28px clamp(20px,2.4vw,40px)}.dg>div{border-top:2px solid var(--ink);padding-top:12px}.dg h3{font-size:16px;margin-bottom:8px}.dg h3 b{font-family:var(--num)}.dg li{padding:4px 0;font-size:15px;line-height:1.5}.dg .mute{font-size:14px;line-height:1.55}.dg ul+.mute{margin-top:8px}.ev{font-size:14px!important}
 .foot{padding:26px max(4vw,18px) 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 
 /* 상세 패널 */
@@ -124,7 +126,7 @@ body[data-view=network]{overflow:hidden}.net{position:relative;height:100vh;heig
 
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .solid{color:#1a0803}}
 @media(max-width:1150px){.stars{grid-template-columns:1fr 1fr}.star:nth-child(3){grid-column:1/-1}.pick summary{grid-template-columns:86px 1.2fr 2.2fr 1.1fr 62px}.pick summary .spark{display:none}.sectors{columns:1}}
-@media(max-width:1250px){.study{grid-template-columns:86px 1fr;gap:6px 14px}.study .th,.study .sixes{grid-column:1/-1}.ups{grid-template-columns:1fr 1fr}}
+@media(max-width:1250px){.dg{grid-template-columns:repeat(3,1fr)}.study{grid-template-columns:86px 1fr;gap:6px 14px}.study .th,.study .sixes{grid-column:1/-1}.ups{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){
 .ups{grid-template-columns:1fr;gap:34px}
 #bar{height:56px;gap:6px;padding:0 12px}#bar nav{position:fixed;inset:auto 0 0;z-index:31;margin:0;gap:0;background:var(--raise);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}#bar nav a{flex:1;text-align:center;padding:15px 0;border-radius:0}#bar nav a[aria-current]::after{inset:0 26% auto}#bar{backdrop-filter:none;background:color-mix(in srgb,var(--bg) 97%,transparent)}.mark{margin-right:auto}#find kbd{display:none}body{padding-bottom:56px}
@@ -139,7 +141,7 @@ table,tbody{display:block}thead{display:none}tbody tr{display:grid;grid-template
 .rivers{grid-template-columns:repeat(7,150px)}.cols{grid-template-columns:1fr;gap:26px}.col{gap:10px}.course svg{display:none}.col>p:first-child{margin-bottom:0}}
 @media(max-width:900px){
 /* 막대가 완전히 불투명하면 크롬이 뒤의 WebGL 지형 아래쪽을 잘라 먹는다 */
-#bar{background:color-mix(in srgb,var(--bg) 99%,transparent)}.band{scroll-margin-top:21px;padding-block:40px}
+#bar{background:color-mix(in srgb,var(--bg) 99%,transparent)}.dg{grid-template-columns:1fr;gap:20px}.dg li{padding:0}.dg button.by{padding-block:7px}.dg .co ul{display:flex;flex-wrap:wrap;gap:0 16px}.band{scroll-margin-top:21px;padding-block:40px}
 .jump{display:flex;gap:2px;position:sticky;top:56px;z-index:20;overflow-x:auto;scrollbar-width:none;padding:0 10px;background:var(--bg);border-bottom:1px solid var(--line)}.jump::-webkit-scrollbar{display:none}.jump button{flex:0 0 auto;min-height:44px;padding:0 11px;font-size:15px;font-weight:600;color:var(--mute)}.jump [aria-current]{color:var(--ink);box-shadow:inset 0 -3px 0 var(--hot)}
 .foldbtn{display:flex;justify-content:center;width:100%;min-height:46px;margin-top:14px!important}.f2>:nth-child(n+3),.f3>:nth-child(n+4),.f5>:nth-child(n+6),.f6>:nth-child(n+7){display:none!important}
 .macro{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:34px -18px 0!important;padding:0 18px;border:0}.macro::-webkit-scrollbar{display:none}.macro>div{flex:0 0 78%;scroll-snap-align:center;padding:16px;border-radius:14px;background:var(--surface)}
